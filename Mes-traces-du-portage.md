@@ -12,9 +12,7 @@ Fusion des Metadata 3 et 1.8.3
 Vérifier la génération des traductions à partir de fr (tr conservation des accentuations)
 
 ### Les imports
-qt5
-
-QtWidgets
+VU qt5 QtWidgets Qgis
 
 ### API obsolètes
 trUtf8 obsolète - remplacé par tr
