@@ -4,14 +4,18 @@ Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux 
   
 ### Todo NOW
 * Finir de soigne WKBType qui n'est plus dans Qgis mais dans QgsWkbTypes
-* Voir les warnings au démarrage de QGIS 3 :Physiocap3.py", line 39 ... cf utils ligne 166
-			    from osgeo import osr
+* 
+
+Vérifier la génération des traductions à partir de fr (si ""tr("" conservation des accentuations)
 
 ### RAF
+
 Voir les "u/" et "str(" devenus inutiles
 
+Voir les warnings au démarrage de QGIS 3 :Physiocap3.py", line 39 ... cf utils ligne 166
+			    from osgeo import osr
+
 Renommer ou non en *3.py ?
-Vérifier la génération des traductions à partir de fr (si ""tr("" conservation des accentuations)
 
 ### Les imports
 VU qt5 QtWidgets Qgis
@@ -20,8 +24,10 @@ Vu licences
 
 ### Api obsolètes
 trUtf8 obsolète - remplacé par tr
+QgsPoint en QgsPointXY
+QsgMapLayerRegistry devient ? QgsProviderRegistry
 
 ### Les outils
 eric6 pour python 3
-
 plugin builder
+API obsolete
