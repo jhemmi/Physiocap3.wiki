@@ -3,7 +3,9 @@ Les traces du portage vers QGIS 3 et du Reste à Faire.
 Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux versions pour QGIS 2 et QGIS 3 mais une nouvelle branche pour QGIS 3. La [version 1.8.3](https://github.com/jhemmi/QgisPhysiocapPlugin/releases/tag/1.8.3) de l'extension QGIS 2 sera une branche sans nouvelle évolution.
   
 ### Todo NOW
-* fin inter reprendre au layer.type 716
+* Liste des attributs dans inter non completé
+* Fin inter pas d'extent pour zoomer sur shp inter... ? No translation for an empty SRS to PROJ.4 format)
+* Traitement des exceptions (cf BaseException) - Cas saga bloquant sous linux Intra
 * Vérifier la génération des traductions à partir de fr (si ""tr("" conservation des accentuations)
 
 ### RAF
@@ -38,9 +40,9 @@ layerName( to name(
 
 WkbType suppression des Qgis.Wbk*
 
-layer.iterItems disparu
+layer.iterItems disparu pointer vers la fonction de rechercher_layer_par_ID
 
 ### Les outils
 eric6 pour python 3
 plugin builder
-API obsolete
+DOC API obsolete
