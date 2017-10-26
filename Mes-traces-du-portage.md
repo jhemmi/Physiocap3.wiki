@@ -9,6 +9,7 @@ Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux 
 ### RAF
 
 Voir les "u/" et "str(" devenus inutiles
+
 Finir de tester WKBType qui n'est plus dans Qgis mais dans QgsWkbTypes
 
 Voir les warnings au démarrage de QGIS 3 :Physiocap3.py", line 39 ... cf utils ligne 166
@@ -24,10 +25,15 @@ Vu suppressions des u"
 
 ### Api obsolètes
 trUtf8 obsolète - remplacé par tr
+
 QgsPoint en QgsPointXY
+
 QsgMapLayerRegistry est inclus dans QgsProject
+
 layerName( to name(
-WkbType
+
+WkbType suppression des Qgis.Wbk*
+
 layer.iterItems disparu
 
 ### Les outils
