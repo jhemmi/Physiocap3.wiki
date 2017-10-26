@@ -8,7 +8,7 @@ Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux 
 
 ### RAF
 
-Voir les "u/" et "str(" devenus inutiles
+Tester les "str(" devenus inutiles
 
 Finir de tester WKBType qui n'est plus dans Qgis mais dans QgsWkbTypes
 
@@ -24,7 +24,7 @@ VU les import stricts
 
 Vu licences
 
-Vu suppressions des u'
+Vu suppressions des les "u/" et autres
 
 ### Api ou autres obsolètes
 trUtf8 obsolète - remplacé par tr
