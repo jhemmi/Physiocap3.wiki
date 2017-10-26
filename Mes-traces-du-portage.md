@@ -27,9 +27,7 @@ Vu licences
 Vu suppressions des les "u/" et autres
 
 ### Les API ou autres obsolètes
-xx
 
-### Api ou autres obsolètes
 trUtf8 obsolète - remplacé par tr
 
 QgsPoint en QgsPointXY
