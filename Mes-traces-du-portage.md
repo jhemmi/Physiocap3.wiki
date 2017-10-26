@@ -21,9 +21,9 @@ Renommer ou non en *3.py ?
 VU qt5 QtWidgets Qgis
 VU les import stricts
 Vu licences
-Vu suppressions des u"
+Vu suppressions des u" 
 
-### Api obsolètes
+### Api ou autres obsolètes
 trUtf8 obsolète - remplacé par tr
 
 QgsPoint en QgsPointXY
