@@ -4,8 +4,11 @@ Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux 
   
 ### Todo NOW
 * Fin inter pas d'extent pour zoomer sur shp polygone ? OK pour points ! 
-** ? No translation for an empty SRS to PROJ.4 format)
-** ? OGR "Warning source de données invalide()"
+? dans propriétés : Polygon (MultiPolygon)
+
+? No translation for an empty SRS to PROJ.4 format)
+
+? OGR "Warning source de données invalide()"
 * Traitement des exceptions (cf BaseException) - Cas saga bloquant sous linux Intra
 * Vérifier la génération des traductions à partir de fr (si ""tr("" conservation des accentuations)
 
@@ -17,6 +20,8 @@ Finir de tester WKBType qui n'est plus dans Qgis mais dans QgsWkbTypes
 
 Voir les warnings au démarrage de QGIS 3 :Physiocap3.py", line 39 ... cf utils ligne 166
 			    from osgeo import osr
+
+Pour les nom de champs des moyennes : utilisation des alias avec shapefile (faire un qml par forme) https://georezo.net/forum/viewtopic.php?id=97172
 
 Renommer ou non en *3.py ?
 
