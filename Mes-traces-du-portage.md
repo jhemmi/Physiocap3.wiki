@@ -2,14 +2,16 @@ Les traces du portage vers QGIS 3 et du Reste à Faire.
 
 Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux versions pour QGIS 2 et QGIS 3 mais une nouvelle branche pour QGIS 3. La [version 1.8.3](https://github.com/jhemmi/QgisPhysiocapPlugin/releases/tag/1.8.3) de l'extension QGIS 2 sera une branche sans nouvelle évolution.
   
-### Todo NOW
-* Fin inter pas d'extent pour zoomer sur shp polygone ? OK pour points ! 
-? dans propriétés : Polygon (MultiPolygon)
+### Next Todo
+* Traitement des exceptions (cf **BaseException**) - Cas saga bloquant sous linux Intra
+
+* Fin inter pas de forme au polygone : il manque un autre truc apres l'extent ... ? OK pour points ! 
+? dans propriétés : Polygon (**MultiPolygon**)
 
 ? No translation for an empty SRS to PROJ.4 format)
 
 ? OGR "Warning source de données invalide()"
-* Traitement des exceptions (cf BaseException) - Cas saga bloquant sous linux Intra
+
 * Vérifier la génération des traductions à partir de fr (si ""tr("" conservation des accentuations)
 
 ### RAF
@@ -49,6 +51,8 @@ WkbType suppression des Qgis.Wbk*
 layer.iterItems disparu pointer vers la fonction de rechercher_layer_par_ID
 
 Python 3 has_key devient in (Liste des attributs dans inter non complete)
+
+Ajout d'extent dans inter pour zoomer sur shp polygone
 
 ### Les outils
 eric6 pour python 3
