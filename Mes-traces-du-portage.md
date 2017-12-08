@@ -5,8 +5,7 @@ Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux 
 ### Next Todo
 * Traitement des exceptions (cf **BaseException**) - Cas saga bloquant sous linux Intra
 
-* Fin inter pas de forme au polygone : il manque un autre truc apres l'extent ... ? OK pour points ! 
-? dans propriétés : Polygon (**MultiPolygon**)
+? vérifier cas des multipolygon  : Polygon (**MultiPolygon**)
 
 ? No translation for an empty SRS to PROJ.4 format)
 
