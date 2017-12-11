@@ -54,6 +54,8 @@ Python 3 has_key devient in (Liste des attributs dans inter non complete)
 Ajout d'extent dans inter pour zoomer sur shp polygone
 
 ### Les outils
+Pointer vers install Q3 (set_env)
+Pointer python vers python3 (cf buildins)
 eric6 pour python 3
 plugin builder
 DOC API obsolete
