@@ -6,7 +6,9 @@ Deux nouveaux champs sont extraits lors des opérations de filtrage des données
 
 * les **points sans mesure** sont des point GPS capturés sans mesure de DIAM et SARM. Ces points sont à priori sans végétation, mais peuvent aussi être lié à un arrêt de capture (STOP) ou à un capter qui ne capture pas (salissure, alignement défaillant). Si le monde était simple ce serait une carte des manquants. 
 En fait ce métrique est simplement un excellent métrique de la qualité de vos captures. 
+
 En bordure de parcelle, il désigne les erreurs de contours (si votre signal GPS est précis). 
+
 A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit vous attirer vers un contrôle, il s'agit d'un passage ? il s'agit du moment où le capteurs Physiocap était colmaté, c'est juste avant que vous repreniez votre alignement ? Si votre parcelle contient beaucoup de points sans mesures 
 * TODO L'**altitude donné par le GPS** est surtout indicative, mais si elle est stable, il est probable que la mesure GPS le soit aussi. Son apparition vous permet aussi de tester le module 3D de QGIS.
 
