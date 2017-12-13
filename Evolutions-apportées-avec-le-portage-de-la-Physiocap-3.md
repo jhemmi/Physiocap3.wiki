@@ -7,7 +7,7 @@ Deux nouveaux champs sont extraits lors des opérations de filtrage des données
 Ces deux métriques ont l’ambiguïté d'être d'excellents marqueurs de la qualité de vos 
 captures mais de pouvoir aussi décrire des spécificités de votre parcelle...
 
-* les **points sans mesure** sont des point GPS capturés sans mesure de DIAM et 
+>>> les points sans mesure sont des point GPS capturés sans mesure de DIAM et 
 SARM. Ces points sont à priori sans végétation, mais peuvent aussi être lié à un 
 arrêt de capture (STOP) ou à un capter qui ne capture pas (salissure, alignement 
 défaillant). Si le monde était simple ce serait une carte des manquants. 
@@ -15,19 +15,21 @@ En fait ce métrique est simplement un excellent métrique de la qualité de vos
 
 En bordure de parcelle, il désigne les erreurs de contours (si votre signal GPS est 
 précis). 
+
 A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit vous 
 attirer vers un contrôle, il s'agit d'un passage ? il s'agit du moment où le capteurs 
 Physiocap était colmaté, c'est juste avant que vous repreniez votre alignement ? Si 
 votre parcelle contient beaucoup de points sans mesures 
-* TODO L'**altitude donné par le GPS** est surtout indicative, mais si elle est stable, 
+
+>>> TODO L'altitude donné par le GPS est surtout indicative, mais si elle est stable, 
 il est probable que la mesure GPS le soit aussi. Son apparition vous permet aussi de 
 tester le module 3D de QGIS.
 
-_Attention, ce point amène une incompatibilité pour les CSV ou shapefile créés avec 
-l'extension en version 2.x. Les fichiers texte créés en version 3 se trouve dans un 
+Attention, ces nouveautés amènent une rupture de compatibilité pour les CSV ou shapefile créés avec 
+l'extension en version 2.x. Les fichiers texte créés en version 3 se trouvent dans un 
 répertoire fichier_CVS. Le répertoire pour les shapefile devient shapefile_3 (ou 
-spatialite ?). Ce changement est piloté par un choix dans l'onglet Params "Data 
-version 3"_
+? Spatialite). Ce changement est piloté par un choix dans l'onglet Params "Data 
+version 2 seulement".
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ### Ergonomie
 
@@ -40,7 +42,7 @@ deux isolignes et votre max. L'extension vous signale le nombre d'isolignes poss
 * il devient ensuite possible d’enchaîner l'interpolation de ces 3 métriques
 
 
-### Modifications liées au portage
+### Modifications liées au portage ou à QGIS 3
 
 Les templates (modèle de style de QGIS) livré ont été renommés. Le choix d'un "répertoire utilisateur" pour gérer vos styles spécifique a évolué : il pointe maintenant sous chemin_local/project_templates/Physiocap3 au lieu de chemin_.qgis2/project_templates
 
