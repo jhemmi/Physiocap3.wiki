@@ -3,7 +3,7 @@ Les traces du portage vers QGIS 3 et du Reste à Faire.
 Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux versions pour QGIS 2 et QGIS 3 mais une nouvelle branche pour QGIS 3. La [version 1.8.3](https://github.com/jhemmi/QgisPhysiocapPlugin/releases/tag/1.8.3) de l'extension QGIS 2 sera une branche sans nouvelle évolution.
   
 ### Next Todo
-* Traitement des exceptions (cf **BaseException**) - Tester avec Saga bloquant sous linux Intra
+?  Tester avec Saga bloquant sous linux Intra
 
 ? No translation for an empty SRS to PROJ.4 format)
 
@@ -51,6 +51,8 @@ layer.iterItems disparu pointer vers la fonction de rechercher_layer_par_ID
 
 Python 3 has_key devient in (Liste des attributs dans inter non complete)
 
+Toutes les exceptions héritent de BaseException (et ont besoin d'un paramètre lors du raise)
+ 
 ### Les paramètres vers python3
 Ln python3 python
 
