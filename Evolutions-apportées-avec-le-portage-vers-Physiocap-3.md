@@ -17,8 +17,8 @@ En bordure de parcelle, il désigne les erreurs de contours (si votre signal GPS
 précis). 
 
 A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit vous 
-attirer vers un contrôle, il s'agit d'un passage ? il s'agit du moment où le capteurs 
-Physiocap était colmaté, c'est juste avant que vous repreniez votre alignement ? Si 
+attirer vers un contrôle : il s'agit d'un passage ? il s'agit du moment où le capteur 
+Physiocap était colmaté ? c'est juste avant que vous repreniez votre alignement ? Si 
 votre parcelle contient beaucoup de points sans mesures 
 
 >>> TODO L'altitude donné par le GPS est surtout indicative, mais si elle est stable, 
