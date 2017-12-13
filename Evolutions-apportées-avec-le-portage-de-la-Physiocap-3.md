@@ -4,24 +4,39 @@ Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des ch
 
 Deux nouveaux champs sont extraits lors des opérations de filtrage des données : les points sans mesure et l'altitude relevé par le GPS. 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Ces deux métriques ont l’ambiguïté d'être d'excellents marqueurs de la qualité de vos captures mais de pouvoir aussi décrire des spécificités de votre parcelle...
+Ces deux métriques ont l’ambiguïté d'être d'excellents marqueurs de la qualité de vos 
+captures mais de pouvoir aussi décrire des spécificités de votre parcelle...
 
-* les **points sans mesure** sont des point GPS capturés sans mesure de DIAM et SARM. Ces points sont à priori sans végétation, mais peuvent aussi être lié à un arrêt de capture (STOP) ou à un capter qui ne capture pas (salissure, alignement défaillant). Si le monde était simple ce serait une carte des manquants. 
+* les **points sans mesure** sont des point GPS capturés sans mesure de DIAM et 
+SARM. Ces points sont à priori sans végétation, mais peuvent aussi être lié à un 
+arrêt de capture (STOP) ou à un capter qui ne capture pas (salissure, alignement 
+défaillant). Si le monde était simple ce serait une carte des manquants. 
 En fait ce métrique est simplement un excellent métrique de la qualité de vos captures. 
 
-En bordure de parcelle, il désigne les erreurs de contours (si votre signal GPS est précis). 
+En bordure de parcelle, il désigne les erreurs de contours (si votre signal GPS est 
+précis). 
+A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit vous 
+attirer vers un contrôle, il s'agit d'un passage ? il s'agit du moment où le capteurs 
+Physiocap était colmaté, c'est juste avant que vous repreniez votre alignement ? Si 
+votre parcelle contient beaucoup de points sans mesures 
+* TODO L'**altitude donné par le GPS** est surtout indicative, mais si elle est stable, 
+il est probable que la mesure GPS le soit aussi. Son apparition vous permet aussi de 
+tester le module 3D de QGIS.
 
-A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit vous attirer vers un contrôle, il s'agit d'un passage ? il s'agit du moment où le capteurs Physiocap était colmaté, c'est juste avant que vous repreniez votre alignement ? Si votre parcelle contient beaucoup de points sans mesures 
-* TODO L'**altitude donné par le GPS** est surtout indicative, mais si elle est stable, il est probable que la mesure GPS le soit aussi. Son apparition vous permet aussi de tester le module 3D de QGIS.
-
-_Attention, ce point amène une incompatibilité pour les CSV ou shapefile créés avec l'extension en version 2.x. Les fichiers texte créés en version 3 se trouve dans un répertoire fichier_CVS. Le répertoire pour les shapefile devient shapefile_3 (ou un spatialite ?). Ce changement est piloté par un choix dans l'onglet Params "Data version 3"_
+_Attention, ce point amène une incompatibilité pour les CSV ou shapefile créés avec 
+l'extension en version 2.x. Les fichiers texte créés en version 3 se trouve dans un 
+répertoire fichier_CVS. Le répertoire pour les shapefile devient shapefile_3 (ou 
+spatialite ?). Ce changement est piloté par un choix dans l'onglet Params "Data 
+version 3"_
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ### Ergonomie
 
-Le paramétrage du calcul des isolignes était bloquant pour automatiser les interpolations car proposer des valeurs (min-max) spécifique à la situation. L'amélioration est basée : 
+Le paramétrage du calcul des isolignes était bloquant pour automatiser les interpolations 
+car proposer des valeurs (min-max) spécifique à la situation. L'amélioration est basée : 
 
 * sur un choix des 3 métriques à interpoler pas exemple DIAM SARM BIOM ou DIAM SARM
-* la possibilité de fixer des isolignes stable : votre min, la valeur du pas entre deux isolignes et votre max. L'extension vous signale le nombre d'isolignes possible.
+* la possibilité de fixer des isolignes stable : votre min, la valeur du pas entre 
+deux isolignes et votre max. L'extension vous signale le nombre d'isolignes possible.
 * il devient ensuite possible d’enchaîner l'interpolation de ces 3 métriques
 
 
