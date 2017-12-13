@@ -27,19 +27,21 @@ tester le module 3D de QGIS.
 
 Attention, ces nouveautés amènent une rupture de compatibilité pour les CSV ou shapefile créés avec 
 l'extension en version 2.x. Les fichiers texte créés en version 3 se trouvent dans un 
-répertoire fichier_CVS. Le répertoire pour les shapefile devient shapefile_3 (ou 
+répertoire fichier_3_CVS. Le répertoire pour les shapefile devient shapefile_3 (ou 
 ? Spatialite). Ce changement est piloté par un choix dans l'onglet Params "Data 
-version 2 seulement".
+en version 1.8.x seulement".
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ### Ergonomie
 
 Le paramétrage du calcul des isolignes était bloquant pour automatiser les interpolations 
 car proposer des valeurs (min-max) spécifique à la situation. L'amélioration est basée : 
 
-* sur un choix des 3 métriques à interpoler pas exemple DIAM SARM BIOM ou DIAM SARM
-* la possibilité de fixer des isolignes stable : votre min, la valeur du pas entre 
-deux isolignes et votre max. L'extension vous signale le nombre d'isolignes possible.
-* il devient ensuite possible d’enchaîner l'interpolation de ces 3 métriques
+* sur un choix des 3 métriques à interpoler pas exemple "DIAM SARM BIOM" ou 
+"DIAM NBSARMM2 BIOMGCEP"
+* la possibilité de fixer des isolignes stables : votre min, la valeur du pas entre 
+deux isolignes et votre max. L'extension calcule le nombre d'isolignes probables.
+* il devient alors possible d’enchaîner l'interpolation de ces 3 métriques en un 
+seul calcul Intra
 
 
 ### Modifications liées au portage ou à QGIS 3
