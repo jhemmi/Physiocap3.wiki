@@ -4,6 +4,7 @@ Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux 
   
 ### Next Todo
 * Mise au point appel Saga sous linux et test PC
+* Vérifier le calcul des iso et raster detail si non demandé 
 * Vérifier la génération des traductions à partir de fr (si ""tr("" conservation des accentuations)
 
 ? No translation for an empty SRS to PROJ.4 format)
