@@ -21,15 +21,13 @@ attirer vers un contrôle : il s'agit d'un passage ? il s'agit du moment où le 
 Physiocap était colmaté ? c'est juste avant que vous repreniez votre alignement ? Si 
 votre parcelle contient beaucoup de points sans mesures 
 
->>> TODO L'altitude donné par le GPS est surtout indicative, mais si elle est stable, 
+>>> L'altitude donnée par le GPS est surtout indicative, mais si elle est stable, 
 il est probable que la mesure GPS le soit aussi. Son apparition vous permet aussi de 
 tester le module 3D de QGIS.
 
 Attention, ces nouveautés amènent une rupture de compatibilité pour les CSV ou shapefile créés avec 
-l'extension en version 2.x. Les fichiers texte créés en version 3 se trouvent dans un 
-répertoire fichier_3_CVS. Le répertoire pour les shapefile devient shapefile_3 (ou 
-? Spatialite). Ce changement est piloté par un choix dans l'onglet Params "Data 
-en version 1.8.x seulement".
+l'extension en version 2.x. Le répertoire pour les fichiers textes devient "csv". Le répertoire pour les shapefile devient "vecteur" (pour les formats non shapefile ? Spatialite). 
+Ce changement est piloté par un choix dans l'onglet Params "Format version 3". Une fois ce choix réalisé, les données contiendront l'altitude et les répertoires sont modifiés.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 ### Ergonomie
 
