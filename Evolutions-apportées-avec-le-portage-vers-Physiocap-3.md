@@ -11,7 +11,8 @@ captures mais de pouvoir aussi décrire des spécificités de votre parcelle...
 SARM. Ces points sont à priori sans végétation, mais peuvent aussi être lié à un 
 arrêt de capture (STOP) ou à un capter qui ne capture pas (salissure, alignement 
 défaillant). Si le monde était simple ce serait une carte des manquants. 
-En fait ce métrique est simplement un excellent métrique de la qualité de vos captures. 
+En fait ce métrique est simplement un excellent métrique de la qualité de vos 
+captures. 
 
 En bordure de parcelle, il désigne les erreurs de contours (si votre signal GPS est 
 précis). 
@@ -24,11 +25,13 @@ votre parcelle contient beaucoup de points sans mesures
 >>> L'altitude donnée par le GPS est surtout indicative, mais si elle est stable, 
 il est probable que la mesure GPS le soit aussi. Son apparition vous permet aussi de 
 tester le module 3D de QGIS.
-
-Attention, ces nouveautés amènent une rupture de compatibilité pour les CSV ou shapefile créés avec 
-l'extension en version 2.x. Le répertoire pour les fichiers textes devient "csv". Le répertoire pour les shapefile devient "vecteur" (pour les formats non shapefile ? Spatialite). 
-Ce changement est piloté par un choix dans l'onglet Params "Format version 3". Une fois ce choix réalisé, les données contiendront l'altitude et les répertoires sont modifiés.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Attention, ces nouveautés amènent une rupture de compatibilité pour les CSV ou shapefile 
+créés avec l'extension en version 2.x. Le répertoire pour les fichiers textes devient "csv".
+Le répertoire pour les shapefile devient "vecteur" (pour les formats non shapefile ? Spatialite).
+Ce changement est décidé par votre choix dans l'onglet Params "Format version 3". 
+Une fois ce choix réalisé, les données contiendront l'altitude et les répertoires sont modifiés.
+
 ### Ergonomie
 
 Le paramétrage du calcul des isolignes était bloquant pour automatiser les interpolations 
