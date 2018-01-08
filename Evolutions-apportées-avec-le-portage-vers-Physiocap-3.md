@@ -2,18 +2,26 @@ Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des ch
 
 ### Simplification de l'extension Physiocap
 Les notions de cépage et mode de taille peu utilisable disparaissent de l'extension. 
-L'utilisateur peut réaliser des projet Physiocap différents avec des contours par cépage 
-ou mode de taille si il veut réaliser des analyses par cépage.  
+_L'utilisateur peut réaliser des projets Physiocap différents avec des contours par cépage _
+_ou par mode de taille si il veut réaliser des analyses différentes. _ 
 
 ### Améliorations pour une analyse synthétique de la qualité des captures Physiocap
 
 Trois nouvelles couches apparaissent : 
-* les lignes brisées de points consécutifs nommés segment brisé
-* les lignes droite de points consécutifs nommés segment brisé
+* les lignes brisées de points consécutifs cohérents sont nommées "Segment brisé"
+* les lignes droites de points consécutifs cohérents nommés "Segment"
 * les points sans mesure sont des point GPS capturés sans mesure de DIAM et 
 SARM.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
->>> Les lignes permettent de qualifier visuellement la précision de votre capture GPS. 
+>>> Ces deux lignes sont calculées lors du filtrage de données. Elles permettent de 
+qualifier visuellement la précision de votre capture GPS. 
+
+On fabrique des ensembles de points cohérents en scrutant la vitesse et la dérive. 
+On conserve uniquement les points dont la vitesse d'acquisition est supérieure à 2,5 km/h. 
+La dérive est l'écart entre la position d'un point avec celle du point précédent.
+Une dérive de plus de 30% est considéré comme suspecte. 
+
+
 
 Lorsque les ligne droites sont parallèles et d'un écartement proche de l'écartement
 prévu lors de capture (tous les 2 m par exemple).
