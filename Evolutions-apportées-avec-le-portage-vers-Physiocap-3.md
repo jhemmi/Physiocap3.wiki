@@ -8,8 +8,8 @@ _ou par mode de taille si il veut réaliser des analyses différentes. _
 ### Améliorations pour une analyse synthétique de la qualité des captures Physiocap
 
 Trois nouvelles couches apparaissent : 
-* les lignes brisées de points consécutifs cohérents sont nommées "Segment brisé"
-* les lignes droites de points consécutifs cohérents nommés "Segment"
+* les lignes brisées de points consécutifs & cohérents sont nommées "Segment brisé"
+* les lignes droites de points consécutifs & cohérents nommés "Segment"
 * les points sans mesure sont des point GPS capturés sans mesure de DIAM et 
 SARM.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -21,36 +21,33 @@ On conserve uniquement les points dont la vitesse d'acquisition est supérieure 
 La dérive est l'écart entre la position d'un point avec celle du point précédent.
 Une dérive de plus de 30% est considéré comme suspecte. 
 
-
-
 Lorsque les ligne droites sont parallèles et d'un écartement proche de l'écartement
-prévu lors de capture (tous les 2 m par exemple).
- 
-Plus les lignes brisées varient autour de la ligne droite, plus la capture est 
+prévu lors de capture (tous les 2 m par exemple), la capture est propre. 
+Si les lignes brisées varient autour de la ligne droite, la capture est 
 imprécise. Si la ligne brisée chevauche les lignes droites de plusieurs rangs, il 
-faut éviter de réaliser de l'interpolation parcellaire. Si des lignes sortent de la 
+faut éviter de réaliser une interpolation parcellaire. Si des lignes sortent de la 
 parcelle, la capture est très douteuse et ne doit pas être exploité sans correction.
      
->>> Les points sans mesure sont à priori sans végétation, mais peuvent aussi être 
-lié à un arrêt de capture (STOP) ou à un capteur qui ne fonctionne pas (salissure, 
-alignement défaillant). Si le monde était simple ce serait une carte des manquants. 
-En fait ce métrique est simplement un excellent métrique de la qualité de vos 
-captures. 
+>>> Les points sans mesure pourrait à priori sans végétation, mais dépende de la 
+vitesse de passage. Ils peuvent aussi être liés à un arrêt de capture (STOP) ou à 
+un capteur qui ne fonctionne pas (salissure, alignement défaillant). 
+Si le monde était simple, ce serait une carte des manquants. 
+En fait, ce nouveau métrique est simplement un excellent métrique de la qualité de vos 
+captures qu'il faut relier à votre connaissance des manquants.
 
-En bordure de parcelle, ces points sans mesure désignent les erreurs de contours 
-(quand votre signal GPS est précis). 
+En bordure de parcelle, ces points sans mesure désignent les erreurs ou la qualité de 
+vos contours (quand votre signal GPS est précis). 
 
 A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit  
 attirer votre attention : il s'agit d'un passage sans vigne ? il s'agit du moment 
-où le capteur Physiocap était colmaté ? c'est juste avant que vous repreniez 
-votre alignement ? Si votre parcelle contient beaucoup de points sans mesures 
-il faut peut être considérer vos capture comme invalide.
+où le capteur Physiocap était colmaté ? vous avez repris votre alignement ? 
+Si votre parcelle contient beaucoup de points sans mesures, il faut peut être 
+considérer vos capture comme invalides.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Plusieurs nouveaux champs sont extraits lors des opérations de filtrage des données : 
-le % de points sans mesure, l'altitude relevé par le GPS, le densité de mesure par 
-hectare qui indique le taux de couverture de vos mesures Physiocap.
-** A TERMINER**. 
+le % de points sans mesure, l'altitude relevé par le GPS, le densité de mesures par 
+hectare qui indique le taux de couverture de vos mesures Physiocap. 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Ces deux premiers métriques ont l’ambiguïté d'être d'excellents marqueurs de la 
 qualité de vos captures mais de pouvoir aussi décrire des spécificités de votre 
@@ -69,9 +66,10 @@ Son apparition vous permet aussi de tester le module 3D de QGIS.
 
 Attention, ces nouveautés amènent une rupture de compatibilité pour les CSV ou shapefile 
 créés avec l'extension en version 2.x. Le répertoire pour les fichiers textes devient "csv".
-Le répertoire pour les shapefile devient "vecteur" (pour les formats non shapefile ? Spatialite).
+Le répertoire pour les shapefile devient "vecteur".
 Ce changement est décidé par votre choix dans l'onglet Params "Format version 3". 
-Une fois ce choix réalisé, les données contiendront l'altitude et les répertoires sont modifiés.
+Une fois ce choix réalisé, les données contiendront l'altitude ainsi que les nouveaux 
+métriques et les répertoires sont modifiés.
 
 ### Ergonomie
 
@@ -85,12 +83,18 @@ deux isolignes et votre max. L'extension calcule le nombre d'isolignes probables
 * il devient alors possible d’enchaîner l'interpolation de ces 3 métriques en un 
 seul calcul Intra
 
-
-### Modifications liées au portage ou à QGIS 3
-
-Les templates (modèle de style de QGIS) livrés ont été renommés. Le choix d'un "répertoire utilisateur" pour gérer vos styles spécifique a évolué : il pointe maintenant sous chemin_local/project_templates/Physiocap3 au lieu de $USER/.qgis2/project_templates
+Les templates (modèle de style de QGIS) livrés ont été renommés. Le choix d'un "répertoire 
+utilisateur" pour gérer vos styles spécifique a évolué : il pointe maintenant 
+sous chemin_local/project_templates/Physiocap3 au lieu de $USER/.qgis2/project_templates
 
 Le fichier CSV des points avec les valeurs zéro est renommé de de POINT_0 en POINTS_ET_0
 
+### Modifications liées au portage ou à QGIS 3
+
+Le format memory est envisagé. les vecteur est image ne sont pas stocké sur le disque ce 
+qui peut être interressant pour les mise au point.
+Le format GeoPackge pour remplacer le shapefile et transporter ses projets en entier.
+Les histogrammes pourrait être publié avec plotpy, ce qui ouvrirai les possibilités de 
+présentation propre à l'utilisateur.
 Saga version 2.3.1 est maintenant disponible sous Linux. 
 
