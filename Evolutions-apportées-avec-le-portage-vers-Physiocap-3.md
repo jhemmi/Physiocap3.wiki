@@ -1,6 +1,6 @@
 Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des choix de codage, mais aussi d'apporter des évolutions à l'extension. Les évolutions sont présentées en 3 chapitres.
 
-### Améliorations pour une analyse synthétique de la qualité de vos captures
+### Améliorations pour une analyse synthétique de la qualité des captures Physiocap
 
 Deux nouveaux champs sont extraits lors des opérations de filtrage des données : les points sans mesure et l'altitude relevé par le GPS. 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -9,23 +9,27 @@ captures mais de pouvoir aussi décrire des spécificités de votre parcelle...
 
 >>> les points sans mesure sont des point GPS capturés sans mesure de DIAM et 
 SARM. Ces points sont à priori sans végétation, mais peuvent aussi être lié à un 
-arrêt de capture (STOP) ou à un capter qui ne capture pas (salissure, alignement 
+arrêt de capture (STOP) ou à un capteur qui ne fonctionne pas (salissure, alignement 
 défaillant). Si le monde était simple ce serait une carte des manquants. 
 En fait ce métrique est simplement un excellent métrique de la qualité de vos 
 captures. 
 
-En bordure de parcelle, il désigne les erreurs de contours (si votre signal GPS est 
+En bordure de parcelle, il désigne les erreurs de contours (quand votre signal GPS est 
 précis). 
 
 A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit vous 
-attirer vers un contrôle : il s'agit d'un passage ? il s'agit du moment où le capteur 
-Physiocap était colmaté ? c'est juste avant que vous repreniez votre alignement ? Si 
-votre parcelle contient beaucoup de points sans mesures 
+attirer vers un contrôle : il s'agit d'un passage sans vigne ? il s'agit du moment 
+où le capteur Physiocap était colmaté ? c'est juste avant que vous repreniez 
+votre alignement ? Si votre parcelle contient beaucoup de points sans mesures 
+il faut peut être considérer vos capture comme invalide.
 
 >>> L'altitude donnée par le GPS est surtout indicative, mais si elle est stable, 
 il est probable que la mesure GPS le soit aussi. Son apparition vous permet aussi de 
 tester le module 3D de QGIS.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+### Rupture de compatibilité
+
 Attention, ces nouveautés amènent une rupture de compatibilité pour les CSV ou shapefile 
 créés avec l'extension en version 2.x. Le répertoire pour les fichiers textes devient "csv".
 Le répertoire pour les shapefile devient "vecteur" (pour les formats non shapefile ? Spatialite).
@@ -47,7 +51,7 @@ seul calcul Intra
 
 ### Modifications liées au portage ou à QGIS 3
 
-Les templates (modèle de style de QGIS) livré ont été renommés. Le choix d'un "répertoire utilisateur" pour gérer vos styles spécifique a évolué : il pointe maintenant sous chemin_local/project_templates/Physiocap3 au lieu de chemin_.qgis2/project_templates
+Les templates (modèle de style de QGIS) livrés ont été renommés. Le choix d'un "répertoire utilisateur" pour gérer vos styles spécifique a évolué : il pointe maintenant sous chemin_local/project_templates/Physiocap3 au lieu de $USER/.qgis2/project_templates
 
 Le fichier CSV des points avec les valeurs zéro est renommé de de POINT_0 en POINTS_ET_0
 
