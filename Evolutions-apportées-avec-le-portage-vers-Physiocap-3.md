@@ -1,10 +1,5 @@
 Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des choix de codage, mais aussi d'apporter des évolutions à l'extension.
 
-### Simplification de l'extension Physiocap
-Les notions de cépage et mode de taille peu utiles disparaissent de l'extension. 
-L'utilisateur peut réaliser des projets Physiocap différents avec des contours par cépage
-ou par mode de taille si il veut réaliser des analyses différentes. 
-
 ### Améliorations pour une analyse synthétique de la qualité des captures Physiocap
 
 Trois nouvelles couches apparaissent : 
@@ -63,14 +58,20 @@ avec le dénivelé de la parcelle (2*écart = le dénivelé).
 Son apparition vous permet aussi de tester le module 3D de QGIS.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-### Rupture de compatibilité
+### Pas de rupture de compatibilité, mais changements lors du passage à la Version 3 
 
 Attention, ces nouveautés amènent une rupture de compatibilité pour les CSV ou shapefile 
 créés avec l'extension en version 2.x. Le répertoire pour les fichiers textes devient "csv".
 Le répertoire pour les shapefile devient "vecteur".
-Ce changement est décidé par votre choix dans l'onglet Params "Format version 3". 
+Ce changement est piloté par le choix utilisateur dans l'onglet Params "Format version 3". 
 Une fois ce choix réalisé, les données contiendront l'altitude ainsi que les nouveaux 
 métriques et les répertoires sont modifiés.
+En format version 2 les nouveaux attributs et couches ne sont pas disponibles, par contre
+les traitements tournent toujours.
+
+Les notions de cépage et mode de taille peu utiles **disparaissent de l'extension**. 
+L'utilisateur peut réaliser des projets Physiocap différents avec des contours par cépage
+ou par mode de taille si il veut réaliser des analyses différentes. 
 
 ### Ergonomie
 
