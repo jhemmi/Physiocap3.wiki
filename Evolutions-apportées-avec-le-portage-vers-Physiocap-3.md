@@ -1,4 +1,9 @@
-Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des choix de codage, mais aussi d'apporter des évolutions à l'extension. Les évolutions sont présentées en 3 chapitres.
+Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des choix de codage, mais aussi d'apporter des évolutions à l'extension.
+
+### Simplification de l'extension Physiocap
+Les notions de cépage et mode de taille peu utilisable disparaissent de l'extension. 
+L'utilisateur peut réaliser des projet Physiocap différents avec des contours par cépage 
+ou mode de taille si il veut réaliser des analyses par cépage.  
 
 ### Améliorations pour une analyse synthétique de la qualité des captures Physiocap
 
@@ -18,48 +23,38 @@ imprécise. Si la ligne brisée chevauche les lignes droites de plusieurs rangs,
 faut éviter de réaliser de l'interpolation parcellaire. Si des lignes sortent de la 
 parcelle, la capture est très douteuse et ne doit pas être exploité sans correction.
      
->>> Les points sans mesure sont à priori sans végétation, mais peuvent aussi être lié à 
-un arrêt de capture (STOP) ou à un capteur qui ne fonctionne pas (salissure, alignement 
-défaillant). Si le monde était simple ce serait une carte des manquants. 
+>>> Les points sans mesure sont à priori sans végétation, mais peuvent aussi être 
+lié à un arrêt de capture (STOP) ou à un capteur qui ne fonctionne pas (salissure, 
+alignement défaillant). Si le monde était simple ce serait une carte des manquants. 
 En fait ce métrique est simplement un excellent métrique de la qualité de vos 
 captures. 
 
 En bordure de parcelle, ces points sans mesure désignent les erreurs de contours 
 (quand votre signal GPS est précis). 
 
-A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit vous 
-attirer vers un contrôle : il s'agit d'un passage sans vigne ? il s'agit du moment 
+A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit  
+attirer votre attention : il s'agit d'un passage sans vigne ? il s'agit du moment 
 où le capteur Physiocap était colmaté ? c'est juste avant que vous repreniez 
 votre alignement ? Si votre parcelle contient beaucoup de points sans mesures 
 il faut peut être considérer vos capture comme invalide.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Plusieurs nouveaux champs sont extraits lors des opérations de filtrage des données : 
-le % de points sans mesure, l'altitude relevé par le GPS et le densité de mesure par 
-hectare. 
+le % de points sans mesure, l'altitude relevé par le GPS, le densité de mesure par 
+hectare qui indique le taux de couverture de vos mesures Physiocap.
+** A TERMINER**. 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-Ces métriques ont l’ambiguïté d'être d'excellents marqueurs de la qualité de vos 
-captures mais de pouvoir aussi décrire des spécificités de votre parcelle...
+Ces deux premiers métriques ont l’ambiguïté d'être d'excellents marqueurs de la 
+qualité de vos captures mais de pouvoir aussi décrire des spécificités de votre 
+parcelle...
 
->>> les points sans mesure sont des point GPS capturés sans mesure de DIAM et 
-SARM. Ces points sont à priori sans végétation, mais peuvent aussi être lié à un 
-arrêt de capture (STOP) ou à un capteur qui ne fonctionne pas (salissure, alignement 
-défaillant). Si le monde était simple ce serait une carte des manquants. 
-En fait ce métrique est simplement un excellent métrique de la qualité de vos 
-captures. 
-
-En bordure de parcelle, il désigne les erreurs de contours (quand votre signal GPS est 
-précis). 
-
-A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit vous 
-attirer vers un contrôle : il s'agit d'un passage sans vigne ? il s'agit du moment 
-où le capteur Physiocap était colmaté ? c'est juste avant que vous repreniez 
-votre alignement ? Si votre parcelle contient beaucoup de points sans mesures 
-il faut peut être considérer vos capture comme invalide.
+>>> le % de points sans mesure est un indicateur du taux de manquant ou de la qualité 
+de votre capture  
 
 >>> L'altitude donnée par le GPS est surtout indicative, mais si elle est stable, 
-il est probable que la mesure GPS le soit aussi. Son apparition vous permet aussi de 
-tester le module 3D de QGIS.
+il est probable que la mesure GPS le soit aussi. L'écart d'altitude est corrélé 
+avec le dénivelé de la parcelle (2*écart = le dénivelé).   
+Son apparition vous permet aussi de tester le module 3D de QGIS.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ### Rupture de compatibilité
