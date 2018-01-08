@@ -81,7 +81,8 @@ car proposer des valeurs (min-max) spécifique à la situation. L'amélioration 
 "DIAM NBSARMM2 BIOMGCEP"
 * la possibilité de fixer des isolignes stables : votre min, la valeur du pas entre 
 deux isolignes et votre max. L'extension calcule le nombre d'isolignes probables.
-* il devient alors possible d’enchaîner l'interpolation de ces 3 métriques en un 
+
+Il devient alors possible d’enchaîner l'interpolation de ces 3 métriques en un 
 seul calcul Intra
 
 Les templates (modèle de style de QGIS) livrés ont été renommés. Le choix d'un "répertoire 
