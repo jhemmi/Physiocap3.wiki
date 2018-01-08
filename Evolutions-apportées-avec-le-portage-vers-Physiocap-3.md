@@ -1,9 +1,9 @@
 Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des choix de codage, mais aussi d'apporter des évolutions à l'extension.
 
 ### Simplification de l'extension Physiocap
-Les notions de cépage et mode de taille peu utilisable disparaissent de l'extension. 
-_L'utilisateur peut réaliser des projets Physiocap différents avec des contours par cépage _
-_ou par mode de taille si il veut réaliser des analyses différentes. _ 
+Les notions de cépage et mode de taille peu utiles disparaissent de l'extension. 
+L'utilisateur peut réaliser des projets Physiocap différents avec des contours par cépage
+ou par mode de taille si il veut réaliser des analyses différentes. 
 
 ### Améliorations pour une analyse synthétique de la qualité des captures Physiocap
 
@@ -17,7 +17,8 @@ SARM.
 qualifier visuellement la précision de votre capture GPS. 
 
 On fabrique des ensembles de points cohérents en scrutant la vitesse et la dérive. 
-On conserve uniquement les points dont la vitesse d'acquisition est supérieure à 2,5 km/h. 
+On conserve uniquement les points dont la vitesse d'acquisition est supérieure 
+à 2,5 km/h. 
 La dérive est l'écart entre la position d'un point avec celle du point précédent.
 Une dérive de plus de 30% est considéré comme suspecte. 
 
@@ -91,10 +92,16 @@ Le fichier CSV des points avec les valeurs zéro est renommé de de POINT_0 en P
 
 ### Modifications liées au portage ou à QGIS 3
 
-Le format memory est envisagé. les vecteur est image ne sont pas stocké sur le disque ce 
-qui peut être interressant pour les mise au point.
-Le format GeoPackge pour remplacer le shapefile et transporter ses projets en entier.
-Les histogrammes pourrait être publié avec plotpy, ce qui ouvrirai les possibilités de 
-présentation propre à l'utilisateur.
-Saga version 2.3.1 est maintenant disponible sous Linux. 
+Le format memory est envisagé. les vecteur et image ne sont plus mémorisé sur le disque ce 
+qui peut être intéressant pour les mises au point.
+
+Le format GeoPackge pourrait remplacer le shapefile et transporter ensemble les données d'un
+projet Physiocap.
+
+Les histogrammes pourraient être publiés avec plotpy, ce qui ouvrirai les possibilités de 
+présentation propre à chaque utilisateur.
+
+Saga version 2.3.1 est maintenant disponible sous Linux. Ce qui pourrait supprimer la 
+le choix vers GDAL (AC)
+
 
