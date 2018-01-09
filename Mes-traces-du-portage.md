@@ -3,33 +3,27 @@ Les traces du portage vers QGIS 3 et du Reste à Faire.
 Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux versions pour QGIS 2 et QGIS 3 mais une nouvelle branche pour QGIS 3. La [version 1.8.3](https://github.com/jhemmi/QgisPhysiocapPlugin/releases/tag/1.8.3) de l'extension QGIS 2 sera une branche sans nouvelle évolution.
   
 ### Next Todo
+
+* Format geopackage
 * Mise au point appel Saga sous linux et test PC
 * Vérifier le calcul des iso et raster detail si non demandé 
 * Vérifier la génération des traductions à partir de fr (si ""tr("" conservation des accentuations)
 
 ? No translation for an empty SRS to PROJ.4 format)
 
-? OGR "Warning source de données invalide()". Voir la traduction de GPS en L93 (CIVC) qui s'appuie sur OGR
-
-
 
 ### RAF
 
 Tester les "str(" devenus inutiles
 
-Finir de tester WKBType qui n'est plus dans Qgis mais dans QgsWkbTypes
-
-Voir les warnings au démarrage de QGIS 3 :Physiocap3.py", line 39 ... cf utils ligne 166
-			    from osgeo import osr
-
-Pour les nom de champs des moyennes : utilisation des alias avec shapefile (faire un qml par forme) https://georezo.net/forum/viewtopic.php?id=97172
+Pour les nom de champs des moyennes : utilisation des alias avec shapefile (faire un qml par forme) https://georezo.net/forum/viewtopic.php?id=97172, non plutôt passé en geopackage
 
 Renommer ou non en *3.py ?
 
 ### Les imports
-VU qt5 QtWidgets Qgis
+Vu qt5 QtWidgets Qgis
 
-VU les import stricts
+Vu les import stricts
 
 Vu licences
 
@@ -54,6 +48,10 @@ layer.iterItems disparu pointer vers la fonction de rechercher_layer_par_ID
 Python 3 has_key devient in (Liste des attributs dans inter non complete)
 
 Toutes les exceptions héritent de BaseException (et ont besoin d'un paramètre lors du raise)
+
+Voir les warnings au démarrage de QGIS 3 :Physiocap3.py", line 39 ... cf utils ligne 166
+			    from osgeo import osr
+OGR "Warning source de données invalide()". Traduction de GPS en L93 ne s'appuie puis sur OGR
  
 ### Les paramètres vers python3
 Ln python3 python
