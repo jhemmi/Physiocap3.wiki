@@ -42,8 +42,8 @@ considérer vos capture comme invalides.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Plusieurs nouveaux champs sont extraits lors des opérations de filtrage des données : 
-le % de points sans mesure, l'altitude relevé par le GPS, le densité de mesures par 
-hectare qui indique le taux de couverture de vos mesures Physiocap. 
+le % de points sans mesure, l'altitude relevé par le GPS, la surface et le densité de mesures par 
+hectare qui permettent d'indiquer un taux de couverture de vos mesures Physiocap. 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Ces deux premiers métriques ont l’ambiguïté d'être d'excellents marqueurs de la 
 qualité de vos captures mais de pouvoir aussi décrire des spécificités de votre 
@@ -56,6 +56,9 @@ de votre capture
 il est probable que la mesure GPS le soit aussi. L'écart d'altitude est corrélé 
 avec le dénivelé de la parcelle (2*écart = le dénivelé).   
 Son apparition vous permet aussi de tester le module 3D de QGIS.
+
+Les deux derniers métriques (surface et densité de point physiocap) sont des 
+indicateurs de la pertinence de vos captures. 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ### Pas de rupture de compatibilité, mais changements lors du passage à la Version 3 
@@ -72,6 +75,8 @@ les traitements tournent toujours.
 Les notions de cépage et mode de taille peu utiles **disparaissent de l'extension**. 
 L'utilisateur peut réaliser des projets Physiocap différents avec des contours par cépage
 ou par mode de taille si il veut réaliser des analyses différentes. 
+
+
 
 ### Ergonomie
 
@@ -93,17 +98,20 @@ sous chemin_local/project_templates/Physiocap3 au lieu de $USER/.qgis2/project_t
 Le fichier CSV des points avec les valeurs zéro est renommé de de POINT_0 en POINTS_ET_0
 
 ### Modifications liées au portage ou à QGIS 3
+Ces choix ne sont pas encore réalisés.
 
-Le format memory est envisagé. les vecteur et image ne sont plus mémorisé sur le disque ce 
-qui peut être intéressant pour les mises au point.
+Utilisatioin de la 3D pour voir en inter de premières carte de diam, sarm ou biom.
 
-Le format GeoPackge pourrait remplacer le shapefile et transporter ensemble les données d'un
-projet Physiocap.
+Le format memory est envisagé. Les vecteurs et rasters ne sont plus mémorisés sur le 
+disque ce qui peut être intéressant pour les mises au point.
+
+Le format GeoPackge pourrait remplacer le shapefile et permettre de transporter 
+l'ensemble les données d'un projet Physiocap.
 
 Les histogrammes pourraient être publiés avec plotpy, ce qui ouvrirai les possibilités de 
 présentation propre à chaque utilisateur.
 
 Saga version 2.3.1 est maintenant disponible sous Linux. Ce qui pourrait supprimer la 
-le choix vers GDAL (AC)
+le choix vers GDAL (AC si compatible avec SAGA 2.3.2 présent sous QGIS 3 et Windows)
 
 
