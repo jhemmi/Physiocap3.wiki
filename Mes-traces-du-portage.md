@@ -4,6 +4,7 @@ Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux 
   
 ### Next Todo
 
+* Rapatrier les qml en V3
 * Format geopackage
 * Mise au point appel Saga sous linux et test PC
 * Vérifier le calcul des iso et raster detail si non demandé 
