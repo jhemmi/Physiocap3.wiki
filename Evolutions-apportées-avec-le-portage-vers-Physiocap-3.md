@@ -76,7 +76,7 @@ Les notions de cépage et mode de taille peu utiles **disparaissent de l'extensi
 L'utilisateur peut réaliser des projets Physiocap différents avec des contours par cépage
 ou par mode de taille si il veut réaliser des analyses différentes. 
 
-
+L'attribut DIAM pourrait devenir SECTION.
 
 ### Ergonomie
 
@@ -95,18 +95,20 @@ Les templates (modèle de style de QGIS) livrés ont été renommés. Le choix d
 utilisateur" pour gérer vos styles spécifique a évolué : il pointe maintenant 
 sous chemin_local/project_templates/Physiocap3 au lieu de $USER/.qgis2/project_templates
 
-Le fichier CSV des points avec les valeurs zéro est renommé de de POINT_0 en POINTS_ET_0
+Les fichiers CSV des points avec les valeurs zéro sont nommé POINT_0_SEUL en POINTS_AVEC_0
 
 ### Modifications liées au portage ou à QGIS 3
-Ces choix ne sont pas encore réalisés.
+Ces choix ne sont encore ni finalisés, ni réalisés.
 
-Utilisatioin de la 3D pour voir en inter de premières carte de diam, sarm ou biom.
+Utilisation de la 3D pour voir, en inter, de premières cartes de diam, sarm ou biom.
+Pour l'altitude aussi.
 
-Le format memory est envisagé. Les vecteurs et rasters ne sont plus mémorisés sur le 
+Le format de données memory est envisagé. Les vecteurs et rasters ne sont plus mémorisés sur le 
 disque ce qui peut être intéressant pour les mises au point.
 
-Le format GeoPackge pourrait remplacer le shapefile et permettre de transporter 
-l'ensemble les données d'un projet Physiocap.
+Le format de données GeoPackage pourrait remplacer le shapefile et permettre de transporter 
+l'ensemble les données d'un projet Physiocap. La longueur des attributs deviendrait libre 
+(reste à définir si AVERAGE_DIAM est meilleur que MOYENNE_DIAMETRE, MEDIANE_DIAMETRE, ECART_DIAMETRE) 
 
 Les histogrammes pourraient être publiés avec plotpy, ce qui ouvrirai les possibilités de 
 présentation propre à chaque utilisateur.
