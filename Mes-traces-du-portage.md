@@ -5,13 +5,19 @@ Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux 
 ### Next Todo
 
 * Rapatrier les qml en V3
-* Format geopackage
+* stocker pdop dans cvs
+* Chercher les points brisés dans chaque parcelles et générer alors des segments et azimut
+* Reprendre calcul de distance dans segment (cf GPS) 
+* Format memory puis geopackage
 * Mise au point appel Saga sous linux et test PC
-* Vérifier le calcul des iso et raster detail si non demandé 
+* Vérifier le calcul des iso et raster détail si non demandé 
 * Vérifier la génération des traductions à partir de fr (si ""tr("" conservation des accentuations)
 
+### Trace console (bug ou avertissement)
 ? No translation for an empty SRS to PROJ.4 format)
-
+? Error 6 quand Raster
+? Raw cvs non fermé (voir shutil)
+? resultat.txt non fermé (cas d'exception à trouver)
 
 ### RAF
 
