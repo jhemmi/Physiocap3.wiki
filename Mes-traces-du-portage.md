@@ -1,14 +1,18 @@
 Les traces du portage vers QGIS 3 et du Reste à Faire.
 
-Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux versions pour QGIS 2 et QGIS 3 mais une nouvelle branche pour QGIS 3. La [version 1.8.3](https://github.com/jhemmi/QgisPhysiocapPlugin/releases/tag/1.8.3) de l'extension QGIS 2 sera une branche sans nouvelle évolution.
+Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux versions pour QGIS 2 et QGIS 3 mais une nouvelle branche pour QGIS 3. La [version 1.8.3](https://github.com/jhemmi/QgisPhysiocapPlugin/releases/tag/1.8.3) de l'extension QGIS 2 restera une branche sans nouvelle évolution.
   
-### Next Todo
+### Next Todo avant livraison V3.Beta_inter
 
-* Rapatrier les qml en V3
-* stocker pdop dans cvs
-* Chercher les points brisés dans chaque parcelles et générer alors des segments et azimut
+* à tester : Rapatrier les qml en V3 (voir seuil m)
+* à tester : stocker pdop dans cvs puis ICI-0 inter moy med ecart
+* ICI-1 Chercher les points brisés dans chaque parcelles et générer alors des segments et azimut
+* Test sur data volumineuse sous Windows
+
+### Next Todo
 * Reprendre calcul de distance dans segment (cf GPS) 
 * Format memory puis geopackage
+* 3D pour diam et altitude
 * Mise au point appel Saga sous linux et test PC
 * Vérifier le calcul des iso et raster détail si non demandé 
 * Vérifier la génération des traductions à partir de fr (si ""tr("" conservation des accentuations)
