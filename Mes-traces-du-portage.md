@@ -4,9 +4,9 @@ Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux 
   
 ### Next Todo avant livraison V3.Beta_inter
 
+* à tester histo matplotlib ou pyplot
 * à tester : Rapatrier les qml en V3 (voir seuil m)
-* à tester : stocker pdop dans cvs puis ICI-0 inter moy med ecart
-* ICI-1 Chercher les points brisés dans chaque parcelles et générer alors des segments et azimut
+* Regarder les azimut des segments inter
 * Test sur data volumineuse sous Windows
 
 ### Next Todo
@@ -21,7 +21,7 @@ Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux 
 ? No translation for an empty SRS to PROJ.4 format)
 ? Error 6 quand Raster
 ? Raw cvs non fermé (voir shutil)
-? resultat.txt non fermé (cas d'exception à trouver)
+? resultat.txt non fermé (cas d'exception à trouver - affichage)
 
 ### RAF
 
@@ -49,6 +49,8 @@ QgsPoint en QgsPointXY
 Polygon (**MultiPolygon**) sinon pas d'extent 
 
 QsgMapLayerRegistry est inclus dans QgsProject
+
+QgsDistance.setCRS 1 ou 2 parametres de création (diff windows et Linux)
 
 layerName( to name(
 
@@ -109,7 +111,7 @@ pip install --upgrade pip
 pip install nose
 sudo apt-get install python3-coverage
 
-# Matplotlib pour Physiocap
+# Matplotlib pour Physiocap 
 sudo apt-get install python3-matplotlib
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 
 
