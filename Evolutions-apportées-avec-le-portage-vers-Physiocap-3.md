@@ -5,7 +5,8 @@ Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des ch
 Trois nouvelles couches apparaissent : 
 * les lignes brisées de points consécutifs & cohérents sont nommées "Segment brisé"
 * les lignes droites de points consécutifs & cohérents nommés "Segment"
-* les points sans mesure sont des point GPS capturés sans mesure ni de DIAM, ni de SARM.
+* les "Points sans mesure" sont des point GPS capturés sans mesure ni de DIAM, 
+ni de SARM.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 >>> Ces deux lignes sont calculées lors du filtrage de données. Elles permettent de 
 qualifier visuellement la précision de votre capture GPS. 
