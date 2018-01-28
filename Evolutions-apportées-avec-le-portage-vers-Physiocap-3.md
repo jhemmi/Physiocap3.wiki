@@ -5,8 +5,7 @@ Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des ch
 Trois nouvelles couches apparaissent : 
 * les lignes brisées de points consécutifs & cohérents sont nommées "Segment brisé"
 * les lignes droites de points consécutifs & cohérents nommés "Segment"
-* les points sans mesure sont des point GPS capturés sans mesure de DIAM et 
-SARM.
+* les points sans mesure sont des point GPS capturés sans mesure ni de DIAM, ni de SARM.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 >>> Ces deux lignes sont calculées lors du filtrage de données. Elles permettent de 
 qualifier visuellement la précision de votre capture GPS. 
@@ -85,6 +84,7 @@ car proposer des valeurs (min-max) spécifique à la situation. L'amélioration 
 
 * sur un choix des 3 métriques à interpoler pas exemple "DIAM SARM BIOM" ou 
 "DIAM NBSARMM2 BIOMGCEP"
+
 * la possibilité de fixer des isolignes stables : votre min, la valeur du pas entre 
 deux isolignes et votre max. L'extension calcule le nombre d'isolignes probables.
 
@@ -95,7 +95,13 @@ Les templates (modèle de style de QGIS) livrés ont été renommés. Le choix d
 utilisateur" pour gérer vos styles spécifique a évolué : il pointe maintenant 
 sous chemin_local/project_templates/Physiocap3 au lieu de $USER/.qgis2/project_templates
 
+Le fichier CSV des points est nommé POINT_SANS_0.
 Les fichiers CSV des points avec les valeurs zéro sont nommé POINT_0_SEUL en POINTS_AVEC_0
+
+Les traces sont dorénavant paramétrables en 3 mode:
+* Traces complètes est le mode verbeux (mais ralenti pour des cas de nombreuses parcelles)
+* Trace minimales est un compromis
+* Pas de traces est complètement muet (mais le plus rapide pour vos traitement de masse).
 
 ### Modifications liées au portage ou à QGIS 3
 Ces choix ne sont encore ni finalisés, ni réalisés.
