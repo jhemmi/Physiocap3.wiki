@@ -1,1 +1,1 @@
-Retrouvez les évolutions en cours](https://github.com/jhemmi/Physiocap3/wiki/Evolutions-apport%C3%A9es-avec-le-portage-vers-Physiocap-3) durant le portage vers QGIS 3 et les [palteformes de test](https://github.com/jhemmi/Physiocap3/wiki/Plateformes-de-tests-de-Physiocap-3-pour-QGIS-3)
+Retrouvez les [évolutions en cours](https://github.com/jhemmi/Physiocap3/wiki/Evolutions-apport%C3%A9es-avec-le-portage-vers-Physiocap-3) durant le portage vers QGIS 3 et les [plateformes de test](https://github.com/jhemmi/Physiocap3/wiki/Plateformes-de-tests-de-Physiocap-3-pour-QGIS-3)
