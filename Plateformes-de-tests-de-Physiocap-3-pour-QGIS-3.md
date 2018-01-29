@@ -27,13 +27,21 @@ Détails des outils dans QGIS 3 par plateforme de test
 ** Windows 10 1703 sous Intel N3700 1,60 GHz et 4 Gi Ram(64 bits)
 
 ** Ubuntu 17.10 artful 4.13.0-19 (64 bits)**
+
 Version de QGIS 2.99.0-Master  
+
 Révision du code 336995dc30
+
 Compilé avec Qt 5.9.1
+
 Compilé avec GDAL/OGR 2.2.1
+
 Compilé avec GEOS 3.5.1-CAPI-1.9.1
+
 Version du client PostgreSQL 9.6.6
+
 Version de SpatiaLite 4.3.0a
+
 Version de PROJ.4 : 493
 
-Pas de compatibilité de QGIS 3 avec les machines 32 bits
+Aucun test de QGIS 3 avec des machines 32 bits n'a été réalisé. 
