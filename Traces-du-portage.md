@@ -2,19 +2,20 @@ Les traces du portage vers QGIS 3 et du Reste à Faire.
 
 Le port de l'extension Physiocap vers QGIS 3 ne prévoit pas le support de deux versions pour QGIS 2 et QGIS 3 mais une nouvelle branche pour QGIS 3. La [version 1.8.3](https://github.com/jhemmi/QgisPhysiocapPlugin/releases/tag/1.8.3) de l'extension QGIS 2 restera une branche sans nouvelle évolution.
   
-### Next Todo avant livraison V3.Beta_inter
-
-* à tester histo matplotlib ou pyplot
-* à tester : Rapatrier les qml en V3 (voir seuil m)
-* Regarder les azimut des segments inter
-* Test sur data volumineuse sous Windows
-
-### Next Todo
-* Reprendre calcul de distance dans segment (cf GPS) 
-* Format memory puis geopackage
-* 3D pour diam et altitude
-* Mise au point appel Saga sous linux et test PC
+### Todo avant livraison V3.Beta_intra
+* Mise au point appel Saga sous PC (et Linux ? abandon appel gdal)
+* Paramétrage des appels Intra pour 3 métriques
 * Vérifier le calcul des iso et raster détail si non demandé 
+
+### Todo avant livraison V3.Beta_inter 0.5
+* Reprendre calcul de distance dans segment (cf GPS) 
+* Regarder les azimuts et longueur des segments inter
+* Créer histogramme segment (nombre * longueur)
+* 3D pour diam et altitude ou dérive
+* à tester pyplot
+
+### Todo
+* Format memory puis geopackage
 * Vérifier la génération des traductions à partir de fr (si ""tr("" conservation des accentuations)
 
 ### Trace console (bug ou avertissement)
@@ -29,8 +30,6 @@ Tester les "str(" devenus inutiles
 
 Pour les nom de champs des moyennes : utilisation des alias avec shapefile (faire un qml par forme) https://georezo.net/forum/viewtopic.php?id=97172, non plutôt passé en geopackage
 
-Renommer ou non en *3.py ?
-
 ### Les imports
 Vu qt5 QtWidgets Qgis
 
@@ -39,6 +38,16 @@ Vu les import stricts
 Vu licences
 
 Vu suppressions des les "u/" et autres
+
+Vu log différenciables (complète, mini ou absente)
+
+Vu Histogramme
+
+Vu Segment Inter
+
+Vu Rapatrier les qml en V3
+
+Vu Test sur data volumineuse sous Windows (cf plateforme de test)
 
 ### Les API ou autres obsolètes
 
@@ -62,8 +71,8 @@ Python 3 has_key devient in (Liste des attributs dans inter non complete)
 
 Toutes les exceptions héritent de BaseException (et ont besoin d'un paramètre lors du raise)
 
-Voir les warnings au démarrage de QGIS 3 :Physiocap3.py", line 39 ... cf utils ligne 166
-			    from osgeo import osr
+Supprimer les warnings au démarrage de QGIS 3 :Physiocap3.py", line 39 ... cf utils ligne 166
+			    plus d'import from osgeo import osr
 OGR "Warning source de données invalide()". Traduction de GPS en L93 ne s'appuie puis sur OGR
  
 ### Les paramètres vers python3
