@@ -12,6 +12,7 @@ Les améliorations arrivées avec Physiocap 3 sont décrites [dans évolutions a
   >> Versions du Plugin testées          Brut/Filtré/0-Mesure  Diam/segment     Date du test
 
 * Windows 10 et QGIS 3 (2.99.0-3)                                                 jhemmi.eu
+  >> Physiocap 3 BETA inter 0.2 (QGIS)   603 / 446  / 157       446 / 6   Non     01/02/2018 OK Inter 
   >> Physiocap 3 BETA inter 0.2 (github) 603 / 446  / 157       446 / 6   Non     01/02/2018 OK templates initaux  
   >> Physiocap 3 BETA inter 0.1 (source) 651288/429351/203674 429351/5971 Non     28/01/2018 OK Test robustesse
   >> Physiocap 3 BETA inter 0.1 (source) 603 / 446  / 157       446 / 6   Non     28/01/2018 OK avec histo
