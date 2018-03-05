@@ -6,7 +6,6 @@ La sortie de la version "freeze" de QGIS 3.0.0 Girona (fin février 2018) est de
 
 La dernière version est Physiocap 3.O.O-Inter ne contient pas le module Intra.
 _La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra._
-Les améliorations arrivées avec Physiocap 3 sont décrites [dans évolutions apportées.](https://github.com/jhemmi/Physiocap3/wiki/Evolutions-apport%C3%A9es-avec-le-portage-vers-Physiocap-3)
 
 *Liste des systèmes d'exploitation de tests du projet
   VERSION QGIS 3                         Points         Inter    Intra Testeur
