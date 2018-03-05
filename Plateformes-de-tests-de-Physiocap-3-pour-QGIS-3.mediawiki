@@ -13,7 +13,7 @@ _La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra._
 
 * Windows 10
   QGIS 3.0.0 Girona (rev 001c80b0c3)                                    jhemmi.eu
-  >>  ​φ 3.0.0 source            603 / 446  / 157       446 / 6   Non    04/03/2018 OK Inter 
+  >>  ​φ 3.0.3 - source         603 / 446  / 157       446 / 6   Non    04/03/2018 OK Inter 
 
   QGIS 3 (2.99.0-3)                                                     jhemmi.eu
   >> ​φ 3 BETA inter 0.2 -QGIS  603 / 446  / 157       446 / 6   Non     01/02/2018 OK Inter 
@@ -22,8 +22,8 @@ _La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra._
   >> ​φ 3 BETA inter 0.1-source 603 / 446  / 157       446 / 6   Non     28/01/2018 OK avec histo
 
 * Ubuntu 17.10
-  QGIS 3.0.2 Master (rev                                                jhemmi.eu
-  >> φ 3.0.0 - source          603 / 446  / 157       446 / 6   Non     05/03/2018 OK Inter 
+  QGIS 3.1.0-Master (rev 871132eae6) compilé le 04/03/2018              jhemmi.eu
+  >> φ 3.0.3 - source          603 / 446  / 157       446 / 6   Non     05/03/2018 OK Nouvelles données de test 
 
 * Ubuntu 17.10 et 
   QGIS 3 (2.99.0)                                                       jhemmi.eu
@@ -38,21 +38,14 @@ Détails des version des outils dans QGIS 3 pour la dernière plateforme de test
 
 
 * Ubuntu 17.10 artful 4.13.0-19 (64 bits)
-
-Version de QGIS 2.99.0-Master  
-
-Révision du code 336995dc30
-
-Compilé avec Qt 5.9.1
-
-Compilé avec GDAL/OGR 2.2.1
-
-Compilé avec GEOS 3.5.1-CAPI-1.9.1
-
-Version du client PostgreSQL 9.6.6
-
-Version de SpatiaLite 4.3.0a
-
-Version de PROJ.4 : 493
+QGIS version 3.1.0-Master revision 871132eae6
+Qt 5.9.1
+GDAL/OGR 2.2.1
+GEOS 3.5.1-CAPI-1.9.1 r4246
+PostgreSQL Client Version 9.6.6
+SpatiaLite Version 4.3.0a
+QWT Version 6.1.2
+QScintilla2 Version 2.9.3
+PROJ.4 Version 493
 
 Aucun test de QGIS 3 avec des machines 32 bits n'a été réalisé. 
