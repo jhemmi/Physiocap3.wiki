@@ -1,21 +1,28 @@
 Voici les plateformes de tests (machines et version dans QGIS).
 
-Contrairement à version 2 du plugin, nous demandons que l'installation QGIS 3 soit réalisée avec la distribution OSGeo.
+Contrairement à version du plugin sous QGIS 2.x, l'installation QGIS 3 peut-être réalisée avec la distribution OSGeo ou avec un installateur indépendant (standalone installers).
 Le plugin nécessite une version 3.0 de QGIS au minimum. Attention ce plugin n'est pas utilisable sous QGIS 2.
-Merci d'attendre la sortie d'une version stable de QGIS 3 pour faire vos tests.
+La sortie de la version "freeze" de QGIS 3.0.0 Girona (fin février 2018) est destiné à faire vos tests.
 
-La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra.
+La dernière version est Physiocap 3.O.O-Inter ne contient pas le module Intra.
+_La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra._
 Les améliorations arrivées avec Physiocap 3 sont décrites [dans évolutions apportées.](https://github.com/jhemmi/Physiocap3/wiki/Evolutions-apport%C3%A9es-avec-le-portage-vers-Physiocap-3)
 
 *Liste des systèmes d'exploitation de tests du projet
   VERSION SYSTEME et QGIS 3              Points                Inter      Intra   Testeur
   >> Versions du Plugin testées          Brut/Filtré/0-Mesure  Diam/segment     Date du test
 
+* Windows 10 et QGIS 3.0.0 Girona (rev 001c80b0c3)                                jhemmi.eu
+  >> Physiocap 3.0.0 source              603 / 446  / 157       446 / 6   Non     04/03/2018 OK Inter 
+
 * Windows 10 et QGIS 3 (2.99.0-3)                                                 jhemmi.eu
   >> Physiocap 3 BETA inter 0.2 (QGIS)   603 / 446  / 157       446 / 6   Non     01/02/2018 OK Inter 
   >> Physiocap 3 BETA inter 0.2 (github) 603 / 446  / 157       446 / 6   Non     01/02/2018 OK templates initaux  
   >> Physiocap 3 BETA inter 0.1 (source) 651288/429351/203674 429351/5971 Non     28/01/2018 OK Test robustesse
   >> Physiocap 3 BETA inter 0.1 (source) 603 / 446  / 157       446 / 6   Non     28/01/2018 OK avec histo
+
+* Ubuntu 17.10 et QGIS 3.0.2 Master (rev                                          jhemmi.eu
+  >> Physiocap 3.0.0 source              603 / 446  / 157       446 / 6   Non     05/03/2018 OK Inter 
 
 * Ubuntu 17.10 et QGIS 3 (2.99.0)                                                 jhemmi.eu
   >> Physiocap 3 BETA inter 0.2 (source) 603 / 446  / 157       446 / 6   Non     01/02/2018 OK templates initaux  
