@@ -34,8 +34,9 @@ Les améliorations arrivées avec Physiocap 3 sont décrites [dans évolutions a
 Comment retrouver les nombres de points Brut/Filtré/Sans Mesure : respectivement en montrant le nombre d'entité des couches Vitesse, Diamètre et Pas de mesure
 Pour Inter, détailler le nombre d'entité de la couche du diamètre demandé et le nombre de segment dans la couche Segment de votre contour.
 
-Détails des outils dans QGIS 3 par plateforme de test
+Détails des version des outils dans QGIS 3 pour la dernière plateforme de test
 * Windows 10 1703 sous Intel N3700 1,60 GHz et 4 Gi Ram(64 bits)
+
 
 * Ubuntu 17.10 artful 4.13.0-19 (64 bits)
 
