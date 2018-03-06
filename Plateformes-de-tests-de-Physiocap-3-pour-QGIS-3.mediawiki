@@ -13,10 +13,11 @@ _La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra._
 
 * Windows 10
   QGIS 3.0.0 Girona (rev 001c80b0c3)                                    jhemmi.eu
+  >>  ​φ 3.0.3 - Dépôt QGIS     597 / 436  / 161       70  / 6   Non     06/03/2018 OK  
   >>  ​φ 3.0.3 - source         597 / 436  / 161       70  / 6   Non     04/03/2018 OK Inter 
 
   QGIS 3 (2.99.0-3)                                                     jhemmi.eu
-  >> ​φ 3 BETA inter 0.2 -QGIS  603 / 446  / 157       x   / 6   Non     01/02/2018 OK Inter 
+  >> ​φ 3 BETA 0.2 - Dépôt QGIS 603 / 446  / 157       70  / 6   Non     01/02/2018 OK Inter 
   >> ​φ 3 BETA inter 0.2-github 603 / 446  / 157       x   / 6   Non     01/02/2018 OK templates initaux  
   >> ​φ 3 BETA inter 0.1-source 651288/429351/203674   x   /5971 Non     28/01/2018 OK Test robustesse
   >> ​φ 3 BETA inter 0.1-source 603 / 446  / 157       x   / 6   Non     28/01/2018 OK avec histo
