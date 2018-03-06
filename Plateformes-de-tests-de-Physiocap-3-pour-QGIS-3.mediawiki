@@ -9,29 +9,29 @@ _La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra._
 
 *Liste des systèmes d'exploitation de tests du projet
   VERSION QGIS 3                         Points         Inter    Intra Testeur
-  >> Versions ​φ testées-origine Brut/Filtré/0-Mesure  Diam/segment     Date du test
+  >> Versions ​φ testées-origine Brut/Filtré/0-seul  0-seul/segment     Date du test
 
 * Windows 10
   QGIS 3.0.0 Girona (rev 001c80b0c3)                                    jhemmi.eu
-  >>  ​φ 3.0.3 - source         603 / 446  / 157       446 / 6   Non    04/03/2018 OK Inter 
+  >>  ​φ 3.0.3 - source         597 / 436  / 161       70  / 6   Non     04/03/2018 OK Inter 
 
   QGIS 3 (2.99.0-3)                                                     jhemmi.eu
-  >> ​φ 3 BETA inter 0.2 -QGIS  603 / 446  / 157       446 / 6   Non     01/02/2018 OK Inter 
-  >> ​φ 3 BETA inter 0.2-github 603 / 446  / 157       446 / 6   Non     01/02/2018 OK templates initaux  
-  >> ​φ 3 BETA inter 0.1-source 651288/429351/203674 429351/5971 Non     28/01/2018 OK Test robustesse
-  >> ​φ 3 BETA inter 0.1-source 603 / 446  / 157       446 / 6   Non     28/01/2018 OK avec histo
+  >> ​φ 3 BETA inter 0.2 -QGIS  603 / 446  / 157       x   / 6   Non     01/02/2018 OK Inter 
+  >> ​φ 3 BETA inter 0.2-github 603 / 446  / 157       x   / 6   Non     01/02/2018 OK templates initaux  
+  >> ​φ 3 BETA inter 0.1-source 651288/429351/203674   x   /5971 Non     28/01/2018 OK Test robustesse
+  >> ​φ 3 BETA inter 0.1-source 603 / 446  / 157       x   / 6   Non     28/01/2018 OK avec histo
 
 * Ubuntu 17.10
-  QGIS 3.1.0-Master (rev 871132eae6) compilé le 04/03/2018              jhemmi.eu
-  >> φ 3.0.3 - source          603 / 446  / 157       446 / 6   Non     05/03/2018 OK Nouvelles données de test 
+  QGIS 3.1.0-Master (rev 871132eae6 du 04/03/2018)                      jhemmi.eu
+  >> φ 3.0.3 - source         1490 / 941  / 539       136 / 6   Non     05/03/2018 OK Nouvelles données de test 
 
 * Ubuntu 17.10 et 
   QGIS 3 (2.99.0)                                                       jhemmi.eu
-  >> φ 3 BETA inter 0.2-source 603 / 446  / 157       446 / 6   Non     01/02/2018 OK templates initaux  
-  >> φ 3 BETA inter 0.1-source 603 / 446  / 157       446 / 6   Non     27/01/2018 OK avec histo et détails vignoble
+  >> φ 3 BETA inter 0.2-source 603 / 446  / 157       x   / 6   Non     01/02/2018 OK templates initaux  
+  >> φ 3 BETA inter 0.1-source 603 / 446  / 157       x   / 6   Non     27/01/2018 OK avec histo et détails vignoble
 
 Comment retrouver les nombres de points Brut/Filtré/Sans Mesure : respectivement en montrant le nombre d'entité des couches Vitesse, Diamètre et Pas de mesure
-Pour Inter, détailler le nombre d'entité de la couche du diamètre demandé et le nombre de segment dans la couche Segment de votre contour.
+Pour Inter, détailler le nombre d'entité de la couche pas_de_mesure et le nombre de segment dans la couche Segment de votre contour.
 
 Détails des version des outils dans QGIS 3 pour la dernière plateforme de test
 * Windows 10 1703 sous Intel N3700 1,60 GHz et 4 Gi Ram(64 bits)
