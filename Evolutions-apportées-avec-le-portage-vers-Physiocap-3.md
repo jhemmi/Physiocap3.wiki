@@ -45,15 +45,15 @@ considérer votre capture comme invalides.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Plusieurs nouveaux champs sont extraits lors des opérations de filtrage des données : 
-le % de points sans mesure, l'altitude relevé par le GPS, la surface et le densité de mesures par 
-hectare qui permettent d'indiquer un taux de couverture de vos mesures Physiocap. 
+le % de points sans mesure, l'altitude relevé par le GPS, la surface et le densité de 
+mesures par hectare qui permettent d'indiquer un taux de couverture de vos mesures Physiocap. 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Ces deux premiers métriques ont l’ambiguïté d'être d'excellents marqueurs de la 
 qualité de vos captures mais de pouvoir aussi décrire des spécificités de votre 
 parcelle...
 
->>> le % de points sans mesure est un indicateur du taux de manquant ou de la qualité 
-de votre capture  
+>>> le % de points sans mesure est un indicateur du taux de manquant ou de la 
+qualité de votre capture.
 
 >>> L'altitude donnée par le GPS est surtout indicative, mais si elle est stable, 
 il est probable que la mesure GPS le soit aussi. L'écart d'altitude est corrélé 
