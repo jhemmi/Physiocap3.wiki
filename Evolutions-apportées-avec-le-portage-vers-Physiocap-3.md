@@ -3,10 +3,10 @@ Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des ch
 ### Améliorations pour une analyse synthétique de la qualité des captures Physiocap
 
 Trois nouvelles couches apparaissent : 
-* les lignes brisées de points consécutifs & cohérents sont nommées "Segment brisé"
-* les lignes droites de points consécutifs & cohérents nommés "Segment"
 * les "Points sans mesure" sont des point GPS capturés sans mesure ni de DIAM, 
 ni de SARM.
+* les lignes brisées de points consécutifs & cohérents sont nommées "Segment brisé".
+* les lignes droites de points consécutifs & cohérents nommés "Segment".
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 >>> Ces deux lignes sont calculées lors du filtrage de données. Elles permettent de 
 qualifier visuellement la précision de votre capture GPS. 
@@ -17,28 +17,31 @@ On conserve uniquement les points dont la vitesse d'acquisition est supérieure
 La dérive est l'écart entre la position d'un point avec celle du point précédent.
 Une dérive de plus de 30% est considéré comme suspecte. 
 
-Lorsque les ligne droites sont parallèles et d'un écartement proche de l'écartement
+Lorsque les lignes droites sont parallèles et d'un écartement proche de l'écartement
 prévu lors de capture (tous les 2 m par exemple), la capture est propre. 
 Si les lignes brisées varient autour de la ligne droite, la capture est 
 imprécise. Si la ligne brisée chevauche les lignes droites de plusieurs rangs, il 
 faut éviter de réaliser une interpolation parcellaire. Si des lignes sortent de la 
 parcelle, la capture est très douteuse et ne doit pas être exploité sans correction.
      
->>> Les points sans mesure pourrait à priori sans végétation, mais dépende de la 
-vitesse de passage. Ils peuvent aussi être liés à un arrêt de capture (STOP) ou à 
-un capteur qui ne fonctionne pas (salissure, alignement défaillant). 
-Si le monde était simple, ce serait une carte des manquants. 
+>>> Les points sans mesure pourraient à priori indiquer les zones sans végétation, 
+mais elle dépende de la vitesse de passage. Ils peuvent aussi être liés à un arrêt 
+de capture (STOP) ou à un capteur qui ne fonctionne pas (salissure, alignement
+défaillant). La thématique de cette couche vous indique en vert les points sans 
+mesures liés à un arrêt et en rouge les points sans mesures suspects (manquant ou 
+capteur en erreur).   
+Si le monde viticole était simple, ce serait une carte des manquants. 
 En fait, ce nouveau métrique est simplement un excellent métrique de la qualité de vos 
 captures qu'il faut relier à votre connaissance des manquants.
 
-En bordure de parcelle, ces points sans mesure désignent les erreurs ou la qualité de 
-vos contours (quand votre signal GPS est précis). 
+En bordure de parcelle, les points rouges sans mesure dessiné votre contour si votre
+signal GPS est précis. 
 
 A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit  
 attirer votre attention : il s'agit d'un passage sans vigne ? il s'agit du moment 
 où le capteur Physiocap était colmaté ? vous avez repris votre alignement ? 
 Si votre parcelle contient beaucoup de points sans mesures, il faut peut être 
-considérer vos capture comme invalides.
+considérer votre capture comme invalides.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Plusieurs nouveaux champs sont extraits lors des opérations de filtrage des données : 
@@ -55,10 +58,9 @@ de votre capture
 >>> L'altitude donnée par le GPS est surtout indicative, mais si elle est stable, 
 il est probable que la mesure GPS le soit aussi. L'écart d'altitude est corrélé 
 avec le dénivelé de la parcelle (2*écart = le dénivelé).   
-Son apparition vous permet aussi de tester le module 3D de QGIS.
 
-Les deux derniers métriques (surface et densité de point physiocap) sont des 
-indicateurs de la pertinence de vos captures. 
+Les deux derniers métriques (surface et densité de points capturés par Physiocap) 
+sont des indicateurs de la pertinence de vos captures. 
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 ### Pas de rupture de compatibilité, mais changements lors du passage à la Version 3 
@@ -68,7 +70,8 @@ créés avec l'extension en version 2.x. Le répertoire pour les fichiers textes
 Le répertoire pour les shapefile devient "vecteur".
 Ce changement est piloté par le choix utilisateur dans l'onglet Params "Format version 3". 
 Une fois ce choix réalisé, les données contiendront l'altitude ainsi que les nouveaux 
-métriques et les répertoires sont modifiés.
+métriques et les répertoires sont modifiés. Ce choix pilote aussi le passage à des vecteurs
+de type 3D.
 En format version 2 les nouveaux attributs et couches ne sont pas disponibles, par contre
 les traitements tournent toujours.
 
@@ -76,7 +79,7 @@ Les notions de cépage et mode de taille peu utiles **disparaissent de l'extensi
 L'utilisateur peut réaliser des projets Physiocap différents avec des contours par cépage
 ou par mode de taille si il veut réaliser des analyses différentes. 
 
-L'attribut DIAM pourrait devenir SECTION.
+L'attribut DIAM pourrait devenir SECTION (si un groupe d'utilisateurs le demande).
 
 ### Ergonomie
 
@@ -89,7 +92,7 @@ car proposer des valeurs (min-max) spécifique à la situation. L'amélioration 
 * la possibilité de fixer des isolignes stables : votre min, la valeur du pas entre 
 deux isolignes et votre max. L'extension calcule le nombre d'isolignes probables.
 
-Il devient alors possible d’enchaîner l'interpolation de ces 3 métriques en un 
+Il deviendra alors possible d’enchaîner l'interpolation de ces 3 métriques en un 
 seul calcul Intra
 
 Les templates (modèle de style de QGIS) livrés ont été renommés. Le choix d'un "répertoire 
@@ -97,7 +100,7 @@ utilisateur" pour gérer vos styles spécifique a évolué : il pointe maintenan
 sous chemin_local/project_templates/Physiocap3 au lieu de $USER/.qgis2/project_templates
 
 Le fichier CSV des points est nommé POINT_SANS_0.
-Les fichiers CSV des points avec les valeurs zéro sont nommé POINT_0_SEUL en POINTS_AVEC_0
+Les fichiers CSV des points avec les valeurs zéro sont nommés POINT_0_SEUL en POINTS_AVEC_0
 
 Les traces sont dorénavant paramétrables en 3 mode:
 * Traces complètes est le mode verbeux (mais ralenti pour des cas de nombreuses parcelles)
@@ -107,8 +110,8 @@ Les traces sont dorénavant paramétrables en 3 mode:
 ### Modifications liées au portage ou à QGIS 3
 Ces choix ne sont encore ni finalisés, ni réalisés.
 
-Utilisation de la 3D pour voir, en inter, de premières cartes de diam, sarm ou biom.
-Pour l'altitude aussi.
+Utilisation de la 3D pour voir, en inter, de premières cartes de diam est disponible dans 
+la version 3.0.4 (à vernir sarm ou biom et l'altitude...).
 
 Le format de données memory est envisagé. Les vecteurs et rasters ne sont plus mémorisés sur le 
 disque ce qui peut être intéressant pour les mises au point.
