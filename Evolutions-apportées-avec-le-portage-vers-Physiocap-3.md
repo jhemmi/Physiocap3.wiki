@@ -110,8 +110,8 @@ Les traces sont dorénavant paramétrables en 3 mode:
 ### Modifications liées au portage ou à QGIS 3
 Ces choix ne sont encore ni finalisés, ni réalisés.
 
-Utilisation de la 3D pour voir, en inter, de premières cartes de diam est disponible dans 
-la version 3.0.4 (à vernir sarm ou biom et l'altitude...).
+Utilisation de la 3D est disponible en inter (premières cartes de diam est disponible dans 
+la version 3.0.4 - à venir sarm ou biom et l'altitude...).
 
 Le format de données memory est envisagé. Les vecteurs et rasters ne sont plus mémorisés sur le 
 disque ce qui peut être intéressant pour les mises au point.
