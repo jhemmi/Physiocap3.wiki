@@ -31,8 +31,8 @@ défaillant). La thématique de cette couche vous indique en vert les points san
 mesures liés à un arrêt et en rouge les points sans mesures suspects (manquant ou 
 capteur en erreur).   
 Si le monde viticole était simple, ce serait une carte des manquants. 
-En fait, ce nouveau métrique est simplement un excellent métrique de la qualité de vos 
-captures qu'il faut relier à votre connaissance des manquants.
+En fait, ce nouveau métrique est simplement un excellent métrique de la qualité de 
+vos captures qu'il faut relier à votre connaissance des manquants.
 
 En bordure de parcelle, les points rouges sans mesure dessiné votre contour si votre
 signal GPS est précis. 
