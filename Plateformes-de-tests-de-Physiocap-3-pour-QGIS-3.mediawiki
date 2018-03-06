@@ -34,9 +34,18 @@ _La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra._
 Comment retrouver les nombres de points Brut/Filtré/Sans Mesure : respectivement en montrant le nombre d'entité des couches Vitesse, Diamètre et Pas de mesure
 Pour Inter, détailler le nombre d'entité de la couche pas_de_mesure et le nombre de segment dans la couche Segment de votre contour.
 
-Détails des version des outils dans QGIS 3 pour la dernière plateforme de test
+Détails des version des outils dans QGIS3 pour la dernière plateforme de test
 * Windows 10 1703 sous Intel N3700 1,60 GHz et 4 Gi Ram(64 bits)
 
+Version de QGIS 3.0.0-Girona Révision 001c80b0c3
+Qt 5.9.2
+GDAL/OGR 2.2.3
+GEOS 3.5.0-CAPI-1.9.0 r4084
+PostgreSQL 9.2.4
+SpatiaLite 4.3.0
+QWT 6.1.3
+QScintilla2 2.10.1
+PROJ.4 : 493
 
 * Ubuntu 17.10 artful 4.13.0-19 (64 bits)
 QGIS version 3.1.0-Master revision 871132eae6
