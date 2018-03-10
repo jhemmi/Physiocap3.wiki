@@ -27,7 +27,6 @@ _La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra._
   >> φ 3.0.4 - source         1490 / 941  / 539       136 / 6   Non     10/03/2018 OK NBSART 3B et Orientation parcelle
   >> φ 3.0.3 - source         1490 / 941  / 539       136 / 6   Non     05/03/2018 OK Nouvelles données de test 
 
-* Ubuntu 17.10 et 
   QGIS 3 (2.99.0)                                                       jhemmi.eu
   >> φ 3 BETA inter 0.2-source 603 / 446  / 157       x   / 6   Non     01/02/2018 OK templates initaux  
   >> φ 3 BETA inter 0.1-source 603 / 446  / 157       x   / 6   Non     27/01/2018 OK avec histo et détails vignoble
