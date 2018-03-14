@@ -34,12 +34,12 @@ Si le monde viticole était simple, ce serait une carte des manquants.
 En fait, ce nouveau métrique est simplement un excellent métrique de la qualité de 
 vos captures qu'il faut relier à votre connaissance des manquants.
 
-En bordure de parcelle, les points rouges sans mesure dessiné votre contour si votre
+En bordure de parcelle, les points rouges sans mesure dessinent votre contour si votre
 signal GPS est précis. 
 
 A L'intérieur de la parcelle, une ligne ou une zone de points sans capture doit  
 attirer votre attention : il s'agit d'un passage sans vigne ? il s'agit du moment 
-où le capteur Physiocap était colmaté ? vous avez repris votre alignement ? 
+où le capteur Physiocap était colmaté ? vous avez dû régler votre alignement ? 
 Si votre parcelle contient beaucoup de points sans mesures, il faut peut être 
 considérer votre capture comme invalides.
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
