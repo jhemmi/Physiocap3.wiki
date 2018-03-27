@@ -1,7 +1,5 @@
 Physiocap V3 apporte de nouvelles couches et de nouveaux attributs pour aider à l'analyse des données et de leurs qualités.
 
-## 3 couches de point renommés
-
 ## 2 nouvelles couches de segments
 
 Physiocap 3 apporte la nouvelle notion de segments de points qui se suivent en restant cohérents. Ces segments permettent de visualiser et d'analyser la qualité de l'acquisition GPS. 
@@ -23,6 +21,13 @@ Astuce : ne modifier les seuils que si vous en avez une réelle compréhension. 
 
 Astuce : la superposition des segments et des segments brisés permet de qualifier la fiabilité de vos captures. Le segment brisé est la visualisation de vos captures GPS . Le segment est la visualisation du rang (ou d'une parallèle au rang).
 Astuce : le segment permet de matérialiser un écart entre la position du capteur GPS et du capteur Physiocap (50 cm par exemple). On identifie des inter-segments qui varient régulièrement selon le sens de capture (aller ou retour). 
+
+## 3 couches de point renommés
+
+Le fichier CSV des points ainsi que les shapefile sont renommés.
+Les points utilisés pour inter et Intra est nommé POINT_SANS_0.
+Les points avec toutes les valeurs est nommé POINTS_AVEC_0
+Les points avec seulement les valeurs à Zéro est nommés POINT_0_SEUL.
 
 ## 6 nouveaux attributs présent dans les vecteur de points :
 - Altitude est la valeur de l'altitude donnée par le GPS. 
