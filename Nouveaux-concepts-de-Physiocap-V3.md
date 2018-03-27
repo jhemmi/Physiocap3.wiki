@@ -1,6 +1,6 @@
 Physiocap V3 apporte de nouvelles couches et de nouveaux attributs pour aider à l'analyse des données et de leurs qualités.
 
-## 2 nouvelles couches de segments
+## Deux nouvelles couches de segments
 
 Physiocap 3 apporte la nouvelle notion de segments de points qui se suivent en restant cohérents. Ces segments permettent de visualiser et d'analyser la qualité de l'acquisition GPS. 
 
