@@ -33,16 +33,21 @@ Le fichier CSV des points ainsi que les shapefile sont renommés.
 > Cette dernière couche apparaît avec V3. Les points sans mesure sont des indicateurs de la qualité de la mesure ou du nombres de pieds manquant mesurés. Après filtrer, la thématique "Filtrer pas de mesure" est la plus facile analyse de la qualité de capture. Les points rouge autour du contour permette de valider la qualité de vos contours. Les points rouges dans la parcelle montre une éventuelle zone avec plus de points sans mesure. La densité par ha des points sans mesures donne un autre format de l'indicateur visuel.
 
 ## Six nouveaux attributs présent dans les vecteur de points :
-- Altitude est la valeur de l'altitude donnée par le GPS. 
-- Pdop est un indicateur qualitatif de la qualité de la capture GPS. 
-- Distance est la distance d'une point avec le point précédent.
-- Dérive est le pourcentage de déviation entre le point et le point théorique prévu à partir du point précédent.
-- Azimuth est l'orientation entre le point et son précédent. Il est un indicateur de la précision du GPS (ou de rang courbe (;)).
-- Nbsart le nombre total de sarments filtrés. Ne pas confondre avec Nbsarm qui est le nombre de sarments filtrés au m linéaire.
+
+**Globalement, V3 fait apparaître pour chaque attribut dans les vecteurs de moyennes, l'écart type et la médiane (préfixes respectifs EC_ et M_).** 
+
+Les six nouveaux attributs :
+
+* Altitude est la valeur de l'altitude donnée par le GPS. 
+* Pdop est un indicateur qualitatif de la qualité de la capture GPS. 
+* Distance est la distance d'une point avec le point précédent.
+* Dérive est le pourcentage de déviation entre le point et le point théorique prévu à partir du point précédent.
+* Azimuth est l'orientation entre le point et son précédent. Il est un indicateur de la précision du GPS.
+* Nbsart le nombre total de sarments filtrés. Ne pas confondre avec Nbsarm qui est le nombre de sarments filtrés au m linéaire.
 
 > Au niveau des vecteurs de segment par contour, on retrouve l’azimuth et la longueur de chaque segment.
 
-Plus globalement il apparaît pour chaque attribut dans les vecteurs de moyennes, l'écart type et la médiane (préfixes respectifs EC_ et M_). 
+
 
 
 ## Utilisation de la 3D (nouveauté de QGIS3)
