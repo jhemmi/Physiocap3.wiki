@@ -1,1 +1,1 @@
-Retrouvez les [plateformes de test](https://github.com/jhemmi/Physiocap3/wiki/Plateformes-de-tests-de-Physiocap-3-pour-QGIS-3)
+Retrouvez les [plateformes déjà testées](https://github.com/jhemmi/Physiocap3/wiki/Plateformes-de-tests-de-Physiocap-3-pour-QGIS-3)
