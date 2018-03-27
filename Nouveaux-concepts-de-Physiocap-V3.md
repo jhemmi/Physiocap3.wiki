@@ -22,19 +22,19 @@ Quatre seuils sont utilisés pour créer les segments. Les deux premiers sont de
 
 Les informations de "distance au point précédent" et "% de dérive" sont stockés dans les vecteurs de points (shapefile) dans deux nouveaux attributs (DISTANCE et DERIVE). On peut ainsi retrouver et repérer les captures incohérentes (dans les tables d'attributs ou par superposition des points et des segments : les points qui ne sont pas sur les segments sont incohérents ou non contigus)
 
-## 3 couches de point renommés
+## Trois couches de point 
 
 Le fichier CSV des points ainsi que les shapefile sont renommés.
 
-* Les points utilisés pour inter et Intra est nommé POINT_SANS_0. 
-* Les points avec toutes les valeurs est nommé POINTS_AVEC_0
-* Les points avec seulement les valeurs à Zéro est nommés POINT_0_SEUL.
+* les points utilisés pour inter et Intra est nommé POINT_SANS_0. 
+* les points avec toutes les valeurs est nommé POINTS_AVEC_0
+* les points avec seulement les valeurs à Zéro est nommés POINT_0_SEUL. Cette couche apparaît avec V3.
 
-## 6 nouveaux attributs présent dans les vecteur de points :
+## Six nouveaux attributs présent dans les vecteur de points :
 - Altitude est la valeur de l'altitude donnée par le GPS. 
-- Pdop est un indicateur qualitatif de la qualité de la capture GPS. * 
-- Distance est la distance d'une point avec le point précédent. *
-- Dérive est le pourcentage de déviation entre le point et le point théorique prévu à partir du point précédent. *
+- Pdop est un indicateur qualitatif de la qualité de la capture GPS. 
+- Distance est la distance d'une point avec le point précédent.
+- Dérive est le pourcentage de déviation entre le point et le point théorique prévu à partir du point précédent.
 - Azimuth est l'orientation entre le point et son précédent. Il est un indicateur de la précision du GPS (ou de rang courbe (;)).
 - Nbsart le nombre total de sarments filtrés. Ne pas confondre avec Nbsarm qui est le nombre de sarments filtrés au m linéaire.
 
@@ -53,4 +53,3 @@ Astuce : Vous pouvez rester au format des données de l'extension Physiocap 1.8.
 - les nouveaux attributs de qualification de vos captures (altitude, pdop, distance, derive, azimuth, nbsart)
 - segments de captures contigus et cohérentes.
 Vous pouvez ainsi vérifier la non régression de l'extension Physiocap 3, mais ce mode n'est resté actif que pour re-traiter des données anciennes. Nous vous conseillons de passer aux format V3 pour utiliser les nouveaux attributs, les nouveaux vecteurs et la 3D.
-* ces trois attributs sont détaillés dans les TIPS des seuils pour la création de segment
