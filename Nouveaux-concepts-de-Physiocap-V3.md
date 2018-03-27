@@ -22,10 +22,6 @@ Quatre seuils sont utilisés pour créer les segments. Les deux premiers sont de
 
 Les informations de "distance au point précédent" et "% de dérive" sont stockés dans les vecteurs de points (shapefile) dans deux nouveaux attributs (DISTANCE et DERIVE). On peut ainsi retrouver et repérer les captures incohérentes (dans les tables d'attributs ou par superposition des points et des segments : les points qui ne sont pas sur les segments sont incohérents ou non contigus)
 
-
-Astuce : la superposition des segments et des segments brisés permet de qualifier la fiabilité de vos captures. Le segment brisé est la visualisation de vos captures GPS . Le segment est la visualisation du rang (ou d'une parallèle au rang).
-Astuce : le segment permet de matérialiser un écart entre la position du capteur GPS et du capteur Physiocap (50 cm par exemple). On identifie des inter-segments qui varient régulièrement selon le sens de capture (aller ou retour). 
-
 ## 3 couches de point renommés
 
 Le fichier CSV des points ainsi que les shapefile sont renommés.
