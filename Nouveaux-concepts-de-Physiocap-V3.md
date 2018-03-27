@@ -25,9 +25,10 @@ Les informations de "distance au point précédent" et "% de dérive" sont stock
 ## 3 couches de point renommés
 
 Le fichier CSV des points ainsi que les shapefile sont renommés.
-Les points utilisés pour inter et Intra est nommé POINT_SANS_0.
-Les points avec toutes les valeurs est nommé POINTS_AVEC_0
-Les points avec seulement les valeurs à Zéro est nommés POINT_0_SEUL.
+
+* Les points utilisés pour inter et Intra est nommé POINT_SANS_0. 
+* Les points avec toutes les valeurs est nommé POINTS_AVEC_0
+* Les points avec seulement les valeurs à Zéro est nommés POINT_0_SEUL.
 
 ## 6 nouveaux attributs présent dans les vecteur de points :
 - Altitude est la valeur de l'altitude donnée par le GPS. 
