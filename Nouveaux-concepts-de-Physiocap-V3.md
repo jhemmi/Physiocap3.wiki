@@ -17,8 +17,11 @@ Quatre seuils sont utilisés pour créer les segments. Les deux premiers sont de
 - le segment reste contigu car il garde un nombre de points supérieur au "Nombre minimum de points". On évite de garder des segments très courts (un point correspond à une seconde) : le segment est toujours une séquence de capture visualisable.
 - la position de chaque point est comparée à une position théorique (calculée à partir de la vitesse donnée par le GPS du point précédent). Le pourcentage de dérive est la distance en % entre le nouveau point réel et la position théorique attendue. Le dépassement de "la dérive maximale" indique le début d'une déviation de la capture GPS. Ces points ne sont pas conservés dans le segment cohérent.
 - le point est considéré cohérent quand la valeur de précision d'altitude (pdop : un indicateur de qualité de la mesure GPS) est inférieur au maximum. On identifie ainsi le début des déviations de la capture GPS.
-Ces deux derniers découpages de segment permettent d'écarter les points dont la valeur GPS est douteuse. Les informations de "distance au point précédent" et "% de dérive" sont stockés dans les vecteurs de points (shapefile) dans deux nouveaux attributs (DISTANCE et DERIVE). On peut ainsi retrouver et repérer les captures incohérentes (dans les tables d'attributs ou par superposition des points et des segments : les points qui ne sont pas sur les segments sont incohérents ou non contigus)
-Astuce : ne modifier les seuils que si vous en avez une réelle compréhension. Comparez dans les vecteurs de points les valeurs de ces nouveaux attributs dans deux cas de capture (bonne qualité et dérive GPS avérée) est un préalable pour maîtriser ces attributs.
+
+> Ces deux derniers découpages de segment permettent d'écarter les points dont la valeur GPS est douteuse. 
+
+Les informations de "distance au point précédent" et "% de dérive" sont stockés dans les vecteurs de points (shapefile) dans deux nouveaux attributs (DISTANCE et DERIVE). On peut ainsi retrouver et repérer les captures incohérentes (dans les tables d'attributs ou par superposition des points et des segments : les points qui ne sont pas sur les segments sont incohérents ou non contigus)
+
 
 Astuce : la superposition des segments et des segments brisés permet de qualifier la fiabilité de vos captures. Le segment brisé est la visualisation de vos captures GPS . Le segment est la visualisation du rang (ou d'une parallèle au rang).
 Astuce : le segment permet de matérialiser un écart entre la position du capteur GPS et du capteur Physiocap (50 cm par exemple). On identifie des inter-segments qui varient régulièrement selon le sens de capture (aller ou retour). 
