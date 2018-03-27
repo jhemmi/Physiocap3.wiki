@@ -22,7 +22,7 @@ Quatre seuils sont utilisés pour créer les segments. Les deux premiers sont de
 
 Les informations de "distance au point précédent" et "% de dérive" sont stockés dans les vecteurs de points (shapefile) dans deux nouveaux attributs (DISTANCE et DERIVE). On peut ainsi retrouver et repérer les captures incohérentes (dans les tables d'attributs ou par superposition des points et des segments : les points qui ne sont pas sur les segments sont incohérents ou non contigus)
 
-## Trois couches de point 
+## Trois couches de points
 
 Le fichier CSV des points ainsi que les shapefile sont renommés.
 
@@ -32,7 +32,7 @@ Le fichier CSV des points ainsi que les shapefile sont renommés.
 
 > Cette dernière couche apparaît avec V3. Les points sans mesure sont des indicateurs de la qualité de la mesure ou du nombres de pieds manquant mesurés. Après filtrer, la thématique "Filtrer pas de mesure" est la plus facile analyse de la qualité de capture. Les points rouge autour du contour permette de valider la qualité de vos contours. Les points rouges dans la parcelle montre une éventuelle zone avec plus de points sans mesure. La densité par ha des points sans mesures donne un autre format de l'indicateur visuel.
 
-## Six nouveaux attributs présent dans les vecteur de points :
+## Six nouveaux attributs présents dans les vecteurs de points :
 
 **Globalement, V3 fait apparaître pour chaque attribut dans les vecteurs de moyennes, l'écart type et la médiane (préfixes respectifs EC_ et M_).** 
 
