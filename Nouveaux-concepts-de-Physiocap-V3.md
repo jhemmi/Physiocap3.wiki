@@ -28,7 +28,9 @@ Le fichier CSV des points ainsi que les shapefile sont renommés.
 
 * les points utilisés pour inter et Intra est nommé POINT_SANS_0. 
 * les points avec toutes les valeurs est nommé POINTS_AVEC_0
-* les points avec seulement les valeurs à Zéro est nommés POINT_0_SEUL. Cette couche apparaît avec V3.
+* les points avec seulement les valeurs à Zéro est nommés POINT_0_SEUL. 
+
+> Cette dernière couche apparaît avec V3. Les points sans mesure sont des indicateurs de la qualité de la mesure ou du nombres de pieds manquant mesurés. Après filtrer, la thématique "Filtrer pas de mesure" est la plus facile analyse de la qualité de capture. Les points rouge autour du contour permette de valider la qualité de vos contours. Les points rouges dans la parcelle montre une éventuelle zone avec plus de points sans mesure. La densité par ha des points sans mesures donne un autre format de l'indicateur visuel.
 
 ## Six nouveaux attributs présent dans les vecteur de points :
 - Altitude est la valeur de l'altitude donnée par le GPS. 
@@ -38,18 +40,15 @@ Le fichier CSV des points ainsi que les shapefile sont renommés.
 - Azimuth est l'orientation entre le point et son précédent. Il est un indicateur de la précision du GPS (ou de rang courbe (;)).
 - Nbsart le nombre total de sarments filtrés. Ne pas confondre avec Nbsarm qui est le nombre de sarments filtrés au m linéaire.
 
-Au niveau des vecteurs de segment par contour, on retrouve l’azimuth et la longueur de chaque segment.
+> Au niveau des vecteurs de segment par contour, on retrouve l’azimuth et la longueur de chaque segment.
 
 Plus globalement il apparaît pour chaque attribut dans les vecteurs de moyennes, l'écart type et la médiane (préfixes respectifs EC_ et M_). 
-Les vecteurs arrivant avec Physiocap 3 sont les segments * et les points sans mesure. 
-Les points sans mesure sont des indicateurs de la qualité de la mesure ou du nombres de pieds manquant mesurés. Après filtrer, la thématique "Filtrer pas de mesure" est la plus facile analyse de la qualité de capture. Les points rouge autour du contour permette de valider la qualité de vos contours. Les points rouges dans la parcelle montre une éventuelle zone avec plus de points sans mesure. La densité par ha des points sans mesures donne un autre format de l'indicateur visuel.
-Astuce ou révélation : après les moyennes Inter, la thématique "Inter pieds manquants" pour les points sans mesure d'un contour est en cours de validation pour vérifier si elle identifie correctement les pieds manquants que le capteur n'a pas trouver. A suivre ... 
-Pour l'utilisation de la 3D (nouveauté de QGIS3), les attributs suivant rentrent dans la composante Z des vecteurs de points. Les vecteurs de points deviennent des 2.5D :
+
+
+## Utilisation de la 3D (nouveauté de QGIS3)
+
+Les attributs suivant rentrent dans la composante Z des vecteurs de points. Les vecteurs de points deviennent des 2.5D :
 - DIAM (Diamètre moyen) pour les POINTS_SANS_0
 - ALTITUDE pour les POINTS_AVEC_0
 - VITESSE pour les POINTS_0_SEUL 
 L'extension voit apparaître des thématiques 3D pour visualiser en 3D ces attributs. Elles ne sont pas choisies par défaut. La visualisation 2D reste le défaut.
-Astuce : Vous pouvez rester au format des données de l'extension Physiocap 1.8.x, c'est à dire que vos shapefile et cvs restent sans :
-- les nouveaux attributs de qualification de vos captures (altitude, pdop, distance, derive, azimuth, nbsart)
-- segments de captures contigus et cohérentes.
-Vous pouvez ainsi vérifier la non régression de l'extension Physiocap 3, mais ce mode n'est resté actif que pour re-traiter des données anciennes. Nous vous conseillons de passer aux format V3 pour utiliser les nouveaux attributs, les nouveaux vecteurs et la 3D.
