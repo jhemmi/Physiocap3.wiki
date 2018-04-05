@@ -12,6 +12,9 @@ _La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra._
   >> Versions ​φ testées-origine Brut/Filtré/0-seul  0-seul/segment     Date du test
 
 * Windows 10
+  QGIS 3.0.1 Girona (rev xx)                                            jhemmi.eu
+  >> ​ φ 3.0.7 - Github         597 / 436  / 161       70  / 6   Non     06/04/2018 TODO
+
   QGIS 3.0.0 Girona (rev 001c80b0c3)                                    jhemmi.eu
   >> ​ φ 3.0.5 - Github            z/425000/v           x  /5971 Non     11/03/2018 OK Test robustesse
   >>  ​φ 3.0.3 - Dépôt QGIS     597 / 436  / 161       70  / 6   Non     06/03/2018 OK  
@@ -25,6 +28,7 @@ _La version Physiocap 3 BETA inter 0.2 ne contient pas le module Intra._
 
 * Ubuntu 17.10
   QGIS 3.1.0-Master (rev 871132eae6 du 04/03/2018)                      jhemmi.eu
+  >> φ 3.0.7 - source         1490 / 941  / 539       136 / 6   GDAL    05/04/2018 OK Intra rasters et isolignes    
   >> φ 3.0.4 - source         1490 / 941  / 539       136 / 6   Non     10/03/2018 OK NBSART 3B et Orientation parcelle
   >> φ 3.0.3 - source         1490 / 941  / 539       136 / 6   Non     05/03/2018 OK Nouvelles données de test 
 
