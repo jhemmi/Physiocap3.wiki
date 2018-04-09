@@ -42,7 +42,7 @@ Les six nouveaux attributs :
 * Pdop est un indicateur qualitatif de la qualité de la capture GPS. 
 * Distance est la distance d'une point avec le point précédent.
 * Dérive est le pourcentage de déviation entre le point et le point théorique prévu à partir du point précédent.
-* Azimuth est l'orientation entre le point et son précédent. Il est un indicateur de la précision du GPS. Il est exprimé en ° anti horaire par rapport au Nord).
+* Azimuth est l'orientation entre le point et son précédent. Il est un indicateur de la précision du GPS. Il est exprimé en ° horaire par rapport au Nord).
 * Nbsart le nombre total de sarments filtrés. Ne pas confondre avec Nbsarm qui est le nombre de sarments filtrés au m linéaire.
 
 > Au niveau des vecteurs de segment par contour, on retrouve l’azimuth et la longueur de chaque segment.
