@@ -1,8 +1,12 @@
-Le wiki de Physiocap3 est en construction mais retrouvez le wiki de
+Le wiki de Physiocap3 est en construction. Vous pouvez revenir sur le wiki de
 [ l'extension Physiocap pour QGIS2](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki) qui précise 
 * l'aide en ligne sur le capteur, 
-* l'utilisation de l'extension en version 2.
+* les utilisations de l'extension en version 2.
 
-sont disponibles pour la version 3 de l'extension φ
+La version 3 l'extension φ est une évolution majeure pour 3 raisons:
+* QGIS 3 est une évolution majeure
+* L'extension apporte de nouvelles fonctionnalités avec de [nouvelles couches et attributs](https://github.com/jhemmi/Physiocap3/wiki/Nouveaux-concepts-de-Physiocap-V3) qui permettent de qualifier la qualité de vos captures
+
+Documentations disponibles pour la version 3 de l'extension φ
 * la description des [nouvelles couches et attributs](https://github.com/jhemmi/Physiocap3/wiki/Nouveaux-concepts-de-Physiocap-V3)
 * la liste des [plateformes de test](https://github.com/jhemmi/Physiocap3/wiki/Plateformes-de-tests-de-Physiocap-3-pour-QGIS-3). Merci aux BETA testeurs de faire connaître leurs plateformes.
