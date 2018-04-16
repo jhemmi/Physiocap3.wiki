@@ -7,7 +7,7 @@ La version 3 l'extension φ est une évolution majeure pour 4 raisons:
 * QGIS 3 est une évolution majeure.
 * L'extension apporte de nouvelles fonctionnalités avec de [nouvelles couches et attributs](https://github.com/jhemmi/Physiocap3/wiki/Nouveaux-métriques-de-Physiocap-V3) qui permettent de qualifier la qualité de vos captures.
 * Les possibilités d'interpolation sont d'une part simplifiées (vous pouvez décrire des attributs fixes d'interpolation pour enchaîner l'appel à plusieurs interpolations) et d'autres part ouvertes à ne nouveaux métriques qualifiant la qualité des captures.
-* l'organisation des données produites par l'extension φ est clarifiée. 
+* l'organisation des données produites par l'extension φ est clarifiée. Leur présentation dans les couches QGIS n'a pas changée. 
 
 > Vous pouvez dans un premier test tourner l'extension Physiocap 3 avec le format des données de V2. Ceci n'a pas d'autre utilité que de vous permettre une première prise en main et de rassurer la phase de changement. Mais nous vous conseillons de cocher le choix "Attributs et vecteurs V3" (en haut à droite de l'onglet φ Params) pour profiter pleinement de la version 3 de l'extension φ. 
 
