@@ -12,7 +12,7 @@ La version Physiocap 3.0.8 contient le module Intra-GDAL.
 
 * Windows 10
   QGIS 3.0.1 Girona (rev a86bec25eb)                                    jhemmi.eu
-   >> φ 3.0.9 - Github         1490 / 941  / 539      136 / 6   GDAL    17/04/2018 en cours
+   >> φ 3.0.9 - Github            z/425000/v           x  /5971 GDAL    21/04/2018 OK Test robustesse
   >> ​ φ 3.0.7 - Github         597 / 436  / 161       70  / 6   Non     06/04/2018 TODO
 
   QGIS 3.0.0 Girona (rev 001c80b0c3)                                    jhemmi.eu
@@ -28,6 +28,7 @@ La version Physiocap 3.0.8 contient le module Intra-GDAL.
 
 * Ubuntu 17.10
   QGIS 3.1.0-Master (rev 871132eae6 du 04/03/2018)                      jhemmi.eu
+  >> φ 3.1.0 - source         1490 / 941  / 539       136 / 6   GDAL    23/04/2018 OK Multi paramètres Intra
   >> φ 3.0.9 - source         1490 / 941  / 539       136 / 6   GDAL    16/04/2018 OK Corrections mineures
   >> φ 3.0.8 - source         1490 / 941  / 539       136 / 6   GDAL    09/04/2018 OK Multi Intra (DIAM~~SARM~~BIOM) et ellipse       
   >> φ 3.0.7 - source         1490 / 941  / 539       136 / 6   GDAL    05/04/2018 OK Intra rasters et isolignes    
