@@ -12,10 +12,10 @@ La version Physiocap 3.1.2 contient le module Intra-GDAL.
 
 * Windows 10
   QGIS 3.0.1 Girona (rev a86bec25eb)                                    jhemmi.eu
-   >> φ 3.1.2 - Github         597 / 436  / 161       70  / 6   GDAL    27/04/2018 OK Correction initialisation
-   >> φ 3.1.1 - Github         597 / 436  / 161       70  / 6   GDAL    27/04/2018 OK onglet Expert
-   >> φ 3.1.0 - Github         597 / 436  / 161       70  / 6   GDAL    23/04/2018 OK Multi paramètres Intra
-   >> φ 3.0.9 - Github            z/452384/245274   47457 /6645 GDAL    21/04/2018 OK Test robustesse
+  >> φ 3.1.2 - Github          597 / 436  / 161       70  / 6   GDAL    27/04/2018 OK Correction initialisation
+  >> φ 3.1.1 - Github          597 / 436  / 161       70  / 6   GDAL    27/04/2018 OK onglet Expert
+  >> φ 3.1.0 - Github          597 / 436  / 161       70  / 6   GDAL    23/04/2018 OK Multi paramètres Intra
+  >> φ 3.0.9 - Github             z/452384/245274   47457 /6645 GDAL    21/04/2018 OK Test robustesse
   >> ​ φ 3.0.7 - Github         597 / 436  / 161       70  / 6   Non     06/04/2018 OK
 
   QGIS 3.0.0 Girona (rev 001c80b0c3)                                    jhemmi.eu
