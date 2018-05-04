@@ -112,12 +112,14 @@ Les traces sont dorénavant paramétrables en 3 modes:
 * Trace minimales est un compromis
 * Pas de traces est complètement muet (mais le plus rapide pour vos traitement de masse).
 
+Le contenu du champ ID_PHY est paramétrable.
+
 Le paramétrage du calcul des segments.
 
 ### Modifications liées au portage ou à QGIS 3
 Les paragraphe en italique ne sont encore pas réalisés.
 
-Création d'un shapefiel de point utilisant le filtre des segments (mode expert)
+Création d'un shapefile de point utilisant le filtre des segments (mode expert)
 
 Utilisation de la 3D est disponible en inter (premières cartes de diam est disponible dans 
 la version 3.0.4 - à venir sarm ou biom et l'altitude...).
@@ -126,8 +128,8 @@ _Le format de données memory est envisagé. Les vecteurs et rasters ne sont plu
 disque ce qui peut être intéressant pour les mises au point._
 
 _Le format de données GeoPackage pourrait remplacer le shapefile et permettre de transporter 
-l'ensemble les données d'un projet Physiocap. La longueur des attributs deviendrait libre 
-(reste à définir si AVERAGE_DIAM est meilleur que MOYENNE_DIAMETRE, MEDIANE_DIAMETRE, ECART_DIAMETRE) _
+l'ensemble les données d'un projet Physiocap._ 
+La longueur des attributs deviendrait libre (reste à définir si AVERAGE_DIAM est meilleur que MOYENNE_DIAMETRE, MEDIANE_DIAMETRE, ECART_DIAMETRE)
 
 _Les histogrammes pourraient être publiés avec plotpy, ce qui ouvrirai les possibilités de 
 présentation propre à chaque utilisateur._
