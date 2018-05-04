@@ -4,7 +4,7 @@ Physiocap V3 apporte de nouvelles couches et de nouveaux attributs pour aider à
 
 Physiocap 3 apporte la nouvelle notion de segments de points qui se suivent en restant cohérents. Ces segments permettent de visualiser et d'analyser la qualité de l'acquisition GPS. 
 
-> Par contre, les filtres pour nettoyer les points bruts restent inchangé et n'utilisent pas les seuils pour les segments. Ce sont les points filtrés qui servent au calcul pour les moyennes Inter et les interpolations Intra. 
+> ATTENTION les filtres pour nettoyer les points bruts restent inchangé et n'utilisent pas les seuils pour les segments. Ce sont toujours (comme en V2) les points filtrés qui servent au calcul pour les moyennes Inter et les interpolations Intra. 
 
 Deux types de segments sont créés: 
 * le "segment brisé" conserve la position GPS capturée de chaque point. Il permet de visualiser la précision du GPS. En particulier, on peut matérialiser un manque de précision par des chevauchements de segments brisés. Dans ce cas, faire très attention à l'interpolation et au conclusion que l'on apporte. 
