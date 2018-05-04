@@ -84,7 +84,7 @@ L'attribut DIAM pourrait devenir SECTION (si un groupe d'utilisateurs le demande
 ### Ergonomie
 
 Le paramétrage du calcul des isolignes était bloquant pour automatiser les interpolations 
-car proposer des valeurs (min-max) spécifique à la situation. L'amélioration est basée : 
+car le traitement propose des valeurs (min-max) spécifique à la situation. L'amélioration est basée : 
 
 * sur un choix des 3 métriques à interpoler pas exemple "DIAM SARM BIOM" ou 
 "DIAM NBSARMM2 BIOMGCEP"
@@ -92,38 +92,48 @@ car proposer des valeurs (min-max) spécifique à la situation. L'amélioration 
 * la possibilité de fixer des isolignes stables : votre min, la valeur du pas entre 
 deux isolignes et votre max. L'extension calcule le nombre d'isolignes probables.
 
-Il deviendra alors possible d’enchaîner l'interpolation de ces 3 métriques en un 
+Il devient possible d’enchaîner l'interpolation de ces 3 métriques en un 
 seul calcul Intra
 
 Les templates (modèle de style de QGIS) livrés ont été renommés. Le choix d'un "répertoire 
 utilisateur" pour gérer vos styles spécifique a évolué : il pointe maintenant 
 sous chemin_local/project_templates/Physiocap3 au lieu de $USER/.qgis2/project_templates
 
-Le fichier CSV des points est nommé POINT_SANS_0.
-Les fichiers CSV des points avec les valeurs zéro sont nommés POINT_0_SEUL en POINTS_AVEC_0
+Le fichier CSV des points ainsi que le shapefile de points est nommé POINT_SANS_0.
+Pour les points avec les valeurs zéro sont nommés POINT_0_SEUL en POINTS_AVEC_0
 
-Les traces sont dorénavant paramétrables en 3 mode:
+### Mode expert
+Certains paramétrages sont accessible dans un mode Expert réservé aux contributeurs de l'extension. Les non contributeurs ne peuvent pas modifier ces paramètres.
+
+L'accès à ses propres style de couches.
+
+Les traces sont dorénavant paramétrables en 3 modes:
 * Traces complètes est le mode verbeux (mais ralenti pour des cas de nombreuses parcelles)
 * Trace minimales est un compromis
 * Pas de traces est complètement muet (mais le plus rapide pour vos traitement de masse).
 
+Le paramétrage du calcul des segments.
+
 ### Modifications liées au portage ou à QGIS 3
-Ces choix ne sont encore ni finalisés, ni réalisés.
+Ces paragraphe en italique ne sont encore pas réalisés.
+
+Création d'un shapefiel de point utilisant le filtre des segments (mode expert)
 
 Utilisation de la 3D est disponible en inter (premières cartes de diam est disponible dans 
-la version 3.0.4 - à venir sarm ou biom et l'altitude...).
+la version 3.0.4 -_ à venir sarm ou biom et l'altitude..._).
 
-Le format de données memory est envisagé. Les vecteurs et rasters ne sont plus mémorisés sur le 
-disque ce qui peut être intéressant pour les mises au point.
+_Le format de données memory est envisagé. Les vecteurs et rasters ne sont plus mémorisés sur le _
+_disque ce qui peut être intéressant pour les mises au point._
 
-Le format de données GeoPackage pourrait remplacer le shapefile et permettre de transporter 
-l'ensemble les données d'un projet Physiocap. La longueur des attributs deviendrait libre 
-(reste à définir si AVERAGE_DIAM est meilleur que MOYENNE_DIAMETRE, MEDIANE_DIAMETRE, ECART_DIAMETRE) 
+_Le format de données GeoPackage pourrait remplacer le shapefile et permettre de transporter _
+_l'ensemble les données d'un projet Physiocap. La longueur des attributs deviendrait libre _
+_(reste à définir si AVERAGE_DIAM est meilleur que MOYENNE_DIAMETRE, MEDIANE_DIAMETRE, ECART_DIAMETRE) _
 
-Les histogrammes pourraient être publiés avec plotpy, ce qui ouvrirai les possibilités de 
-présentation propre à chaque utilisateur.
+_Les histogrammes pourraient être publiés avec plotpy, ce qui ouvrirai les possibilités de _
+_présentation propre à chaque utilisateur._
 
-Saga version 2.3.1 est maintenant disponible sous Linux. Ce qui pourrait supprimer la 
-le choix vers GDAL (AC si compatible avec SAGA 2.3.2 présent sous QGIS 3 et Windows)
+_Un histogramme des vitesses brutes apparait pour vérifier la cohérence des acquisitions._
 
+_Saga version 2.3.1 est maintenant disponible sous Linux (AC si compatible avec SAGA 2.3.2 présent sous QGIS 3 et Windows)._
 
+Le choix de GDAL est disponible sous Windows et Linux depuis 3.1.0. Il permet d'interpoler en tenant compte non pas d'un rayon de points proches, mais d'une ellipse (dont la partie large est paramétrable et orienter perpendiculairement au rang de vigne). On peut ainsi interpoler en tenant compte des rangs voisins (en particulier dans le cas de passage tous les 4 mètres ou d'interrang supérieur à 2 ).
