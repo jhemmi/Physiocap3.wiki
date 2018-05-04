@@ -79,7 +79,7 @@ Les notions de cépage et mode de taille peu utiles **disparaissent de l'extensi
 L'utilisateur peut réaliser des projets Physiocap différents avec des contours par cépage
 ou par mode de taille si il veut réaliser des analyses différentes. 
 
-L'attribut DIAM pourrait devenir SECTION (si un groupe d'utilisateurs le demande).
+_L'attribut DIAM pourrait devenir SECTION (si un groupe d'utilisateurs le demande)._
 
 ### Ergonomie
 
