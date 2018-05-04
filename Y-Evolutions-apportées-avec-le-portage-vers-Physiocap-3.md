@@ -129,10 +129,7 @@ disque ce qui peut être intéressant pour les mises au point._
 
 _Le format de données GeoPackage pourrait remplacer le shapefile et permettre de transporter 
 l'ensemble les données d'un projet Physiocap._ 
-La longueur des attributs deviendrait libre (reste à définir si AVERAGE_DIAM est meilleur que MOYENNE_DIAMETRE, MEDIANE_DIAMETRE, ECART_DIAMETRE)
-
-_Les histogrammes pourraient être publiés avec plotpy, ce qui ouvrirai les possibilités de 
-présentation propre à chaque utilisateur._
+La longueur des attributs deviendrait libre (reste à définir si AVERAGE_DIAM est meilleur que MOYENNE_DIAMETRE, MEDIANE_DIAMETRE, ECART_DIAMETRE).
 
 _Un histogramme des vitesses brutes apparait pour vérifier la cohérence des acquisitions._
 
