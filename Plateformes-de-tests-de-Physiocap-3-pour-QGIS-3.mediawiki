@@ -10,7 +10,7 @@ La version Physiocap 3.1.3 contient le module Intra-GDAL.
   >> Versions ​φ testées-origine Brut/Filtré/0-seul  0-seul/segment     Date du test
 
 * Windows 10
-  QGIS 3.0.2 Girona (rev xx)                                            jhemmi.eu
+  QGIS 3.0.2 Girona (rev 307d082e3d)                                    jhemmi.eu
   >> φ 3.1.3 - Dépôt QGIS      597 / 436  / 161       70  / 6   KO      07/05/2018 OK sauf INTRA bug feedback Processing
 
   QGIS 3.0.1 Girona (rev a86bec25eb)                                    jhemmi.eu
@@ -53,6 +53,17 @@ Pour Inter, détailler le nombre d'entité de la couche pas_de_mesure et le nomb
 
 Détails des version des outils dans QGIS3 pour la dernière plateforme de test
 * Windows 10 1703 sous Intel N3700 1,60 GHz et 4 Gi Ram(64 bits)
+
+
+Version de QGIS 3.0.2-Girona Révision du code 307d082e3d
+Qt 5.9.2
+GDAL/OGR 2.2.4
+GEOS 3.5.0-CAPI-1.9.0 r4084
+PostgreSQL 9.2.4
+SpatiaLite 4.3.0
+QWT 6.1.3
+QScintilla2 2.10.1
+PROJ.4 : 493
 
 Version de QGIS 3.0.1-Girona Révision a86bec25eb
 Qt 5.9.2
