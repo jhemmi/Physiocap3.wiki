@@ -4,7 +4,7 @@ Contrairement à version du plugin sous QGIS 2.x, l'installation QGIS 3 peut-êt
 Le plugin nécessite une version 3.0.1 de QGIS au minimum (le plugin version 3 n'est pas utilisable sous QGIS 2). Il est destiné à faire vos tests, mais ne doit pas être utilisé en production.
 
 La version Physiocap 3.1.4 contient le module Intra-GDAL et elle nécessaire à QGIS 3.0.2.
-La version Physiocap 3.1.5 contient le module Intra-SAGA (dev en cours)
+La version Physiocap 3.1.5 contient le module Intra-SAGA-Beta (dev en cours)
 
 *Liste des systèmes d'exploitation de tests du projet
   VERSION QGIS 3                         Points         Inter    Intra Testeur
