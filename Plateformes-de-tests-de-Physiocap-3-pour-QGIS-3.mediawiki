@@ -11,6 +11,7 @@ La version Physiocap 3.1.3 contient le module Intra-GDAL.
 
 * Windows 10
   QGIS 3.0.2 Girona (rev 307d082e3d)                                    jhemmi.eu
+  >> φ 3.1.4 - Dépôt QGIS      597 / 436  / 161       70  / 6   GDAL    09/05/2018 OK INTRA 
   >> φ 3.1.3 - Dépôt QGIS      597 / 436  / 161       70  / 6   KO      07/05/2018 OK sauf INTRA bug feedback Processing
 
   QGIS 3.0.1 Girona (rev a86bec25eb)                                    jhemmi.eu
@@ -34,6 +35,8 @@ La version Physiocap 3.1.3 contient le module Intra-GDAL.
 
 * Ubuntu 17.10
   QGIS 3.1.0-Master (rev 871132eae6 du 04/03/2018)                      jhemmi.eu
+  >> φ 3.1.5 - Source          597 / 436  / 161       70  / 6   SAGA    12/05/2018 OK SAGA appel OK mais pb clip
+  >> φ 3.1.4 - Source          597 / 436  / 161       70  / 6   GDAL    09/05/2018 OK INTRA 
   >> φ 3.1.3 - Dépôt QGIS      597 / 436  / 161       70  / 6   GDAL    04/05/2018 OK 
   >> φ 3.1.3 - Source          597 / 436  / 161       70  / 6   GDAL    04/05/2018 OK Expert
   >> φ 3.1.2 - Source          597 / 436  / 161       70  / 6   GDAL    27/04/2018 OK Correction initialisation & Expert
