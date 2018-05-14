@@ -1,10 +1,13 @@
 Voici les plateformes de tests (machines et version dans QGIS).
 
 Contrairement à version du plugin sous QGIS 2.x, l'installation QGIS 3 peut-être réalisée avec la distribution OSGeo ou avec un installateur indépendant (standalone installers).
+
 Le plugin nécessite une version 3.0.1 de QGIS au minimum (le plugin version 3 n'est pas utilisable sous QGIS 2). Il est destiné à faire vos tests, mais ne doit pas être utilisé en production.
 
 La version Physiocap 3.1.4 contient le module Intra-GDAL et elle nécessaire à QGIS 3.0.2.
+
 La version Physiocap 3.1.5 contient le module Intra-SAGA-Beta
+
 La version Physiocap 3.1.6 sera LTR et sortiera avec QGIS 3.0.3 fin mai.
  
 *Liste des systèmes d'exploitation de tests du projet
