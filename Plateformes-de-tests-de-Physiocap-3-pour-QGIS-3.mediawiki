@@ -41,6 +41,9 @@ La version Physiocap 3.1.6 sera LTR et sortiera avec QGIS 3.0.3 fin mai.
   >> ​φ 3 BETA inter 0.1-source 603 / 446  / 157       x   / 6   Non     28/01/2018 OK avec histo
 
 * Ubuntu 17.10
+  QGIS 3.0.3 (rev  8a899c8  21/05/2018)                                 jhemmi.eu
+  >> φ 3.1.6 - Source         1480 / 941  / 539      136  / 17  SAGA    22/05/2018 OK SAGA & GDAL
+
   QGIS 3.1.0-Master (rev 871132eae6 du 04/03/2018)                      jhemmi.eu
   >> φ 3.1.6B- Source          597 / 436  / 161       70  / 6   SAGA    17/05/2018 OK corrections isolignes
   >> φ 3.1.5 - Source          597 / 436  / 161       70  / 6   SAGA    12/05/2018 OK SAGA et appel de 3 intra
