@@ -3,7 +3,7 @@ Voici un tableau comparant les temps de réponse sur un même jeu de données en
 QGIS3 en version QGIS 3.0.2 Girona (rev 307d082e3d)
 QGIS2 en version 2.14 
 Contextes d'exécution, la machine est arrêtée/redémarrée entre 2 exécutions. Dans QGIS, on déactive le rendu.
-Dans Affichage, on demande les calculs par parcelle
+Dans Affichage, on demande les calculs pour chaque parcelle (points et isoligne)
 
 * Liste des modules et métriques par modules
  Liste des modules                            Points filtrés  Temps en minutes  
