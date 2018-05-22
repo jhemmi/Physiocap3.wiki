@@ -1,7 +1,8 @@
-Voici un tableau comparant les temps de réponse sur un même jeu de données entre Physiocap3/QGIS3 par rapport à ExtensionPhysiocap 1.8.3 sous QGIS 2.14
+Voici un tableau comparant les temps de réponse sur un même jeu de données entre Physiocap3/QGIS3 par rapport à Extension Physiocap 1.8.3 sous QGIS 2.14
 
 QGIS3 en version QGIS 3.0.2 Girona (rev 307d082e3d)
 QGIS2 en version 2.14 
+
 Contextes d'exécution, la machine est arrêtée/redémarrée entre 2 exécutions. Dans QGIS, on déactive le rendu.
 Dans Affichage, on demande les calculs pour chaque parcelle (points et isoligne). En V3, les traces sont demandées minimales.
 
