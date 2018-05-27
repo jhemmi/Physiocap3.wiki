@@ -15,6 +15,9 @@ La version Physiocap 3.1.6 sera LTR et sortiera avec QGIS 3.0.3 fin mai.
   >> Versions ​φ testées-origine Brut/Filtré/0-seul  0-seul/segment     Date du test
 
 * Windows 10
+  QGIS 3.0.3 Girona (rev 8a899c8758)                                    jhemmi.eu
+  >> φ 3.1.6B- Github         1480 / 941  / 539      136  / 29  SAGA    27/05/2018 OK 
+
   QGIS 3.0.2 Girona (rev 307d082e3d)                                    jhemmi.eu
   >> φ 3.1.6B- Github         1480 / 941  / 539      136  / 29  SAGA    18/05/2018 OK SAGA mais très lent
   >> φ 3.1.5 - Github          597 / 436  / 161       70  / 6   SAGA    14/05/2018 OK SAGA et appel de 3 intra
