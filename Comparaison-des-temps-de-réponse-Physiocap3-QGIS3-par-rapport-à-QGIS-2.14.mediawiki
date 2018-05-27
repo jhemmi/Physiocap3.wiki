@@ -18,12 +18,16 @@ La machine pour ce test est identique pour les deux versions de QGIS : il 'agit 
 
 La comparaison V2/V3 montre des différences favorable à l'une au l'autre version QGIS. Analysons chaque cas:
 
-Le module de filtre des données brutes est très largement amélioré par la version 3 (près de 70 % 
-Le module Inter a beaucoup évolué en V3. En particulier, la création du vecteur des POINT_0_SEUL et la création des vecteurs segments est nouvelle. Le temps de traitement a beaucoup plus long (près de 10 fois plus long)
-Pour le temps d'interpolation, le temps avec la librarie SAGA se dégrade avec QGIS3. Par contre, la nouveauté issue de la version 3 est la comparaison SAGA/GDAL. GDAL interpole beaucoup plus vite et s'impose comme une librairie très utile en test et mise au point. SAGA rend des images plus précises (taille du pixel est régulière alors qu'avec GDAL on reste dépendant de la taille de l'image) mais le temps d'interpolation est beaucoup plus long. 
+Le module de filtre des données brutes est très largement amélioré par la version 3 (près de 70 % d'amélioration).
 
-Il faut aussi être prudent car d'autres utilisateur QGIS ont noté cette chute de performance QGIS3/SAGA. Il est possible qu'une spécificité Processing/SAGA avec QGIS3 évolue dans les versions à venir. 
+Le module Inter a beaucoup évolué en V3. En particulier, la création du vecteur des POINT_0_SEUL et la création des vecteurs segments est nouvelle. Le temps de traitement a beaucoup plus long (près de 10 fois plus long).
 
+Pour le temps d'interpolation, le temps avec la librairie SAGA se dégrade avec QGIS3. Le traitement de l'extension en version 3 réalise une transformation en Tiff. Ceci explique une partie de cette différence.
+Il faut aussi être prudent car d'autres utilisateurs QGIS3 ont noté une chute de performance QGIS3/SAGA. Il est possible qu'une spécificité Processing/SAGA avec QGIS3 évolue dans les versions à venir. 
+
+Par contre, la nouveauté majeure issue de la version 3 est la comparaison SAGA/GDAL. GDAL interpole beaucoup plus vite et s'impose comme une librairie très utile en test et mise au point. SAGA rend des images plus précises (taille du pixel est régulière alors qu'avec GDAL on reste dépendant de la taille de l'image) mais le temps d'interpolation est beaucoup plus long. 
+
+En résumé, QGIS 3 et l'extension Physiocap 3 apporte une amélioration dans les performances pour les modules Filtre et Intra en particulier avec l'interpolation GDAL. Par contre le module Inter qui realise plus de calcul est dégradé en version 3.
 
  Liste des modules            Temps de traitement exprimé en parcelles par minute 
                        Librairie     Version 2       Version 3
@@ -31,5 +35,3 @@ Il faut aussi être prudent car d'autres utilisateur QGIS ont noté cette chute 
  Moyenne Inter                       31               3,4
  Interpolations        SAGA          0.8              0.6 
  Interpolations        GDAL          Non disponible   19
-
- 
