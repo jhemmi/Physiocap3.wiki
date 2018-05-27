@@ -1,21 +1,32 @@
-Voici un tableau comparant les temps de réponse sur un même jeu de données entre Physiocap3/QGIS3 par rapport à Extension Physiocap 1.8.3 sous QGIS 2.14
+Voici un tableau comparant les temps de réponse sur un même jeu de données entre Physiocap3/QGIS3 par rapport à Extension Physiocap 1.8.2 sous QGIS 2.14
 
 QGIS3 en version QGIS 3.0.2 Girona (rev 307d082e3d)
-QGIS2 en version 2.14 
+QGIS2 en version 2.14.8 Essen (rev 6bf74b4)
 
-Contextes d'exécution, la machine est arrêtée/redémarrée entre 2 exécutions. Dans QGIS, on déactive le rendu.
+Contextes d'exécution : la machine est arrêtée/redémarrée entre 2 exécutions. Dans QGIS, on déactive le rendu.
 Dans Affichage, on demande les calculs pour chaque parcelle (points et isoligne). En V3, les traces sont demandées minimales.
 
-La machine pour ce test est identique pour les deux versions : il 'agit d'un processeur Intel N3700 1,60 GHz et 4 Gi Ram(64 bits) sous Windows 10 1703.
+La machine pour ce test est identique pour les deux versions de QGIS : il 'agit d'un processeur Intel N3700 1,60 GHz et 4 Gi Ram(64 bits) sous Windows 10 1703.
 
 * Liste des modules et métriques par modules
  Liste des modules                            Points filtrés  Temps en minutes  
                        Librairie     Nombre de parcelles  Version 2       Version 3
- Filtrer les données                          429351       x               25  
- Moyenne Inter                       155                   x               46
- Interpolations        SAGA          155                   x               270 
- Interpolations        GDAL          155                   x               8
+ Filtrer les données                          429351       90              25  
+ Moyenne Inter                       155                   5               46
+ Interpolations        SAGA          155                   180            270 
+ Interpolations        GDAL          155                   Non disponible   8
 
-La comparaison V2/V3 montre ...
+La comparaison V2/V3 montre des différences favorable à l'une au l'autre version QGIS. Analysons chaque cas:
 
-Concernant les interpolations, la première constatation issue de la version 3 est la comparaison SAGA/GDAL. GDAL interpole beaucoup plus vite et s'impose donc comme une librairie utile en test et mise au point. SAGA rend des images plus précises (taille du pixel est régulière alors qu'avec GDAL on est dépendant de la taille de l'image). 
+Le module de filtre des données brutes est très largement amélioré par la version 3 (près de 70 % 
+Le module Inter a beaucoup évolué en V3. En particulier, la création du vecteur des POINT_0_SEUL et la création des vecteurs segments est nouvelle. Le temps de traitement a beaucoup plus long (près de 10 fois plus long)
+
+ Liste des modules                            Temps moyen en parcelle/minutes 
+                       Librairie     Version 2       Version 3
+ Filtrer les données                 1,7              6,2  
+ Moyenne Inter                       31               3,4
+ Interpolations        SAGA          0.8              0.6 
+ Interpolations        GDAL          Non disponible   19
+
+Concernant les interpolations, la constatation issue de la version 3 est la comparaison SAGA/GDAL. GDAL interpole beaucoup plus vite et s'impose comme une librairie très utile en test et mise au point. SAGA rend des images plus précises (taille du pixel est régulière alors qu'avec GDAL on reste dépendant de la taille de l'image) mais le temps d'interpolation est beaucoup plus long. Il faut aussi être prudent car d'autres utilisateur QGIS ont noté cette chute de performance QGIS3/SAGA. Il est possible qu'une spécificité Processing/SAGA avec QGIS3 évolue dans les versions à venir.
+ 
