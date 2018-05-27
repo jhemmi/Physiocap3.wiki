@@ -25,7 +25,7 @@ Pour le temps d'interpolation, le temps avec la librarie SAGA se dégrade avec Q
 Il faut aussi être prudent car d'autres utilisateur QGIS ont noté cette chute de performance QGIS3/SAGA. Il est possible qu'une spécificité Processing/SAGA avec QGIS3 évolue dans les versions à venir. 
 
 
- Liste des modules                            Temps de traitement exprimé en parcelles par minute 
+ Liste des modules            Temps de traitement exprimé en parcelles par minute 
                        Librairie     Version 2       Version 3
  Filtrer les données                 1,7              6,2  
  Moyenne Inter                       31               3,4
