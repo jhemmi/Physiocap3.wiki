@@ -1,5 +1,4 @@
-Le wiki de Physiocap3 est en construction. Vous pouvez revenir sur le wiki de
-[ l'extension Physiocap pour QGIS2](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki) qui précise l'aide en ligne sur le capteur mais aussi les utilisations de l'extension en version 2.
+Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Physiocap.
 
 > Rappel : QGIS 3.0.3 est une version "LT". La version 3.1.6 de l'extension φ est LTR. Vous pouvez choisir de l'adopter pour votre production. Mais la stabilité de QGIS3 reste incertaine. Pour ne prendre aucun risuqe, restez avec un QGIS 2.14 et l'extension 2.8.4 qui permet de réaliser l'ensemble des traitements (filtre, inter et intra).
 
