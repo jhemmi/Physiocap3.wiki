@@ -1,5 +1,5 @@
 Documents pour les utilisateurs 
-* [Tout comprendre](https://github.com/jhemmi/Physiocap3/wiki/1-minute-pour-comprendre-l'extension-Physiocap3) en une minute
+* [Tout comprendre](https://github.com/jhemmi/Physiocap3/wiki/1-minute-pour-comprendre-l'extension-Physiocap3) en 1 mn
 * Explication générale sur le capteur et ses données : [c'est quoi Physiocap ?](https://github.com/jhemmi/Physiocap3/wiki/C'est-quoi-Physiocap-%3F)
 * Description scientifique des [métriques Physiocap](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/D%C3%A9tails-scientifiques-sur-les-mesures-Physiocap) 
 * Description des [nouvelles couches et attributs arrivés avec V3](https://github.com/jhemmi/Physiocap3/wiki/Nouveaux-métriques-de-Physiocap-V3) qui permettent de qualifier la qualité de vos captures.
