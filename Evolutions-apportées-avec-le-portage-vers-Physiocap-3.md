@@ -112,8 +112,6 @@ Les traces sont dorénavant paramétrables en 3 modes:
 * Trace minimales est un compromis
 * Pas de traces est complètement muet (mais le plus rapide pour vos traitement de masse).
 
-Le contenu du champ ID_PHY est paramétrable.
-
 Le paramétrage du calcul des segments.
 
 ### Modifications liées au portage ou à QGIS 3
@@ -124,15 +122,12 @@ Création d'un shapefile de point utilisant le filtre des segments (mode expert)
 Utilisation de la 3D est disponible en inter (premières cartes de diam est disponible dans 
 la version 3.0.4 - à venir sarm ou biom et l'altitude...).
 
-_Le format de données memory est envisagé. Les vecteurs et rasters ne sont plus mémorisés sur le 
-disque ce qui peut être intéressant pour les mises au point._
-
 _Le format de données GeoPackage pourrait remplacer le shapefile et permettre de transporter 
 l'ensemble les données d'un projet Physiocap._ 
 La longueur des attributs deviendrait libre (reste à définir si AVERAGE_DIAM est meilleur que MOYENNE_DIAMETRE, MEDIANE_DIAMETRE, ECART_DIAMETRE).
 
 Un histogramme des vitesses brutes apparaît pour vérifier la cohérence des acquisitions.
 
-Saga version 2.3.1 est maintenant disponible sous Linux et SAGA 2.3.2 présent et Windows. C'est deux version sont compatibles.
+Saga version 2.3.1 est maintenant disponible sous Linux et SAGA 2.3.2 présent et Windows. C'est deux versions sont compatibles.
 
 Le choix de GDAL est disponible sous Windows et Linux depuis 3.1.0. Il permet d'interpoler en tenant compte non pas d'un rayon de points proches, mais d'une ellipse (dont la partie large est paramétrable et orienter perpendiculairement au rang de vigne). On peut ainsi interpoler en tenant compte des rangs voisins (en particulier dans le cas de passage tous les 4 mètres ou d'interrang supérieur à 2 ).
