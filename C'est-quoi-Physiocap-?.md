@@ -35,6 +35,6 @@ A partir de votre contour de parcelles de vigne, des **moyennes inter parcellair
 Une interpolation des points de chaque parcelle dans une image **intra parcellaire** permet de détailler les différences à l'intérieur de la parcelle.
 Ces différents résultats (Inter ou Intra) permettent de de réaliser une interprétation agronomique. En réponse à la problématique envisagée, nous conseillons l'appui d'un agronome ou d'un technicien vigne averti pour utiliser les résultat de Physiocap.
 
-Avec l'arrivée de QGIS 3, l'extension [Physiocap3](https://github.com/jhemmi/Physiocap3/wiki) a évolué en apportant de nouvelles analyses et métriques pour valider la qualité des captures.
+Avec l'arrivée de QGIS3, l'extension [Physiocap3](https://github.com/jhemmi/Physiocap3/wiki) a évolué en apportant de nouvelles analyses et métriques pour valider la qualité des captures.
 
-Le [manuel d'utilisation](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-:-QGIS-Physiocap-Plugin-usage-&-installation-1.4.0) détaille par l'exemple et des copies d'écran la simplicité d'utilisation.
+Le [manuel d'utilisation de la version 2](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-:-QGIS-Physiocap-Plugin-usage-&-installation) détaille par l'exemple et des copies d'écran la simplicité d'utilisation.
