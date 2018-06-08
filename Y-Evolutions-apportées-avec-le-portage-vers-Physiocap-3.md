@@ -131,8 +131,8 @@ _Le format de données GeoPackage pourrait remplacer le shapefile et permettre d
 l'ensemble les données d'un projet Physiocap._ 
 La longueur des attributs deviendrait libre (reste à définir si AVERAGE_DIAM est meilleur que MOYENNE_DIAMETRE, MEDIANE_DIAMETRE, ECART_DIAMETRE).
 
-_Un histogramme des vitesses brutes apparait pour vérifier la cohérence des acquisitions._
+Un histogramme des vitesses brutes apparaît pour vérifier la cohérence des acquisitions.
 
-_Saga version 2.3.1 est maintenant disponible sous Linux (AC si compatible avec SAGA 2.3.2 présent sous QGIS 3 et Windows)._
+Saga version 2.3.1 est maintenant disponible sous Linux et SAGA 2.3.2 présent et Windows. C'est deux version sont compatibles.
 
 Le choix de GDAL est disponible sous Windows et Linux depuis 3.1.0. Il permet d'interpoler en tenant compte non pas d'un rayon de points proches, mais d'une ellipse (dont la partie large est paramétrable et orienter perpendiculairement au rang de vigne). On peut ainsi interpoler en tenant compte des rangs voisins (en particulier dans le cas de passage tous les 4 mètres ou d'interrang supérieur à 2 ).
