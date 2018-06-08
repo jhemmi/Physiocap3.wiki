@@ -47,11 +47,3 @@ Les six nouveaux attributs :
 
 > Au niveau des vecteurs de segment par contour, on retrouve l’azimuth et la longueur de chaque segment.
 
-## Utilisation de la 3D de QGIS3
-
-Pour faire de 3D sur une couche, il faut définir quel attribut rentre dans la composante Z des vecteurs de points. Les vecteurs de points deviennent des 2.5D. Les choix actuels sont :
-- DIAM (Diamètre moyen) pour les POINTS_SANS_0
-- ALTITUDE pour les POINTS_AVEC_0
-- VITESSE pour les POINTS_0_SEUL 
-
-L'extension voit apparaître des thématiques 3D pour visualiser en 3D ces attributs. Elles ne sont pas choisies par défaut. La visualisation 2D reste le défaut.
