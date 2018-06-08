@@ -124,12 +124,9 @@ Pour faire de 3D sur une couche, il faut définir quel attribut rentre dans la c
 L'extension voit apparaître des thématiques 3D pour visualiser en 3D ces attributs. Elles ne sont pas choisies par défaut. La visualisation 2D reste le défaut.
 
 ### Modifications liées au portage ou à QGIS 3
-Les paragraphe en italique ne sont encore pas réalisés.
+Les paragraphe _en italique_ ne sont encore pas réalisés.
 
-Création d'un shapefile de point utilisant le filtre des segments (mode expert)
-
-Utilisation de la 3D est disponible en inter (premières cartes de diam est disponible dans 
-la version 3.0.4 - à venir sarm ou biom et l'altitude...).
+_Création d'un shapefile de point utilisant le filtre des segments (mode expert)_
 
 _Le format de données GeoPackage pourrait remplacer le shapefile et permettre de transporter 
 l'ensemble les données d'un projet Physiocap._ 
