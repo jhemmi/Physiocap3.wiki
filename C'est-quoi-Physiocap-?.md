@@ -37,4 +37,4 @@ Ces différents résultats (Inter ou Intra) permettent de de réaliser une inter
 
 Avec l'arrivée de QGIS3, l'extension [Physiocap3](https://github.com/jhemmi/Physiocap3/wiki) a évolué en apportant de nouvelles analyses et métriques pour valider la qualité des captures.
 
-Le [manuel d'utilisation de la version 2](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/Doc-Utilisateur-:-QGIS-Physiocap-Plugin-usage-&-installation) détaille par l'exemple et des copies d'écran la simplicité d'utilisation.
+Le [manuel d’installation & d'usage de la version 3](https://docs.google.com/document/d/12yugfXhF3uAZBnE-nasHSv1KZmdOSVrVL1viEuEKqIo) détaille par l'exemple et des copies d'écran la simplicité d'utilisation.
