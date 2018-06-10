@@ -1,4 +1,4 @@
-Vous pouvez utiliser cette démarche d'installation, si vous avez une bonne raison de ne pas installer la version du dépôt standard QGIS3 (Physiocap3 3.0.6 LTR).
+Vous pouvez utiliser cette démarche d'installation, si vous avez une bonne raison de ne pas installer la version du dépôt standard QGIS3 (Physiocap 3.0.6 LTR).
 
 Chargez le fichier zip envoyé par jhemmi.eu ou téléchargez depuis GitHub.
 
