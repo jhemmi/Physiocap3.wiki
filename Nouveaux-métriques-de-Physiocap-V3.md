@@ -26,11 +26,11 @@ Les informations de "distance au point précédent" et "% de dérive" sont stock
 
 Le fichier CSV des points ainsi que les shapefile sont renommés.
 
-* les points utilisés pour inter et Intra est nommé POINT_SANS_0. 
+* les points utilisés pour inter et Intra est nommé POINTS_SANS_0. 
 * les points avec toutes les valeurs est nommé POINTS_AVEC_0
-* les points avec seulement les valeurs à Zéro est nommés POINT_0_SEUL. 
+* les points avec seulement les valeurs à Zéro est nommés POINTS_0_SEUL. 
 
-> Cette dernière couche apparaît avec V3. Les points sans mesure sont des indicateurs de la qualité de la mesure ou du nombres de pieds manquant mesurés. Après filtrer, la thématique "Filtrer pas de mesure" est la plus facile pour analyser rapidement de la qualité de capture. Les points rouge autour du contour permette de valider la qualité de vos contours. Les points rouges dans la parcelle montre une éventuelle zone avec plus de points sans mesure. La densité par ha des points sans mesures donne un autre format de cet indicateur visuel.
+> Cette dernière couche apparaît avec V3. Les points sans mesure sont des indicateurs de la qualité de la mesure ou du nombres de pieds manquant mesurés. Après filtrer, la thématique "Filtrer pas de mesure" est la plus facile pour analyser rapidement de la qualité de capture. Les points rouge autour du contour permette de valider la qualité de vos contours. Les points rouges dans la parcelle montre une éventuelle zone avec beaucoup de points sans mesure. La densité par ha des points sans mesures donne un autre format de cet indicateur visuel.
 
 ## Six nouveaux attributs présents dans les vecteurs de points :
 
