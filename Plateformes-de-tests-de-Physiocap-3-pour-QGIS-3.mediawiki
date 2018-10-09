@@ -11,7 +11,7 @@ La version Physiocap 3.1.6  LTR est sortie le 8 juin et supporte QGIS 3.2.1.
   >> Versions ​φ testées-origine Brut/Filtré/0-seul  0-seul/segment     Date du test
 
 * Windows 7
-  QGIS 3.2.1 Bonn  (rev 1edf372fb8)                                     jhemmi.eu
+  QGIS **3.2.1** Bonn  (rev 1edf372fb8)                                     jhemmi.eu
   >> φ 3.1.6 LTR - Dépôt QGIS 1480 / 941  / 539      136  / 29  SAGA    17/08/2018 OK
 
 * Windows 10
