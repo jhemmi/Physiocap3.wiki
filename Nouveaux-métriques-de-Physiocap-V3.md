@@ -51,7 +51,5 @@ La surface du contour (qui est supposé agronomique) permet de créer deux indic
 * nombre de points de mesure par hectare (Mesure_ha). Contient les points à zéro.
 * % de points sans mesure (0_mesure)
 
-Avec V3, il apparaît la notion de nombre de sarment total.
-
 Au niveau des vecteurs de segment par contour, on retrouve l’azimuth et la longueur de chaque segment.
 
