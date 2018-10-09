@@ -45,11 +45,11 @@ Les six nouveaux attributs :
 * Azimuth est l'orientation entre le point et son précédent. Il est un indicateur de la précision du GPS. Il est exprimé en ° horaire par rapport au Nord).
 * Nbsart le nombre total de sarments filtrés. Ne pas confondre avec Nbsarm qui est le nombre de sarments filtrés au m linéaire.
 
-## Nouveaux attributs présents dans les vecteurs de contours :
+## Nouveaux attributs présents dans les vecteurs de contours
 
 La surface du contour (qui est supposé agronomique) permet de créer deux indicateurs :
 * nombre de points de mesure par hectare (Mesure_ha). Contient les points à zéro.
 * % de points sans mesure (0_mesure)
 
-Au niveau des vecteurs de segment par contour, on retrouve l’azimuth et la longueur de chaque segment.
+> Au niveau des vecteurs de segment par contour, on retrouve l’azimuth et la longueur de chaque segment.
 
