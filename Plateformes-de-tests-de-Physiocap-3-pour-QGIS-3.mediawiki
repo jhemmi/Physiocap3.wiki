@@ -2,9 +2,11 @@ Voici les plateformes de tests (machines et version dans QGIS).
 
 Contrairement à version du plugin sous QGIS 2.x, l'installation QGIS 3 peut-être réalisée avec la distribution OSGeo ou avec un installateur indépendant (standalone installers).
 
-Le plugin nécessite une version 3.0.1 de QGIS au minimum (le plugin version 3 n'est pas utilisable sous QGIS 2). 
+Le plugin nécessite une version 3.4.0 de QGIS au minimum (le plugin version 3 n'est pas utilisable sous QGIS 2). 
 
-La version Physiocap 3.1.6  LTR est sortie le 8 juin et supporte QGIS 3.2.1.
+Depuis octobre 2018, le numéro de version de l'extension suit la dernière version testé de QGIS3.
+
+La version Physiocap 3.4.0 CONSOLIDATION est sortie le 31 octobre et supporte QGIS 3.4.0 sortie le 26 octobre.
  
 *Liste des systèmes d'exploitation de tests du projet
   VERSION QGIS 3                         Points         Inter    Intra Testeur
@@ -50,6 +52,7 @@ La version Physiocap 3.1.6  LTR est sortie le 8 juin et supporte QGIS 3.2.1.
 
 * Ubuntu 17.10
   QGIS 3.0.3 (rev  8a899c8  21/05/2018)                                 jhemmi.eu
+  >> φ 3.4.0 - Source         1480 / 941  / 539      136  / 17  GDAL    28/10/2018 OK
   >> φ 3.1.6 LTR - Dépôt QGIS 1480 / 941  / 539      136  / 29  SAGA    08/06/2018 OK
   >> φ 3.1.6 - Source         1480 / 941  / 539      136  / 17  SAGA    22/05/2018 OK SAGA & GDAL
 
@@ -68,11 +71,11 @@ La version Physiocap 3.1.6  LTR est sortie le 8 juin et supporte QGIS 3.2.1.
   >> φ 3.0.3 - source         1490 / 941  / 539       136 / 6   Non     05/03/2018 OK Nouvelles données de test 
 
   QGIS 3 (2.99.0)                                                       jhemmi.eu
-  >> φ 3 BETA inter 0.2-source 603 / 446  / 157       x   / 6   Non     01/02/2018 OK templates initaux  
+  >> φ 3 BETA inter 0.2-source 603 / 446  / 157       x   / 6   Non     01/02/2018 OK templates initiaux  
   >> φ 3 BETA inter 0.1-source 603 / 446  / 157       x   / 6   Non     27/01/2018 OK avec histo et détails vignoble
 
 Comment retrouver les nombres de points Brut/Filtré/Sans Mesure : respectivement en montrant le nombre d'entité des couches Vitesse, Diamètre et Pas de mesure
-Pour Inter, détailler le nombre d'entité de la couche pas_de_mesure et le nombre de segment dans la couche Segment de votre contour.
+Pour Inter, détailler le nombre d'entités de la couche pas_de_mesure et le nombre de segments dans la couche Segment de votre contour.
 
 Détails des version des outils dans QGIS3 pour la dernière plateforme de test
 * Windows 10 1703 sous Intel N3700 1,60 GHz et 4 Gi Ram(64 bits)
