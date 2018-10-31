@@ -3,13 +3,13 @@ Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Phy
 > Nouveau : QGIS 3.4.0 est une version "LTR". La version 3.4.0 de l'extension φ est LTR. Cette version de l'extension est stable et entièrement testé sous QGIS 3.4.0. Vous pouvez choisir de l'adopter pour votre production. La stabilité de QGIS3 est suffisante pour l'extension Physiocap3. 
 Pour ne prendre aucun risque, restez avec un QGIS 2.14 et l'extension 1.8.4 qui permet de réaliser l'ensemble des traitements (filtre, inter et intra).
 
-La **documentation utilisateur de la version 3.1.6 LTR est [ici](https://drive.google.com/a/jhemmi.eu/file/d/1l0cjwrqVe4PaROBVw7XpPlOK2Qdos_5X/view?usp=drivesdk). Elle couvre les usages de 3.4.0. 
+La **documentation utilisateur de la version 3.4.0 LTR est [ici](https://drive.google.com/open?id=11vcbUVq-cTAJ5BHsjQ-FxqbbJOS4H7Bu).
 
 La version 3 l'extension φ est une évolution majeure pour 4 raisons:
 * QGIS3 est une évolution majeure.
 * L'extension apporte de nouvelles fonctionnalités avec de [nouvelles couches et attributs](https://github.com/jhemmi/Physiocap3/wiki/Nouveaux-métriques-de-Physiocap-V3) qui permettent de qualifier la qualité de vos captures.
 * Les possibilités d'interpolation sont d'une part simplifiées (vous pouvez décrire des attributs fixes d'interpolation pour enchaîner l'appel à plusieurs interpolations) et d'autres part ouvertes à ne nouveaux métriques qualifiant la qualité des captures.
-* l'organisation des données produites par l'extension φ est clarifiée. Leur présentation dans les couches QGIS n'a pas changée. 
+* l'organisation des données produites par l'extension φ est clarifiée. Leur présentation dans les couches QGIS n'a pas changée. L'utilisation de Géopackage est ouvert pour le module Filtrer. 
 
 > Vous pouvez tester l'extension Physiocap 3 avec le format des données de V2. Mais nous vous conseillons de cocher le choix "Attributs et vecteurs V3" (en haut à droite de l'onglet Filtrer) pour profiter pleinement de la version 3 de l'extension φ. Vos archives calculées avec des version 2 pourront aussi être ouvertes avec la V3 en décochant "Attributs et vecteurs V3". 
 
