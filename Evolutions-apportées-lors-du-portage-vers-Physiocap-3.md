@@ -114,13 +114,17 @@ Les traces sont dorénavant paramétrables en 3 modes:
 
 Le paramétrage du calcul des segments.
 
+Avec la version 3.4.0, apparaît la possibilité d'utiliser Géopackage pour le module Filtrer. Cette option n'est pas disponible pour Inter et Intra. 
+
 ### Utilisation de la 3D de QGIS3
 
 Pour faire de 3D sur une couche, il faut définir quel attribut rentre dans la composante Z des vecteurs de points. Les vecteurs de points deviennent des 2.5D. Les choix actuels sont :
 - DIAM (Diamètre moyen) pour les POINTS_SANS_0
-- ALTITUDE pour les POINTS_AVEC_0
+- DERIVE pour les POINTS_AVEC_0
 - VITESSE pour les POINTS_0_SEUL 
 
+Avec 3.4.0, les vecteurs points deviennent des 3D avec l'altitude en M et les même choix en Z.
+ 
 L'extension voit apparaître des thématiques 3D pour visualiser en 3D ces attributs. Elles ne sont pas choisies par défaut. La visualisation 2D reste le défaut.
 
 ### Modifications liées au portage ou à QGIS 3
