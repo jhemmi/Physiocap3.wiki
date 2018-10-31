@@ -1,8 +1,8 @@
 Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Physiocap.
 
-> Rappel : QGIS 3.0.3 est une version "LT". La version 3.1.6 de l'extension φ est LTR. Vous pouvez choisir de l'adopter pour votre production. Mais la stabilité de QGIS3 reste incertaine. Pour ne prendre aucun risque, restez avec un QGIS 2.14 et l'extension 1.8.4 qui permet de réaliser l'ensemble des traitements (filtre, inter et intra). Néanmoins la version de l'extension est stable et entièrement testé sous QGIS 3.0.3.
+> Rappel : QGIS 3.4.0 est une version "LT". La version 3.4.0 de l'extension φ est LTR. Vous pouvez choisir de l'adopter pour votre production. Mais la stabilité de QGIS3 reste incertaine. Pour ne prendre aucun risque, restez avec un QGIS 2.14 et l'extension 1.8.4 qui permet de réaliser l'ensemble des traitements (filtre, inter et intra). Néanmoins la version de l'extension est stable et entièrement testé sous QGIS 3.4.0.
 
-La **documentation utilisateur de la version 3.1.6 LTR est [ici](https://drive.google.com/a/jhemmi.eu/file/d/1l0cjwrqVe4PaROBVw7XpPlOK2Qdos_5X/view?usp=drivesdk)
+La **documentation utilisateur de la version 3.1.6 LTR est [ici](https://drive.google.com/a/jhemmi.eu/file/d/1l0cjwrqVe4PaROBVw7XpPlOK2Qdos_5X/view?usp=drivesdk). Elle couvre les usages de 3.4.0. 
 
 La version 3 l'extension φ est une évolution majeure pour 4 raisons:
 * QGIS3 est une évolution majeure.
