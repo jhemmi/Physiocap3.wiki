@@ -14,14 +14,11 @@ La version Physiocap 3.4.0 CONSOLIDATION est sortie le 31 octobre et supporte QG
 
 * Windows 7
   QGIS 3.2.1 Bonn  (rev 1edf372fb8)                                     jhemmi.eu
-  >> φ 3.1.6 LTR - Dépôt QGIS 1480 / 941  / 539      136  / 29  SAGA    17/08/2018 OK
-
-3.4.0-Madeira
-Révision du code
-
+  >> φ 3.1.6 LTR - Dépôt QGIS 1480 / 941  / 539      136  / 29  SAGA    17/08/2018 O
 
 * Windows 10
   QGIS 3.4.0 Madeira (rev 4a4b62ed19)                                   jhemmi.eu
+  >> φ 3.4.0 - Dépôt QGIS     1480 / 941  / 539      136  / 17  SAGA    01/11/2018 OK
   >> φ 3.4.0 - Github         1480 / 941  / 539      136  / 17  GDAL    30/10/2018 OK Shapefile et GPKG (filtrer)
 
   QGIS 3.2.3 Bonn (rev 9b176802e5)                                      jhemmi.eu
@@ -59,6 +56,9 @@ Révision du code
   >> ​φ 3 BETA inter 0.1-source 603 / 446  / 157       x   / 6   Non     28/01/2018 OK avec histo
 
 * Ubuntu 17.10
+  QGIS 3.5.0 (rev  429cd0bacd 01/11/2018)                               jhemmi.eu
+  >> φ 3.4.0 - Dépôt QGIS     1480 / 941  / 539      136  / 17  GDAL    01/11/2018 OK
+
   QGIS 3.0.3 (rev  8a899c8  21/05/2018)                                 jhemmi.eu
   >> φ 3.4.0 - Source         1480 / 941  / 539      136  / 17  GDAL    28/10/2018 OK
   >> φ 3.1.6 LTR - Dépôt QGIS 1480 / 941  / 539      136  / 29  SAGA    08/06/2018 OK
