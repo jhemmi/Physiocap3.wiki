@@ -12,7 +12,10 @@ La version Physiocap 3.4.0 CONSOLIDATION est sortie le 31 octobre et supporte QG
   VERSION QGIS 3                         Points         Inter    Intra Testeur
   >> Versions ​φ testées-origine Brut/Filtré/0-seul  0-seul/segment     Date du test
 
-* Windows 7
+* Windows 7 SP1
+  QGIS 3.4.1 Madeira (rev 383851c597)                                   jhemmi.eu
+  >> φ 3.4.1 - Dépôt QGIS     1480 / 941  / 539      136  / 17  GDAL    08/11/2018 OK Bug 15 corrigé
+
   QGIS 3.2.1 Bonn  (rev 1edf372fb8)                                     jhemmi.eu
   >> φ 3.1.6 LTR - Dépôt QGIS 1480 / 941  / 539      136  / 29  SAGA    17/08/2018 O
 
@@ -54,6 +57,10 @@ La version Physiocap 3.4.0 CONSOLIDATION est sortie le 31 octobre et supporte QG
   >> ​φ 3 BETA inter 0.2-github 603 / 446  / 157       x   / 6   Non     01/02/2018 OK templates initiaux  
   >> ​φ 3 BETA inter 0.1-source 651288/429351/203674   x   /5971 Non     28/01/2018 OK Test robustesse
   >> ​φ 3 BETA inter 0.1-source 603 / 446  / 157       x   / 6   Non     28/01/2018 OK avec histo
+
+* Ubuntu 18.01
+  QGIS 3.5.0 (rev  429cd0bacd 01/11/2018)                               jhemmi.eu
+  >> φ 3.4.1 - Source         1480 / 941  / 539      136  / 17  GDAL    08/11/2018 OK Bug 15 corrigé
 
 * Ubuntu 17.10
   QGIS 3.5.0 (rev  429cd0bacd 01/11/2018)                               jhemmi.eu
