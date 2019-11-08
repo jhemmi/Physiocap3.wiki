@@ -21,7 +21,7 @@ La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre et supporte QG
 
 * Windows 10
   QGIS 3.10.0 Coruña (rev 6c816b4204)                                   jhemmi.eu
-  >> φ 3.4.1 - Dépôt QGIS     1480 / 941  / 539      136  / 17  GDAL    08/11/2019 OK
+  >> φ 3.4.1 - Dépôt QGIS     1480 / 941  / 539      x  / z  GDAL    08/11/2019 en cours
   QGIS 3.4.0 Madeira (rev 4a4b62ed19)                                   jhemmi.eu
   >> φ 3.4.0 - Dépôt QGIS     1480 / 941  / 539      136  / 17  SAGA    01/11/2018 OK
   >> φ 3.4.0 - Github         1480 / 941  / 539      136  / 17  GDAL    30/10/2018 OK Shapefile et GPKG (filtrer)
