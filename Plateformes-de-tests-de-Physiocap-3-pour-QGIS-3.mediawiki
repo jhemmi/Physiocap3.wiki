@@ -6,7 +6,7 @@ Le plugin nécessite une version 3.4.0 de QGIS au minimum (le plugin version 3 n
 
 Depuis octobre 2018, le numéro de version de l'extension suit la dernière version testé de QGIS3.
 
-La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre et supporte QGIS 3.4.0 sortie le 26 octobre.
+La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre 18 et supporte QGIS 3.4.0 sortie le 26 octobre. La version Physiocap 3.10.0 est sortie début décembre 19 et supporte QGIS 3.10.0.
  
 *Liste des systèmes d'exploitation de tests du projet
   VERSION QGIS 3                         Points         Inter    Intra Testeur
