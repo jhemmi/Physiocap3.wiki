@@ -64,6 +64,7 @@ La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre et supporte QG
 
 * Ubuntu 18.04.2 LTS
   QGIS 3.4.8-Madeira (Rév 04ee8e0)                                      jhemmi.eu
+  >> φ 3.10  - Dépot QGIS    1480 / 941  / 539        x  / z  GDAL      07/12/2019 OK
   >> φ 3.10  - Source 3.4.2  1480 / 941  / 539        x  / z  GDAL|SAGA 21/11/2019 OK 
   >> φ 3.4.1 - Dépot        12161 / 9936 / 2223      73  / 66  GDAL     11/07/2019 OK
 
