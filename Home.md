@@ -1,7 +1,7 @@
 Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Physiocap.
 
-> Nouveau : QGIS 3.4.0 est une version "LTR". La version 3.4.0 de l'extension φ est LTR. Cette version de l'extension est stable et entièrement testé sous QGIS 3.4.0. Vous pouvez choisir de l'adopter pour votre production. La stabilité de QGIS3 est suffisante pour l'extension Physiocap3. 
-Pour ne prendre aucun risque, restez avec un QGIS 2.14 et l'extension 1.8.4 qui permet de réaliser l'ensemble des traitements (filtre, inter et intra).
+> Nouveau : En février 2020, QGIS 3.10 devient la dernière "LTR". La version 3.10.0 de l'extension φ est stable et entièrement testé sous QGIS 3. Vous pouvez choisir de l'adopter pour votre production. La stabilité de QGIS3 est suffisante pour l'extension Physiocap3. 
+Attention, ni QGIS 2.14, ni QGIS 2.18 ne sera supporté dans le premier trimestre 2020. L'extension 1.8.4 ne sera plus supportée par jhemmi.eu.
 
 La **documentation utilisateur de la version 3.4.0 LTR est [ici](https://drive.google.com/open?id=11vcbUVq-cTAJ5BHsjQ-FxqbbJOS4H7Bu).
 
