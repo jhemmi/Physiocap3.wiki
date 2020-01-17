@@ -13,7 +13,7 @@ Dans l'objectif de "Valoriser vos données", jhemmi.eu a pour axe stratégique l
 ### Les atouts de la mesure Physiocap
 Le capteur est embarqué sur m'importe quel engin agricole. La mesure est rapide. L'optique confère une forte exactitude. Le grand nombre assure la fidélité. Mais les deux atouts maîtres sont que la mesure est directe et compréhensible par tous. 
 
-**Première mesure de la physiologie de la vigne, Physiocap est la mesure la plus précise aujourd'hui pour évaluer l'équilibre des vos vignes. Elle compréhensible par n'importe quel acteur au vignoble.** 
+**Première mesure de la physiologie de la vigne, Physiocap est la mesure la plus précise aujourd'hui pour évaluer l'équilibre des vos vignes. Elle est compréhensible par n'importe quel acteur au vignoble.** 
 
 Les mesures annuelles permettront de valider l'adéquation du conseil et l’évolution de votre vignoble vers votre projet.
 
