@@ -20,6 +20,8 @@ La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre 18 et supporte
   >> φ 3.1.6 LTR - Dépôt QGIS 1480 / 941  / 539      136  / 29  SAGA    17/08/2018 O
 
 * Windows 10
+  QGIS 3.16.0 Hanover (rev 383851c597)                                   jhemmi.eu
+  >> φ 3.4.1 - Dépôt QGIS     1480 / 941  / 539      136  / 17  GDAL    14/12/2019 OK
   QGIS 3.10.0 Coruña (rev 6c816b4204)                                   jhemmi.eu
   >> φ 3.10  - Source 3.4.2   1480 / 941  / 539      x  / z  GDAL|SAGA  21/11/2019 OK 
   >> φ 3.4.1 - Dépôt QGIS     1480 / 941  / 539      x  / z  GDAL       08/11/2019 Filtrer OK mais Inter KO cf #17
@@ -62,11 +64,15 @@ La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre 18 et supporte
   >> ​φ 3 BETA inter 0.1-source 651288/429351/203674   x   /5971 Non     28/01/2018 OK Test robustesse
   >> ​φ 3 BETA inter 0.1-source 603 / 446  / 157       x   / 6   Non     28/01/2018 OK avec histo
 
+* Ubuntu 20.04.1
+  QGIS 3.10.4 Coruña                                                    jhemmi.eu
+  >> φ 3.4.1 - Dépôt QGIS     1480 / 941  / 539      136  / 17  GDAL    14/12/2019 OK
+
 * Ubuntu 18.04.2 LTS
   QGIS 3.4.8-Madeira (Rév 04ee8e0)                                      jhemmi.eu
-  >> φ 3.10  - Dépot QGIS    1480 / 941  / 539        73 / 66 GDAL|SAGA 07/12/2019 OK
+  >> φ 3.10  - Dépôt QGIS    1480 / 941  / 539        73 / 66 GDAL|SAGA 07/12/2019 OK
   >> φ 3.10  - Source 3.4.2  1480 / 941  / 539        x  / z  GDAL|SAGA 21/11/2019 OK 
-  >> φ 3.4.1 - Dépot        12161 / 9936 / 2223      73  / 66 GDAL      11/07/2019 OK
+  >> φ 3.4.1 - Dépôt        12161 / 9936 / 2223      73  / 66 GDAL      11/07/2019 OK
 
 * Ubuntu 18.01
   QGIS 3.5.0 (rev  429cd0bacd 01/11/2018)                               jhemmi.eu
