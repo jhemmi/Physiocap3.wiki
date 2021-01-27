@@ -16,7 +16,7 @@ La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre 18 et supporte
   QGIS 3.16.0 Hanover (rev 383851c597)                                  jhemmi.eu
   >> φ 3.4.1 - Dépôt QGIS     1480 / 941  / 539      136  / 17  GDAL    14/12/2020 OK
   QGIS 3.10.4 LTR Coruña (rev 10bc9f2ff2)                               jhemmi.eu
-  >> φ 3.10  - Github 3.10.4  1480 / 941  / 539      136  / 17  GDAL    27/01/2021 OK
+  >> φ 3.10  - Github 3.10.4  1480 / 941  / 539      136  / 17  GDAL    27/01/2021 OK EN
   >> φ 3.10  - Github 3.10.3  1480 / 941  / 539      x  / z             26/01/2021 KO SRC comparaison
   QGIS 3.10.0 Coruña (rev 6c816b4204)                                   jhemmi.eu
   >> φ 3.10  - Source 3.4.2   1480 / 941  / 539      x  / z  GDAL|SAGA  21/11/2019 OK 
@@ -69,7 +69,7 @@ La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre 18 et supporte
 
 * Ubuntu 20.04.1
   QGIS 3.10.14 Coruña (rev 625767347a)                                  jhemmi.eu
-  >> φ 3.10  - Source 3.10.4  1480 / 941  / 539      136  / 17  GDAL    26/01/2021 OK
+  >> φ 3.10  - Source 3.10.4  1480 / 941  / 539      136  / 17  GDAL    26/01/2021 OK EN
   >> φ 3.4.1 - Dépôt QGIS     1480 / 941  / 539      136  / 17  GDAL    14/12/2019 OK
 
 * Ubuntu 18.04.2 LTS
