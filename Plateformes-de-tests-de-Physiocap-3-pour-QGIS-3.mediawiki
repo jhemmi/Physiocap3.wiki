@@ -14,7 +14,9 @@ La version Physiocap 3.10.4 (traduction anglaise) est sortie le 27 janvier 21 et
   >> Versions ​φ testées-origine Brut/Filtré/0-seul  0-seul/segment     Date du test
 
 * Windows 10
-  QGIS 3.16.0 Hanover (rev 383851c597)                                  jhemmi.eu
+  QGIS 3.16.0 Hannover (rev 94ac9f21b8)                                 jhemmi.eu
+  >> φ 3.10.4- Dépôt QGIS     1480 / 941  / 539      0                  04/02/2021 KO Inter #20
+  QGIS 3.16.0 Hannover (rev 383851c597)                                 jhemmi.eu
   >> φ 3.4.1 - Dépôt QGIS     1480 / 941  / 539      136  / 17  GDAL    14/12/2020 OK
   QGIS 3.10.4 LTR Coruña (rev 10bc9f2ff2)                               jhemmi.eu
   >> φ 3.10  - Github 3.10.4  1480 / 941  / 539      136  / 17  GDAL    27/01/2021 OK EN
