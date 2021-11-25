@@ -3,7 +3,7 @@ Le portage vers la nouvelle version 3 de QGIS est l'occasion de reprendre des ch
 ### Améliorations pour une analyse synthétique de la qualité des captures Physiocap
 
 Trois nouvelles couches apparaissent : 
-* les "Points sans mesure" sont des point GPS capturés sans mesure ni de DIAM, 
+* les "Points sans mesure" sont des points GPS capturés sans mesure ni de DIAM, 
 ni de SARM.
 * les lignes brisées de points consécutifs & cohérents sont nommées "Segment brisé".
 * les lignes droites de points consécutifs & cohérents nommés "Segment".
