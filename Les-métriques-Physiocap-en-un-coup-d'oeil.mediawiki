@@ -1,0 +1,51 @@
+Si vous voulez en savoir plus, c'est ici. Sinon ce tableau synthétise les métriques Physiocap : 
+
+En vert les métriques simples (compréhensible par tous) et en jaune les métriques détaillées qui nécessite des informations agronomiques complémentaires à la capture Physiocap (écartements, hauteur du feuillage, densité des bois).
+ 
+{| class="wikitable" style="background-color:#ffffc7;"
+|- style="text-align:center; background-color:#c0c0c0;"
+! Métrique<br />
+! Description
+! Unité
+! Nom métrique & unité
+|- style="background-color:#9aff99;"
+| NBSARM
+| Nombre de sarments au mètre linéaire
+| Sarment/m
+| NBSARM (u/m)
+|- style="background-color:#9aff99;"
+| DIAM
+| Diamètre ou Section moyenne
+| mm
+| DIAM (mm)
+|- style="background-color:#9aff99;"
+| BIOM
+| Biomasse de la vigne en mm²/m linéaire
+| mm²/m
+| BIOM (mm²/m)
+|-
+| NBSARMM2
+| Nombre de sarments par m²
+| Sarment/m²
+| NBSARMM2 (u/m²)
+|-
+| NBSARCEP
+| Nombre de sarments par cep
+| Sarment/cep
+| NBSARCEP (u/cep)
+|-
+| BIOMM2
+| Surface de bois en mm²/m²
+| mm²/m²
+| BIOMM2 (mm²/m²)
+|-
+| BIOMGM2
+| Biomasse en g par m²
+| g/m²
+| BIOMGM2 (g/m²)
+|-
+| BIOMGCEP
+| Biomasse par pieds
+| g/cep
+| BIOMGCEP (g/cep)
+|}
