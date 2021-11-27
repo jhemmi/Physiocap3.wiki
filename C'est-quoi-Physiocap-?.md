@@ -11,16 +11,16 @@ Physiocap est breveté en 2013 par le CIVC.
 Dans l'objectif de "Valoriser vos données", jhemmi.eu a pour axe stratégique la diffusion de cette technologie mais aussi de l'ensemble de l'offre QGIS, afin que tous accèdent librement au traitement de ses données géographiques. 
 
 ### Les atouts de la mesure Physiocap
-Le capteur est embarqué sur m'importe quel engin agricole. La mesure est rapide. L'optique confère une forte exactitude. Le grand nombre assure la fidélité. Mais les deux atouts maîtres sont que la mesure est directe et compréhensible par tous. 
+Le capteur est embarqué sur n'importe quel engin agricole. La mesure est rapide. L'optique confère une forte exactitude. Le grand nombre assure la fidélité. Mais les deux atouts maîtres sont que la mesure est directe et compréhensible par tous. 
 
 **Première mesure de la physiologie de la vigne, Physiocap est la mesure la plus précise aujourd'hui pour évaluer l'équilibre des vos vignes. Elle est compréhensible par n'importe quel acteur au vignoble.** 
 
-Les mesures annuelles permettront de valider l'adéquation du conseil et l’évolution de votre vignoble vers votre projet.
+Les mesures inter annuelles permettront de valider l'adéquation du conseil et l’évolution de votre vignoble vers votre projet.
 
 ### Quelques détails sur le capteur
 Le capteur laser est embarqué sur un portique. Il se compose de deux cellules (émettrice et réceptrice) qui traitent le rayon laser et réalise la mesure du diamètre des sarments. Il s'agit de mesures directes, indicateurs fidèles de l'expression végétative et de la vigueur de la vigne.
 Chaque seconde, un GPS capture la position de chaque lot de mesures.
-Les différents fichiers bruts (MID de 15 minutes de capture) sont récupérés sur une clé USB.
+Les différents fichiers bruts (MID de 15 minutes de capture) sont récupérés sur une clé USB. Ereca commercialise une solution communicante (GPRS + stockage sur serveur Ereca).
 
 Le capteur peut fonctionner avec d'autres outils, par exemple lors du pré-taillage automnal.
 
