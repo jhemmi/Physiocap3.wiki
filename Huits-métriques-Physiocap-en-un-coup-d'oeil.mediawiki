@@ -1,4 +1,4 @@
-Ce tableau synthétise les 8 métriques Physiocap. Les trois premiers métriques sont compréhensibles par tous. Les cinq suivants sont les métriques détaillées qui nécessite des informations agronomiques complémentaires à la capture Physiocap (écartements, hauteur du feuillage, densité des bois).
+Ce tableau synthétise les 8 métriques Physiocap. Les trois premiers métriques sont compréhensibles par tous. Les cinq suivants sont les métriques détaillées qui nécessitent des informations agronomiques complémentaires à la capture Physiocap (écartements, hauteur du feuillage, densité des bois).
 {| class="wikitable" style="background-color:#ffffc7;"
 |- style="text-align:center; background-color:#c0c0c0;"
 ! Métrique<br />
