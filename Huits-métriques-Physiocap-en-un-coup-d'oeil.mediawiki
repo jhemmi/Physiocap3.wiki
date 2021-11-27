@@ -1,5 +1,4 @@
-Si vous voulez en savoir plus, c'est [ici](https://github.com/jhemmi/QgisPhysiocapPlugin/wiki/D%C3%A9tails-scientifiques-sur-les-mesures-Physiocap). Sinon ce tableau synthétise les métriques Physiocap : 
-Les trois premiers métriques sont compréhensibles par tous. Les cinq suivants sont les métriques détaillées qui nécessite des informations agronomiques complémentaires à la capture Physiocap (écartements, hauteur du feuillage, densité des bois).
+Ce tableau synthétise les 8 métriques Physiocap. Les trois premiers métriques sont compréhensibles par tous. Les cinq suivants sont les métriques détaillées qui nécessite des informations agronomiques complémentaires à la capture Physiocap (écartements, hauteur du feuillage, densité des bois).
  
 {| class="wikitable" style="background-color:#ffffc7;"
 |- style="text-align:center; background-color:#c0c0c0;"
