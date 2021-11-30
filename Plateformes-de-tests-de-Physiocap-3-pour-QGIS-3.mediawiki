@@ -177,7 +177,7 @@ Voici un récapitulatif des versions SAGA installées avec QGIS3.
 | 
 |-
 | Windows 10
-| 
+| Non testé
 | 
 | 
 | 
