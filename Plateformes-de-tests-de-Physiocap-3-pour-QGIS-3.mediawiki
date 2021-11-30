@@ -161,4 +161,27 @@ QWT Version 6.1.2
 QScintilla2 Version 2.9.3
 PROJ.4 Version 493
 
+Voici un récapitulatif des versions SAGA installées avec QGIS3.
+{| class="wikitable" 
+|-
+! Plateforme<br />
+! QGIS<br />3.4.12<br />LTR
+! QGIS<br />3.10.<br />LTR
+! QGIS<br />3.16.<br />LTR<br />
+! QGIS<br />3.16.<br />LTR
+|-
+| Linux (Ubuntu 18.4)
+| 2.3.1
+| 
+| 
+| 
+|-
+| Windows 10
+| 
+| 
+| 
+| 
+|}
+
+
 Aucun test de QGIS 3 avec des machines 32 bits n'a été réalisé. 
