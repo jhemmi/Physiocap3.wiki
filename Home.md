@@ -1,7 +1,7 @@
 Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Physiocap.
 
 > En cours : Fin 2021, des évolutions de Physiocap 3 se préparent pour permettre des utilisations toujours plus simples tout en conservant les cas d'usages existants. Livraison prévu fin 21. Voici les points en cours de développement :
-* Notion de profil Physiocap qui permet de limiter à des usages ciblées un groupe d'utilisateur qui veut un paramétrage commun (même seuil de filtre, liste de cépages ou communes spécifique).
+* Notion de profil Physiocap qui permet de limiter à des usages ciblées un groupe d'utilisateur qui veut un paramétrage commun (même seuils de filtre, liste de cépages ou communes spécifique, choix d'affichage commun, thématiques de coloriage communes). Pour compatibilité, le profil standard ne modifie rien à votre utilisation habituelle. 
 * Nouvel Onglet Calcul permet d'enchaîner dans un même onglet et une même séquence de calcul Filtre, Inter puis Intra   
 * Création automatique d'un contour autour des points de capture Physiocap 
 * Nouvel Onglet Agronomie permet de détailler les données vignoble, sols et conduite
