@@ -4,12 +4,12 @@ Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Phy
 * Notion de profil Physiocap qui permet de limiter à des usages ciblées un groupe d'utilisateur qui veut un paramétrage commun (même seuils de filtre, liste de cépages ou communes spécifique, choix d'affichage commun, thématiques de coloriage communes). Pour compatibilité, le profil standard ne modifie rien à votre utilisation habituelle. 
 * Nouvel Onglet Calcul permet d'enchaîner dans un même onglet et une même séquence de calcul Filtre, Inter puis Intra   
 * Création automatique d'un contour autour des points de capture Physiocap 
-* Nouvel Onglet Agronomie permet de détailler les données vignoble, sols et conduite
-* Création de CSVT (CSV couplant les informations agronomique et les géométries de contours) 
+* Nouvel Onglet Agronomie permet de détailler les informations du vignoble, des sols et des modes de conduite
+* Création de CSVT (CSV couplant les informations agronomiques et les géométries de contours) 
 * Edition d'un pdf par parcelle 
-Si vous avez des besoins ou idées d'évolutions, le chantier est ouvert et pourrait se poursuivre début 2022. 
+ 
 
-**L'ouverture à de nouveaux formats de vecteur (csvt, geojson ou gpkg) serait bienvenue mais attend l'expression de vos besoin et vos contributions.**
+**Si vous avez des besoins ou idées d'évolutions, le chantier est ouvert et pourrait se poursuivre début 2022. L'ouverture à de nouveaux formats de vecteur (csvt, geojson ou gpkg) serait bienvenue mais attend l'expression de vos besoin et vos contributions.**
 
 > Nouveau : Fin 2021, QGIS 3.16 devient LTR. Cette version a provoqué quelques instabilités et n'a pas été testé avec Physiocap 3. Ne pas migrer avant début 22 vers 3.16 pour Physiocap 3 
 En février 2020, QGIS 3.10 devient la dernière "LTR". La version 3.10.4 de l'extension φ est stable et entièrement testé sous QGIS 3. Vous pouvez choisir de l'adopter pour votre production. La stabilité de QGIS3 est suffisante pour l'extension Physiocap3. 
