@@ -18,7 +18,7 @@ Le capteur est embarqué sur n'importe quel engin agricole. La mesure est rapide
 Les mesures inter annuelles permettront de valider l'adéquation du conseil et l’évolution de votre vignoble vers votre projet.
 
 ### Quelques détails sur le capteur
-Le capteur laser est embarqué sur un portique. Il se compose de deux cellules (émettrice et réceptrice) qui traitent le rayon laser et réalise la mesure du diamètre des sarments. Il s'agit de mesures directes, indicateurs fidèles de l'expression végétative et de la vigueur de la vigne.
+Le capteur laser (commercialisé par Ereca) se compose de deux cellules (émettrice et réceptrice) qui traitent le rayon laser et réalise la mesure du diamètre des sarments. L’émetteur et le récepteur sont embarqués sur un portique. Les mesures sont directes, indicateurs fidèles de l'expression végétative et de la vigueur de la vigne.
 Chaque seconde, un GPS capture la position de chaque lot de mesures.
 Les différents fichiers bruts (MID de 15 minutes de capture) sont récupérés sur une clé USB. Ereca commercialise une solution communicante (GPRS + stockage sur serveur Ereca).
 
