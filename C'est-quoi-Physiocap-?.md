@@ -6,7 +6,7 @@ Physiocap est un capteur laser qui géolocalise des mesures de diamètres et du 
 Le concept a été défini par le CIVC et publié sous licence Common Creative CC-BY-NC-SA. 
 Physiocap est breveté en 2013 par le CIVC.
 
-**L'extension (plugin) Physiocap pour QGIS n'intéresse que le métier "Agronomie de la vigne". Sa diffusion en temps que logiciel libre autorise à tous l’accès à ce savoir.**
+**L'extension (plugin) Physiocap3 pour QGIS n'intéresse que le métier "Agronomie de la vigne". Sa diffusion en temps que logiciel libre autorise à tous l’accès à ce savoir.**
 
 Dans l'objectif de "Valoriser vos données", jhemmi.eu a pour axe stratégique la diffusion de cette technologie mais aussi de l'ensemble de l'offre QGIS, afin que tous accèdent librement au traitement de ses données géographiques. 
 
