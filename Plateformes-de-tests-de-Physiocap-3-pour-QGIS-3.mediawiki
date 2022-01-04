@@ -1,4 +1,7 @@
-Voici les plateformes de tests (machines et version dans QGIS).
+Voici les plateformes de tests (machines et version dans QGIS). 
+L'extension n'est pas testé sur toutes les versions de QGIS. Ce document décrit les retour de tests. Si vous testez des versions QGIS merci de passer l'information qui sera intégré par jhemmi.eu.
+
+Aucun test de QGIS 3 avec des machines 32 bits n'a été réalisé. 
 
 Contrairement à version du plugin sous QGIS 2.x, l'installation QGIS 3 peut-être réalisée avec la distribution OSGeo ou avec un installateur indépendant (standalone installers).
 
@@ -7,9 +10,13 @@ Le plugin nécessite une version 3.4.0 de QGIS au minimum (le plugin version 3 n
 Depuis octobre 2018, le numéro de version de l'extension suit la dernière version testé de QGIS3 LTR.
 
 La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre 18 et supporte QGIS 3.4.0 sortie le 26 octobre. 
+
 La version Physiocap 3.10.4 (traduction anglaise) est sortie le 27 janvier 21 et supporte QGIS 3.10.4 LTR.
+
 La version Physiocap 3.10.10B (profil Champagne) est gelé le 2 janvier 22 et supporte QGIS 3.10.14 LTR.
- 
+
+L'extension n'a pas été adaptée pour les versions 3.16 et au delà de QGIS. 
+
 *Liste des systèmes d'exploitation de tests du projet
   VERSION QGIS 3                         Points         Inter    Intra Testeur
   >> Versions ​φ testées-origine Brut/Filtré/0-seul  0-seul/segment     Date du test
@@ -193,5 +200,3 @@ Voici un récapitulatif des versions SAGA installées avec QGIS3.
 | 7.8.2 et proj 8.2.0
 |}
 
-
-Aucun test de QGIS 3 avec des machines 32 bits n'a été réalisé. 
