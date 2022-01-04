@@ -42,7 +42,7 @@ Ce tableau synthétise les 8 métriques Physiocap. Les trois premiers métriques
 | BIOMGM2 (g/m²)
 |-
 | BIOMGCEP
-| Biomasse par pieds
+| Biomasse par cep
 | g/cep
 | BIOMGCEP (g/cep)
 |}
