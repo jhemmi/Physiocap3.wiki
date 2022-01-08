@@ -13,9 +13,9 @@ La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre 18 et supporte
 
 La version Physiocap 3.10.4 (traduction anglaise) est sortie le 27 janvier 21 et supporte QGIS 3.10.4 LTR.
 
-La version Physiocap 3.10.10B (profil Champagne) est gelé le 2 janvier 22 et supporte QGIS 3.10.14 LTR.
+La version Physiocap 3.10.14 (PDF, MID_2_Contour, AGRO, CSVT & profil Champagne) est gelé le 8 janvier 22 et supporte QGIS 3.10.14 LTR.
 
-L'extension n'a pas été adaptée pour les versions 3.16 et au delà de QGIS. 
+L'extension n'a pas été adaptée pour les versions 3.12, 3.16 et au delà de QGIS. 
 
 *Liste des systèmes d'exploitation de tests du projet
   VERSION QGIS 3                         Points         Inter    Intra Testeur
@@ -23,6 +23,7 @@ L'extension n'a pas été adaptée pour les versions 3.16 et au delà de QGIS.
 
 * Windows 10
   QGIS 3.10.14 LTR Coruña                                               jhemmi.eu
+  >> φ 3.10.14 - Github       1480 / 941  / 539      0         SAGA     08/01/2022 OK PDF CONTOUR   
   >> φ 3.10.10 - Github       1480 / 941  / 539      0         SAGA     02/01/2022 OK
   QGIS 3.16.0 Hannover (rev 94ac9f21b8)                                 jhemmi.eu
   >> φ 3.10.4 - Dépôt QGIS    1480 / 941  / 539      0                  04/02/2021 KO Inter #20
@@ -88,6 +89,7 @@ L'extension n'a pas été adaptée pour les versions 3.16 et au delà de QGIS.
 
 * Ubuntu 18.04.2 LTS
   QGIS 3.4.8-Madeira (Rév 04ee8e0)                                      jhemmi.eu
+  >> φ 3.10.14 - Source      1480 / 941  / 539      0         SAGA      08/01/2022 OK PDF CONTOUR   
   >> φ 3.10.10 - Github      1480 / 941  / 539         0      GDAL|SAGA 02/01/2022 OK
   >> φ 3.10  - Dépôt QGIS    1480 / 941  / 539        73 / 66 GDAL|SAGA 07/12/2019 OK
   >> φ 3.10  - Source 3.4.2  1480 / 941  / 539        x  / z  GDAL|SAGA 21/11/2019 OK 
