@@ -1,6 +1,6 @@
 Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Physiocap.
 
-> Voici la version 3.16.15 qui apportent plusieurs évolutions à Physiocap 3. Permettre des utilisations toujours plus simples tout en conservant les cas d'usages existants :
+> Voici les dernières versions 3.16.15 qui apportent plusieurs évolutions à Physiocap 3. Permettre des utilisations toujours plus simples tout en conservant les cas d'usages existants :
 * Notion de profil Physiocap qui permet de limiter à des usages ciblées un groupe d'utilisateur. Le paramétrage commun (même seuils de filtre, liste de cépages ou communes spécifique, choix d'affichage commun, thématiques de coloriage communes) simplifie et homogénéise les usages d'un groupe. Pour compatibilité, le profil Standard correspond à votre utilisation habituelle. 
 * Nouvel Onglet Calcul permet d'enchaîner dans un même onglet et une même séquence de calcul Filtre, Inter puis Intra   
 * Création automatique d'un contour autour des points de capture Physiocap 
@@ -9,9 +9,13 @@ Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Phy
 * Édition d'un PDF par parcelle
 * Intégration de SAGA7 
  
-> Fin 2021, QGIS 3.16 devient LTR. Après quelques instabilités, QGIS 3.16.15 a permis de tester entièrement la version 3.16.15 de Physiocap 3 
-La stabilité de QGIS3 est suffisante pour l'extension Physiocap3. 
-Attention, ni QGIS 2.14, ni QGIS 2.18 n'est supporté depuis mars 2020 : en conséquence, l'extension 1.8.4 n'est plus supportée par jhemmi.eu.
+> Fin 2021, QGIS 3.16 devient LTR. QGIS 3.16.15 a permis de tester entièrement la version 3.16.15 de Physiocap 3 
+La stabilité cette version de QGIS3 est satisfaisante pour l'extension Physiocap3. 
+
+> en Avril 2022, QGIS 3.22 devient LTR. QGIS 3.22.05 a apporté des changement dans l'aPI et la position de SAGA, ce qui a nécessité quelques corrections de l'extension. jhemmi.eu a aussi apporté une gestion du format geojson (remplaçant les shapefile). L'extension 3.22.05 est en cours de test (sous Windows et Ubuntu) et sera propulsée en mai 22.
+La stabilité cette version de QGIS3 est suffisante pour l'extension Physiocap3. 
+
+Ni QGIS 2.14, ni QGIS 2.18 n'est supporté depuis mars 2020 : en conséquence, l'extension 1.8.4 n'est plus supportée par jhemmi.eu.
 
 La **documentation utilisateur de la version 3.4.0 LTR est [ici](https://drive.google.com/open?id=11vcbUVq-cTAJ5BHsjQ-FxqbbJOS4H7Bu).
 N'hésitez pas à contribuer pour la documentation 3.16.15.
