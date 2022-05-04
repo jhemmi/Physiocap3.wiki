@@ -1,21 +1,17 @@
 Voici les plateformes de tests (machines et version dans QGIS). 
-L'extension n'est pas testé sur toutes les versions de QGIS. Ce document décrit les retour de tests. Si vous testez des versions QGIS merci de passer l'information qui sera intégré par jhemmi.eu.
-
-Aucun test de QGIS 3 avec des machines 32 bits n'a été réalisé. 
+L'extension n'est pas testé sur toutes les versions de QGIS. Ce document décrit les retours de tests. Si vous testez des versions QGIS merci de passer l'information qui sera intégré par jhemmi.eu.
 
 Contrairement à version du plugin sous QGIS 2.x, l'installation QGIS 3 peut-être réalisée avec la distribution OSGeo ou avec un installateur indépendant (standalone installers).
 
-Le plugin nécessite une version 3.4.0 de QGIS au minimum (le plugin version 3 n'est pas utilisable sous QGIS 2). 
+Le plugin nécessite une version 3.4.0 de QGIS au minimum (le plugin version 3 n'est pas utilisable sous QGIS 2 et l'extension 2.18 n'est plus supporté). 
 
 Depuis octobre 2018, le numéro de version de l'extension suit la dernière version testé de QGIS3 LTR.
 
 La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre 18 et supporte QGIS 3.4.0 sortie le 26 octobre. 
-
 La version Physiocap 3.10.4 (traduction anglaise) est sortie le 27 janvier 21 et supporte QGIS 3.10.4 LTR.
-
-La version Physiocap 3.10.14 (PDF, MID_2_Contour, AGRO, CSVT & profil Champagne) est gelé le 8 janvier 22 et supporte QGIS 3.10.14 LTR.
-
+La version Physiocap 3.10.14 (PDF, MID_2_Contour, AGRO, CSVT & profil Champagne) supporte QGIS 3.10.14 LTR.
 La version Physiocap 3.16.15 (AGRO et SAGA7) supporte QGIS 3.16.15 LTR.
+La version Physiocap 3.22.05 (geojson) supporte QGIS 3.22.05 LTR.
 
 L'extension n'a pas été testée pour les versions entre 3.12 et 3.16.14 de QGIS. 
 
@@ -24,6 +20,8 @@ L'extension n'a pas été testée pour les versions entre 3.12 et 3.16.14 de QGI
   >> Versions ​φ testées-origine Brut/Filtré/0-seul  0-seul/segment     Date du test
 
 * Windows 10
+  QGIS 3.22.05 LTR                                                      jhemmi.eu
+  >> φ 3.22.05 - Github       1480 / 941  / 539      0         GeoJson  04/05/2022 ?? AGRO PDF CONTOUR   
   QGIS 3.15.16 LTR                                                      jhemmi.eu
   >> φ 3.15.16 - Github       1480 / 941  / 539      0         SAGA7    24/03/2022 OK AGRO PDF CONTOUR   
   >> φ 3.15.16 - Github       1480 / 941  / 539      0         GDAL     24/03/2022 OK AGRO PDF CONTOUR   
@@ -94,6 +92,7 @@ L'extension n'a pas été testée pour les versions entre 3.12 et 3.16.14 de QGI
 
 * Ubuntu 18.04.2 LTS
   QGIS 3.4.8-Madeira (Rév 04ee8e0)                                      jhemmi.eu
+  >> φ 3.22.05 - Source      1480 / 941  / 539      0         GEOJSON   04/05/2022 OK AGRO PDF CONTOUR   
   >> φ 3.15.16 - Source      1480 / 941  / 539      0         SAGA7     24/03/2022 OK AGRO PDF CONTOUR   
   >> φ 3.10.14 - Source      1480 / 941  / 539      0         SAGA      08/01/2022 OK PDF CONTOUR   
   >> φ 3.10.10 - Github      1480 / 941  / 539         0      GDAL|SAGA 02/01/2022 OK
@@ -137,48 +136,6 @@ Pour Inter, détailler le nombre d'entités de la couche pas_de_mesure et le nom
 
 Détails des version des outils dans QGIS3 pour la dernière plateforme de test
 * Windows 10 1703 sous Intel N3700 1,60 GHz et 4 Gi Ram(64 bits)
-
-
-Version de QGIS 3.0.2-Girona Révision du code 307d082e3d
-Qt 5.9.2
-GDAL/OGR 2.2.4
-GEOS 3.5.0-CAPI-1.9.0 r4084
-PostgreSQL 9.2.4
-SpatiaLite 4.3.0
-QWT 6.1.3
-QScintilla2 2.10.1
-PROJ.4 : 493
-
-Version de QGIS 3.0.1-Girona Révision a86bec25eb
-Qt 5.9.2
-GDAL/OGR 2.2.4
-GEOS 3.5.0-CAPI-1.9.0 r4084
-PostgreSQL 9.2.4
-SpatiaLite 4.3.0
-QWT 6.1.3
-QScintilla2 2.10.1
-PROJ.4 : 493
-
-Version de QGIS 3.0.0-Girona Révision 001c80b0c3
-Qt 5.9.2
-GDAL/OGR 2.2.3
-GEOS 3.5.0-CAPI-1.9.0 r4084
-PostgreSQL 9.2.4
-SpatiaLite 4.3.0
-QWT 6.1.3
-QScintilla2 2.10.1
-PROJ.4 : 493
-
-* Ubuntu 17.10 artful 4.13.0-19 (64 bits)
-QGIS version 3.1.0-Master revision 871132eae6
-Qt 5.9.1
-GDAL/OGR 2.2.1
-GEOS 3.5.1-CAPI-1.9.1 r4246
-PostgreSQL Client Version 9.6.6
-SpatiaLite Version 4.3.0a
-QWT Version 6.1.2
-QScintilla2 Version 2.9.3
-PROJ.4 Version 493
 
 Voici un récapitulatif des versions SAGA installées avec QGIS3.
 {| class="wikitable" 
