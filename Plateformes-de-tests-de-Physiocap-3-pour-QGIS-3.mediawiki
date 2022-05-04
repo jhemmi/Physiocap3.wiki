@@ -21,7 +21,7 @@ L'extension n'a pas été testée pour les versions entre 3.12 et 3.16.14 de QGI
 
 * Windows 10
   QGIS 3.22.05 LTR                                                      jhemmi.eu
-  >> φ 3.22.05 - Github       1480 / 941  / 539      0         GeoJson  04/05/2022 ?? AGRO PDF CONTOUR   
+  >> φ 3.22.05 - Github       1480 / 941  / 539      0         Geojson  04/05/2022 KO vecteurshp AGRO PDF CONTOUR   
   QGIS 3.15.16 LTR                                                      jhemmi.eu
   >> φ 3.15.16 - Github       1480 / 941  / 539      0         SAGA7    24/03/2022 OK AGRO PDF CONTOUR   
   >> φ 3.15.16 - Github       1480 / 941  / 539      0         GDAL     24/03/2022 OK AGRO PDF CONTOUR   
