@@ -12,7 +12,7 @@ Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Phy
 > Fin 2021, QGIS 3.16 devient LTR. QGIS 3.16.15 a permis de tester entièrement la version 3.16.15 de Physiocap 3 
 La stabilité cette version de QGIS3 est satisfaisante pour l'extension Physiocap3. 
 
-> En Avril 2022, QGIS 3.22 devient LTR. QGIS 3.22.5 a apporté des changement dans l'API QGIS et encore une modification pour SAGA, ce qui a nécessité quelques corrections de l'extension. jhemmi.eu a aussi apporté une gestion du format geojson (remplaçant les shapefile). L'extension 3.22.5 est testé sous windows et en cours de test sous Ubuntu. Elle sera propulsée en mai 22.
+> En Avril 2022, QGIS 3.22 devient LTR. QGIS 3.22.5 a apporté des changement dans l'API QGIS et encore une modification pour SAGA, ce qui a nécessité quelques corrections de l'extension. jhemmi.eu a aussi apporté une gestion du format geojson (remplaçant de shapefile). L'extension 3.22.5 est testé sous windows et en cours de test sous Ubuntu. Elle sera propulsée en mai 22 dans QGIS.
 La stabilité cette version de QGIS3 est suffisante pour l'extension Physiocap3. 
 
 Ni QGIS 2.14, ni QGIS 2.18 n'est supporté depuis mars 2020 : en conséquence, l'extension 1.8.4 n'est plus supportée par jhemmi.eu.
