@@ -79,6 +79,10 @@ L'extension n'a pas été testée pour les versions entre 3.12 et 3.16.14 de QGI
   >> ​φ 3 BETA inter 0.1-source 651288/429351/203674   x   /5971 Non     28/01/2018 OK Test robustesse
   >> ​φ 3 BETA inter 0.1-source 603 / 446  / 157       x   / 6   Non     28/01/2018 OK avec histo
 
+* Ubuntu 22.04 LTS jammy
+  QGIS 3.22.4 LTR                                                       jhemmi.eu
+  >> φ 3.22.05 - Github      1480 / 941  / 539      0         GEOJSON   06/05/2022 ?? AGRO PDF CONTOUR   
+
 * Ubuntu 20.04.1
   QGIS 3.10.14 Coruña (rev 625767347a)                                  jhemmi.eu
   >> φ 3.10  - Source 3.10.4  1480 / 941  / 539      136  / 17  GDAL    26/01/2021 OK EN
