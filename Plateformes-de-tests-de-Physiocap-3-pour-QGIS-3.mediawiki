@@ -81,7 +81,7 @@ L'extension n'a pas été testée pour les versions entre 3.12 et 3.16.14 de QGI
 
 * Ubuntu 22.04 LTS jammy
   QGIS 3.22.4 LTR                                                       jhemmi.eu
-  >> φ 3.22.05 - Github      1480 / 941  / 539      0         GEOJSON   06/05/2022 ?? AGRO PDF CONTOUR   
+  >> φ 3.22.05 - Github      1480 / 941  / 539      0         GEOJSON   13/05/2022 OK GDAL AGRO PDF   
 
 * Ubuntu 20.04.1
   QGIS 3.10.14 Coruña (rev 625767347a)                                  jhemmi.eu
@@ -155,12 +155,12 @@ Voici un récapitulatif des versions SAGA installées avec QGIS3.
 | Non testé
 | Non testé
 |-
-| Linux (Ubuntu 20.4)
-| Non testé
-| 
+| Linux (Ubuntu 22.4)
 | Non testé
 | Non testé
 | Non testé
+| Non testé
+| Gdal OK
 |-
 | Windows 10
 | Non testé
