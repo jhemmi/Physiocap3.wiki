@@ -21,6 +21,8 @@ L'extension n'a pas été testée pour les versions entre 3.12 et 3.16.14 de QGI
   >> Versions ​φ testées-origine Brut/Filtré/0-seul  0-seul/segment     Date du test
 
 * Windows 10
+  QGIS 3.34.1                                                           jhemmi.eu
+  >> φ 3.34.1  - Github       1480 / 941  / 539      0             GDAL 01/12/2023 pas de SAGA contour agro Champagne   
   QGIS 3.28.11 LTR                                                      jhemmi.eu
   >> φ 3.28.11 - Github       1480 / 941  / 539      0       SAGA7 GDAL 01/12/2023 OK shp V2 Fronton   
   QGIS 3.22.05 LTR                                                      jhemmi.eu
@@ -146,14 +148,12 @@ Voici un récapitulatif des versions SAGA installées avec QGIS3.
 {| class="wikitable" 
 |-
 ! Plateforme<br />
-! QGIS<br />3.4.12<br />LTR
 ! QGIS<br />3.10.4<br />LTR
 ! QGIS<br />3.16.13<br />LTR
 ! QGIS<br />3.22.05<br />LTR
 ! QGIS<br />3.28.11<br />LTR
 |-
 | Linux (Ubuntu 18.4)
-| 2.3.1
 | Non testé
 | Non testé
 | Non testé
@@ -162,12 +162,10 @@ Voici un récapitulatif des versions SAGA installées avec QGIS3.
 | Linux (Ubuntu 22.4)
 | Non testé
 | Non testé
-| Non testé
 | Gdal OK
 | Gdal OK
 |-
 | Windows 10
-| Non testé
 | 2.3.2
 | 7.8.2 et proj 8.2.0
 | 7.8.2 et proj 8.2.1
