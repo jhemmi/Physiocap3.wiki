@@ -12,6 +12,7 @@ La version Physiocap 3.10.4 (traduction anglaise) est sortie le 27 janvier 21 et
 La version Physiocap 3.10.14 (PDF, MID_2_Contour, AGRO, CSVT & profil Champagne) supporte QGIS 3.10.14 LTR.
 La version Physiocap 3.16.15 (AGRO et SAGA7) supporte QGIS 3.16.15 LTR.
 La version Physiocap 3.22.05 (geojson) supporte QGIS 3.22.05 LTR.
+La version Physiocap 3.34.1 (fin SAGA) supporte QGIS 3.28.11 LTR et 3.34.1 future LTR.
 
 L'extension n'a pas été testée pour les versions entre 3.12 et 3.16.14 de QGIS. 
 
