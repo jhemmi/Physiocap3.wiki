@@ -1,6 +1,6 @@
 Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Physiocap.
 
-> Voici les dernières versions 3.16.15 qui apportent plusieurs évolutions à Physiocap 3. Permettre des utilisations toujours plus simples tout en conservant les cas d'usages existants :
+> Voici les dernières versions depuis 3.16.15 qui apportent plusieurs évolutions à Physiocap 3. Permettre des utilisations toujours plus simples tout en conservant les cas d'usages existants :
 * Notion de profil Physiocap qui permet de limiter à des usages ciblées un groupe d'utilisateur. Le paramétrage commun (même seuils de filtre, liste de cépages ou communes spécifique, choix d'affichage commun, thématiques de coloriage communes) simplifie et homogénéise les usages d'un groupe. Pour compatibilité, le profil Standard correspond à votre utilisation habituelle. 
 * Nouvel Onglet Calcul permet d'enchaîner dans un même onglet et une même séquence de calcul Filtre, Inter puis Intra   
 * Création automatique d'un contour autour des points de capture Physiocap 
@@ -12,9 +12,11 @@ Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Phy
 > Fin 2021, QGIS 3.16 devient LTR. QGIS 3.16.15 a permis de tester entièrement la version 3.16.15 de Physiocap 3 
 La stabilité cette version de QGIS3 est satisfaisante pour l'extension Physiocap3. 
 
-> En Avril 2022, QGIS 3.22 devient LTR. QGIS 3.22.5 a apporté des changement dans l'API QGIS et encore une modification pour SAGA, ce qui a nécessité quelques corrections de l'extension. jhemmi.eu a aussi apporté une gestion du format geojson (remplaçant de shapefile). L'extension 3.22.5 est testé sous windows et en cours de test sous Ubuntu. Elle sera propulsée en juin 22 dans QGIS (après un test externe).
+> En Avril 2022, QGIS 3.22 devient LTR. QGIS 3.22.5 a apporté des changement dans l'API QGIS et une nouvelle modification pour SAGA, ce qui a nécessité quelques corrections de l'extension. jhemmi.eu a aussi apporté une gestion du format geojson (remplaçant de shapefile). L'extension 3.22.5 est testé sous windows et en cours de test sous Ubuntu. Elle sera propulsée en juin 22 dans QGIS (après un test externe).
 La stabilité cette version de QGIS3 est suffisante pour l'extension Physiocap3. 
 
+> En Décembre 2023, QGIS 3.28 est la dernière LTR et 3.34 s'approche de la prochaine LTR. L'extension est mise à jour sous le nom 3.34.1. De très petites évolutions pour l'API QGIS. QGIS 3.28 sera la dernière version à supporter SAGA. 3.34 n'integre plus SAGA et l'utilisateur devra installer et connecter SAGA avec Processing. Ce sera la fin d'une saga. A partir de 3.34, et comme QGIS, l'extension Physiocap ne supportera plus SAGA. L'instabilité de SAGA avait toujours généré de l'instabilité pour l'extension : il est possible que 3.34 soit une sorte d'extension LTR...
+  
 Ni QGIS 2.14, ni QGIS 2.18 n'est supporté depuis mars 2020 : en conséquence, l'extension 1.8.4 n'est plus supportée par jhemmi.eu.
 
 La **documentation utilisateur de la version 3.4.0 LTR est [ici](https://drive.google.com/open?id=11vcbUVq-cTAJ5BHsjQ-FxqbbJOS4H7Bu).
