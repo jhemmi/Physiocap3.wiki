@@ -148,9 +148,9 @@ Voici un récapitulatif des versions SAGA installées avec QGIS3.
 ! Plateforme<br />
 ! QGIS<br />3.4.12<br />LTR
 ! QGIS<br />3.10.4<br />LTR
-! QGIS<br />3.12.0<br>
 ! QGIS<br />3.16.13<br />LTR
 ! QGIS<br />3.22.05<br />LTR
+! QGIS<br />3.28.11<br />LTR
 |-
 | Linux (Ubuntu 18.4)
 | 2.3.1
@@ -163,14 +163,14 @@ Voici un récapitulatif des versions SAGA installées avec QGIS3.
 | Non testé
 | Non testé
 | Non testé
-| Non testé
+| Gdal OK
 | Gdal OK
 |-
 | Windows 10
 | Non testé
 | 2.3.2
-| 2.3.2 et proj 6.3.1
 | 7.8.2 et proj 8.2.0
 | 7.8.2 et proj 8.2.1
+| 7.8.2 et proj 9.3.0 et GDAL 3.7.2
 |}
 
