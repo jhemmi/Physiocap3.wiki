@@ -91,7 +91,8 @@ L'extension n'est pas testée pour toutes les versions intermédiaires de QGIS.
 
 * Ubuntu 22.04 LTS jammy
   QGIS 3.22.4 LTR                                                       jhemmi.eu
-  >> φ 3.28.11 - Source      1480 / 941  / 539      0         GDAL      01/12/2024 OK GDAL CONTOUR PDF en profil CHAMPAGNE
+  >> φ 3.34.1 - Source      1480 / 941  / 539      0          GDAL      02/12/2024 OK GDAL CONTOUR PDF en profil STANDARD resultats V3
+  >> φ 3.28.11 - Source      1480 / 941  / 539      0         GDAL      01/12/2024 OK GDAL CONTOUR PDF en profil CHAMPAGNE resultats V2
   >> φ 3.22.05 - Github      1480 / 941  / 539      0         GEOJSON   13/05/2022 OK GDAL AGRO PDF   
 
 * Ubuntu 20.04.1
