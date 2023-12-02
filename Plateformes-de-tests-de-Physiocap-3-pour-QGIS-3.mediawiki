@@ -16,9 +16,9 @@ La version Physiocap 3.16.15 (AGRO et SAGA7) supporte QGIS 3.16.15 LTR.
 
 La version Physiocap 3.22.05 (geojson) supporte QGIS 3.22.05 LTR.
 
-La version Physiocap 3.34.1 (fin SAGA) est sortie le 2/12/2023 supporte QGIS 3.28.11 LTR et 3.34.1 future LTR.
+La version Physiocap 3.34.1 (fin SAGA) est sortie le 2/12/2023 supporte QGIS 3.22.05 LTR, QGIS 3.28.11 LTR et 3.34.1 future LTR.
 
-L'extension n'est pas testée pour les versions intermédiaires de QGIS. 
+L'extension n'est pas testée pour toutes les versions intermédiaires de QGIS. 
 
 *Liste des systèmes d'exploitation de tests du projet
   VERSION QGIS 3                         Points         Inter    Intra Testeur
@@ -26,7 +26,8 @@ L'extension n'est pas testée pour les versions intermédiaires de QGIS.
 
 * Windows 10
   QGIS 3.34.1                                                           jhemmi.eu
-  >> φ 3.34.1  - Github       1480 / 941  / 539      0             GDAL 01/12/2023 pas de SAGA contour agro Champagne   
+  >> φ 3.34.1  - Github       1480 / 941  / 539      0             GDAL 02/12/2023 resultats V3 pas de SAGA 
+  >> φ 3.34.1  - Github       1480 / 941  / 539      0             GDAL 01/12/2023 pas de SAGA contour agro Champagne resultat V2   
   QGIS 3.28.11 LTR                                                      jhemmi.eu
   >> φ 3.28.11 - Github       1480 / 941  / 539      0       SAGA7 GDAL 01/12/2023 OK shp V2 Fronton   
   QGIS 3.22.05 LTR                                                      jhemmi.eu
@@ -165,11 +166,11 @@ Voici un récapitulatif des versions SAGA installées avec QGIS3.
 | Gdal 3.7.2 OK
 | Gdal 3.8.0 OK
 |-
-| Windows 10
+| Windows 10 (version SAGA)
 | 2.3.2
-| 7.8.2 et proj 8.2.0
-| 7.8.2 et proj 8.2.1
-| 7.8.2 et proj 9.3.0 
-| Plus de SAGA et proj 9.3.0 
+| 7.8.2
+| 7.8.2 
+| 7.8.2
+| Plus de SAGA
 |}
 
