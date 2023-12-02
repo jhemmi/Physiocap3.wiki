@@ -8,13 +8,17 @@ Le plugin nécessite une version 3.4.0 de QGIS au minimum (le plugin version 3 n
 Depuis octobre 2018, le numéro de version de l'extension suit la dernière version testé de QGIS3 LTR.
 
 La version Physiocap 3.4.1 CONSOLIDATION est sortie le 8 novembre 18 et supporte QGIS 3.4.0 sortie le 26 octobre. 
+
 La version Physiocap 3.10.4 (traduction anglaise) est sortie le 27 janvier 21 et supporte QGIS 3.10.4 LTR.
 La version Physiocap 3.10.14 (PDF, MID_2_Contour, AGRO, CSVT & profil Champagne) supporte QGIS 3.10.14 LTR.
-La version Physiocap 3.16.15 (AGRO et SAGA7) supporte QGIS 3.16.15 LTR.
-La version Physiocap 3.22.05 (geojson) supporte QGIS 3.22.05 LTR.
-La version Physiocap 3.34.1 (fin SAGA) supporte QGIS 3.28.11 LTR et 3.34.1 future LTR.
 
-L'extension n'a pas été testée pour les versions entre 3.12 et 3.16.14 de QGIS. 
+La version Physiocap 3.16.15 (AGRO et SAGA7) supporte QGIS 3.16.15 LTR.
+
+La version Physiocap 3.22.05 (geojson) supporte QGIS 3.22.05 LTR.
+
+La version Physiocap 3.34.1 (fin SAGA) est sortie le 2/12/2023 supporte QGIS 3.28.11 LTR et 3.34.1 future LTR.
+
+L'extension n'est pas testée pour les versions intermédiaires de QGIS. 
 
 *Liste des systèmes d'exploitation de tests du projet
   VERSION QGIS 3                         Points         Inter    Intra Testeur
@@ -152,23 +156,20 @@ Voici un récapitulatif des versions SAGA installées avec QGIS3.
 ! QGIS<br />3.16.13<br />LTR
 ! QGIS<br />3.22.05<br />LTR
 ! QGIS<br />3.28.11<br />LTR
-|-
-| Linux (Ubuntu 18.4)
-| Non testé
-| Non testé
-| Non testé
-| Non testé
+! QGIS<br />3.34.1<br /> future LTR
 |-
 | Linux (Ubuntu 22.4)
 | Non testé
 | Non testé
 | Gdal OK
-| Gdal OK
+| Gdal 3.7.2 OK
+| Gdal 3.8.0 OK
 |-
 | Windows 10
 | 2.3.2
 | 7.8.2 et proj 8.2.0
 | 7.8.2 et proj 8.2.1
-| 7.8.2 et proj 9.3.0 et GDAL 3.7.2
+| 7.8.2 et proj 9.3.0 
+| Plus de SAGA et proj 9.3.0 
 |}
 
