@@ -7,7 +7,7 @@ Voici le wiki de Physiocap3 qui documente tout ce que vous voulez savoir sur Phy
 * Nouvel Onglet Agronomie permet de détailler les informations du vignoble, des sols et des modes de conduite
 * Création de CSVT (CSV couplant les informations agronomiques, les résultats Physiocap et les géométries de contours) 
 * Édition d'un PDF par parcelle
-* Intégration de SAGA7 jusqu'à QGIS 3.28.
+* Intégration de SAGA7 disponible jusqu'à QGIS 3.28.
  
 > Fin 2021, QGIS 3.16 devient LTR. QGIS 3.16.15 a permis de tester entièrement la version 3.16.15 de Physiocap 3 
 La stabilité cette version de QGIS3 est satisfaisante pour l'extension Physiocap3. 
